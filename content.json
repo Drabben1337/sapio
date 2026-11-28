@@ -1,94 +1,83 @@
 {
-  "generated": "2026-11-28T10:58:08.360Z",
+  "generated": "2026-11-28T18:37:59.911Z",
   "count": 19,
   "items": [
     {
       "type": "card",
       "cat": "news",
       "opener": "The Guardian · Film —",
-      "hook": "How to Rob a Bank review – Amazon’s anti-capitalist caper is far from a riot",
-      "body": "<p>Nicholas Hoult, Anna Sawai and Pete Davidson play Robin Hood in this simple-minded and unexciting attempt to mix social commentary with action</p><p>In case you were somehow blissfully unaware, America is in a very dark place and America",
+      "hook": "Ebenezer review – Johnny Depp’s Scrooge tries to exorcise ghosts of business past",
+      "body": "<p>The latest film version of the Dickens classic A Christmas Carol is decent enough, though its star is rather better as the legendary miser before redemption arrives</p><p>Here for lovers of Dickens – and fans of subtext – is an unexpecte",
       "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/nov/11/how-to-rob-a-bank-movie-review-amazon"
+      "url": "https://www.theguardian.com/film/2026/nov/12/ebenezer-review-johnny-depp-scrooge-dickens"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "What We Lose is the 2017 debut novel of American author Zinzi Clemmons.",
-      "body": "It is loosely based on her own experiences caring for her mother who was dying of cancer. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/0/02/What_We_Lose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "opener": "Okay, this one's fun —",
+      "hook": "Born to Exile is a fantasy novel by American writer Phyllis Eisenstein, the first of her three Alaric novels.",
+      "body": "It was originally published in 1978 by longtime U. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/2/22/Born_to_exile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/What_We_Lose"
+      "url": "https://en.wikipedia.org/wiki/Born_to_Exile"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1814 —",
+      "hook": "The Times of London becomes the first newspaper to be produced on a steam-powered printing press, built by the German team of Koenig & Bauer.",
+      "body": "The Times is a British daily national newspaper based in London. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/e1/Thetimespapercover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/The_Times"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "A Sacrifice is a 2024 psychological thriller drama film written and directed by Jordan Scott, and starring Eric Bana, Sadie Sink, and Sylvia Hoeks.",
-      "body": "A co-production between Germany and United States, the film is an adaptation of Nicholas Hogg's 2015 novel Tokyo. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/a/a8/A_Sacrifice_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Sarah Jane Millican is an English comedian.",
+      "body": "Millican won the comedy award for Best Newcomer at the 2008 Edinburgh Festival Fringe. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sarah_Millican_2010.jpg/330px-Sarah_Millican_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/A_Sacrifice"
+      "url": "https://en.wikipedia.org/wiki/Sarah_Millican"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "Honey by Elizabeth Jenkins review – a rediscovered 60s classic of sex, money and power",
+      "body": "<p>The beautiful and mercenary Honey is a monstrously compelling character, in a novel with the ruthlessness of Richard Yates but more wit</p><p>‘A sweet white grape of a book” is how Virginia Woolf described Elizabeth Jenkins’s first novel",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1627 —",
+      "hook": "The Polish–Lithuanian Commonwealth Navy has its greatest and last naval victory in the Battle of Oliwa.",
+      "body": "Polish–Lithuanian Commonwealth Navy was the navy of the Polish–Lithuanian Commonwealth and existed from 1627 to 1643. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Polish_War_Jack_17th_century.svg/330px-Polish_War_Jack_17th_century.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Polish%E2%80%93Lithuanian_Commonwealth_Navy"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Take That say 10th number one album feels as special as first",
+      "body": "The Manchester group has topped the UK album chart with Dreamers.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go?at_medium=RSS&at_campaign=rss"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 1943 —",
       "hook": "World War II: Tehran Conference: U.S. President Franklin D. Roosevelt, British Prime Minister Winston Churchill and Soviet Premier Joseph Stalin meet in Tehran, Iran, to discuss war strategy.",
-      "body": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Worth a quiet trip down the rabbit hole.",
+      "body": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. The world is stranger than it lets on.",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
       "url": "https://en.wikipedia.org/wiki/World_War_II"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Interferometry is a technique which uses the interference of superimposed waves to extract information.",
-      "body": "Interferometry typically uses electromagnetic waves and is an important investigative technique in the fields of astronomy, fiber optics, engineering, metrology, optical metrology, oceanography, seismology, spectroscopy, quantum mechanics, nuclear and particle",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Interferometer.svg/330px-Interferometer.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Interferometry"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1972 —",
-      "hook": "Last executions in Paris: Claude Buffet and Roger Bontems are guillotined at La Santé Prison.",
-      "body": "Claude Gabriel Buffet was a French murderer who was executed by guillotine for the murders of prison warder Guy Girardot and prison nurse Nicole Comte during a hostage situation at Clairvaux Prison. One of those things you can't un-know.",
-      "img": null,
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Claude_Buffet"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "Jamal (Hossein) Mirsadeghi is an Iranian writer.",
-      "body": "He was born in Tehran, and graduated in Persian Literature from the Literature and Human Science Faculty of Tehran University. Worth a quiet trip down the rabbit hole.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Jamal_Mirsadeghi"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1958 —",
-      "hook": "First successful flight of SM-65 Atlas; the first operational intercontinental ballistic missile (ICBM), developed by the United States and the first member of the Atlas rocket family.",
-      "body": "The SM-65 Atlas was the first operational intercontinental ballistic missile (ICBM) developed by the United States and the first member of the Atlas rocket family. The world is stranger than it lets on.",
-      "img": null,
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/SM-65_Atlas"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Hot or not? The Guardian’s film critics run the rule over the week’s UK cinema releases",
-      "body": "<p>Brad Pitt’s grinning stuntman returns, Ariana Grande gets the lie-detector treatment, a Disney disappointment and a killer unicorn … here are all the latest film releases at a glance</p><p>***</p> <a href=\"https://www.theguardian.com/fil",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/ng-interactive/2026/nov/28/hot-or-not-the-guardians-film-critics-run-the-rule-over-the-weeks-uk-cinema-releases"
     },
     {
       "type": "card",
@@ -101,89 +90,100 @@
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "The Elusive Corporal is a 1962 French film directed by Jean Renoir that stars Jean-Pierre Cassel, Claude Brasseur, and Claude Rich.",
-      "body": "It was entered into the 12th Berlin International Film Festival. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/5/5f/Le-caporal-epingle-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Elusive_Corporal"
+      "cat": "history",
+      "opener": "On this day in 1582 —",
+      "hook": "In Stratford-upon-Avon, William Shakespeare and Anne Hathaway pay a £40 (equivalent to £13,818 in 2025) bond in lieu of posting wedding banns, which enables them to marry immediately.",
+      "body": "Stratford-upon-Avon, also known simply as Stratford, is a market town and civil parish in the Stratford-on-Avon District, in the county of Warwickshire, in the West Midlands region of England. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Stratford-Upon-Avon%2C_High_Street%2C_geograph_3969622_by_Lewis_Clarke.jpg/330px-Stratford-Upon-Avon%2C_High_Street%2C_geograph_3969622_by_Lewis_Clarke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Stratford-upon-Avon"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1971 —",
-      "hook": "Wasfi al-Tal, Prime Minister of Jordan, is assassinated by the Black September unit of the Palestine Liberation Organization.",
-      "body": "Wasfi Tal was a Jordanian politician, statesman and military officer. One of those things you can't un-know.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Wasfi_Al-Tal_cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "opener": "Okay, this one's fun —",
+      "hook": "126 (1921), was a United States Supreme Court case in which the court held that states may not retroactively render valid contracts invalid via statute.",
+      "body": "Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_Minden_v._Clement"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Babydoll singer lands longest-running UK number one by Welsh artist in 56 years",
+      "body": "Jamie Miller, originally from Cardiff, claims the top spot in the UK singles chart for the sixth week.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/c920x6071g10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1958 —",
+      "hook": "Chad, the Republic of the Congo, and Gabon become autonomous republics within the French Community.",
+      "body": "Chad, officially the Republic of Chad, is a landlocked country in Central Africa. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/330px-Flag_of_Chad.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Wasfi_Tal"
+      "url": "https://en.wikipedia.org/wiki/Chad"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The 100 best novels of all time",
-      "body": "<p><em>The top 100 novels of all time published in English, as voted for by authors, critics and academics worldwide. How many have you read?</em></p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels-of-all-time"
+      "opener": "BBC Entertainment —",
+      "hook": "Jake Bugg reflects on 'vulnerable' new album he almost didn't release",
+      "body": "The singer, who had a number one with his first album, says his latest reflects tough years since.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymzvgvzyro?at_medium=RSS&at_campaign=rss"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
-      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
-      "body": "<p>A century after her mysterious 11-day disappearance, the Queen of Crime is everywhere. With an exhibition at the British Library, a new Miss Marple novel and a hot young Poirot hitting the screen, how did the novelist become such big bus",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Victorian Psycho review – Maika Monroe has a blast in unsteady horror romp",
-      "body": "<p>The It Follows and Longlegs star tears into the role of a murderous governess in this hit-and-miss adaptation of Virginia Feito’s gory novel</p><p>It’s not that hard to figure out why a lower-class woman toiling away in Victorian England",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/nov/12/victorian-psycho-review-maika-monroe"
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Kapustyntsi is an old Cossack village in Boryspil Raion of Kyiv Oblast, in Ukraine.",
+      "body": "It belongs to Yahotyn urban hromada, one of the hromadas of Ukraine. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Kapystynci_s.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kapustyntsi%2C_Boryspil_Raion%2C_Kyiv_Oblast"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "Bet you didn't know —",
-      "hook": "The House of Dora Green is a 1933 German thriller film directed by Henrik Galeen and starring Mady Christians, Paul Hartmann, and Leonard Steckel.",
-      "body": "It was based on the novel Diplomatische Unterwelt by Hans Rudolf Berndorff. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/e/e5/The_House_of_Dora_Green.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hook": "Gotham is a geometric sans-serif typeface family designed in 2000 by American type designer Tobias Frere-Jones with Jesse Ragan and released through the Hoefler & Frere-Jones foundry in 2002.",
+      "body": "Gotham's letterforms were inspired by examples of architectural signs of the mid-twentieth century. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/GothamSpec.svg/330px-GothamSpec.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_House_of_Dora_Green"
+      "url": "https://en.wikipedia.org/wiki/Gotham_(typeface)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Hot or not? The Guardian’s film critics run the rule over the week’s UK cinema releases",
+      "body": "<p>Brad Pitt’s grinning stuntman returns, Ariana Grande gets the lie-detector treatment, a Disney disappointment and a killer unicorn … here are all the latest film releases at a glance</p><p>***</p> <a href=\"https://www.theguardian.com/fil",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/nov/28/hot-or-not-the-guardians-film-critics-run-the-rule-over-the-weeks-uk-cinema-releases"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1470 —",
-      "hook": "Champa–Đại Việt War: Emperor Lê Thánh Tông of Đại Việt formally launches his attack against Champa.",
-      "body": "The Cham–Đại Việt War of 1471 or Vietnamese invasion of Champa was a military expedition launched by Emperor Lê Thánh Tông of Đại Việt under the Lê dynasty and is widely regarded as the event that marked the downfall of Champa. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Map-of-southeast-asia_1400_CE-es.svg/330px-Map-of-southeast-asia_1400_CE-es.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1666 —",
+      "hook": "At least 3,000 men of the Royal Scots Army led by Tam Dalyell of the Binns defeat about 900 Covenanter insurgents led by James Wallace of Auchens in the Battle of Rullion Green.",
+      "body": "The Scots Army was the army of the Kingdom of Scotland between the 1660 Stuart Restoration and Scotland's union with England to form Great Britain on 1 May 1707 following the 1706 Treaty of Union and the Acts of Union that enacted it. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Coat_of_Arms_of_Scotland_%281660-1689%29.svg/330px-Coat_of_Arms_of_Scotland_%281660-1689%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)"
+      "url": "https://en.wikipedia.org/wiki/Scots_Army"
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1582 —",
-      "hook": "In Stratford-upon-Avon, William Shakespeare and Anne Hathaway pay a £40 (equivalent to £13,818 in 2025) bond in lieu of posting wedding banns, which enables them to marry immediately.",
-      "body": "Stratford-upon-Avon, also known simply as Stratford, is a market town and civil parish in the Stratford-on-Avon District, in the county of Warwickshire, in the West Midlands region of England. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Stratford-Upon-Avon%2C_High_Street%2C_geograph_3969622_by_Lewis_Clarke.jpg/330px-Stratford-Upon-Avon%2C_High_Street%2C_geograph_3969622_by_Lewis_Clarke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Stratford-upon-Avon"
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Bound for Glory is the partially fictionalized 1943 autobiography of folk singer and songwriter Woody Guthrie.",
+      "body": "The book describes Guthrie's childhood, his travels across the United States as a hobo on the railroad, and his recognition as a singer. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/3/31/BoundForGlory.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bound_for_Glory_(book)"
     }
   ]
 }
