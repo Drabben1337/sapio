@@ -1,74 +1,7 @@
 {
-  "generated": "2026-12-04T22:48:52.390Z",
-  "count": 16,
+  "generated": "2026-12-05T03:54:47.691Z",
+  "count": 13,
   "items": [
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "Dragon Sword and Wind Child (ISBN 0-374-30466-1) is the first book of award-winning fantasy writer Noriko Ogiwara.",
-      "body": "The book, originally written in Japanese in 1988 as: Sorairo Magatama, won her several awards for children's literature and was later translated into English by Cathy Hirano in 1993 as Dragon Sword and Wind Child. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/1/17/SorairoMagatama_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dragon_Sword_and_Wind_Child"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 771 —",
-      "hook": "Austrasian king Carloman I dies, leaving his brother Charlemagne as sole king of the Frankish Kingdom.",
-      "body": "Austrasia was a historical region and the northeastern realm within the core of the Frankish State during the Early Middle Ages, centering on the regions between Meuse, Moselle, Middle Rhine and the Main rivers. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Frankish_Empire_481_to_814-en.svg/330px-Frankish_Empire_481_to_814-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Austrasia"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "US federal incentive will have major impact on global production sector, says Olsberg SPI",
-      "body": "Olsberg SPI consultant Joe Stirling Lee said the federal tax credit is “highly competitive”.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/us-federal-incentive-will-have-major-impact-on-global-production-sector-says-olsberg-spi/5223096.article"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1943 —",
-      "hook": "World War II: In Yugoslavia, resistance leader Marshal Josip Broz Tito proclaims a provisional democratic Yugoslav government in-exile.",
-      "body": "The Kingdom of Yugoslavia was a country in Southeast and Central Europe that existed from 1918 until 1941. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Flag_of_Yugoslavia_%281918%E2%80%931941%29.svg/330px-Flag_of_Yugoslavia_%281918%E2%80%931941%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Trump posthumously pardons jazz legend Billie Holiday",
-      "body": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1939 —",
-      "hook": "World War II: HMS Nelson is struck by a mine (laid by U-31) off the Scottish coast and is laid up for repairs until August 1940.",
-      "body": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/World_War_II"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The best crime and thrillers of 2026",
-      "body": "<p>Murder solved through crossword clues; new adventures for Miss Marple, James Bond and George Smiley; a thrilling debut set in 1970s Glasgow and more</p><p>Freida McFadden’s reign has continued unabated this year; she was the UK’s bestsel",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026"
-    },
     {
       "type": "card",
       "cat": "news",
@@ -77,6 +10,16 @@
       "body": "Market ran November 30-December 4 in Montevideo, Uruguay.",
       "src": "Screen Daily",
       "url": "https://www.screendaily.com/news/all-these-days-when-im-a-foreigner-diamond-portrait-huaco-win-big-at-ventana-sur/5223101.article"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "The Swan Thieves is a 2010 novel by American author Elizabeth Kostova.",
+      "body": "The \"old painter\" described in the book before the first chapter is Alfred Sisley. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/6/62/The_Swan_Thieves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Swan_Thieves"
     },
     {
       "type": "card",
@@ -90,41 +33,39 @@
     {
       "type": "card",
       "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "UK-Ireland box office posts November year-on-year increase ahead of Dunesday in December",
-      "body": "Year to date now 21% ahead of 2025 as ‘Hunger Games’ heads up November.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/uk-ireland-box-office-posts-november-year-on-year-increase-ahead-of-dunesday-in-december/5223099.article"
+      "opener": "BBC Entertainment —",
+      "hook": "Trump posthumously pardons jazz legend Billie Holiday",
+      "body": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1984 —",
-      "hook": "Sri Lankan Civil War: Sri Lankan Army soldiers kill 107–150 civilians in Mannar.",
-      "body": "The Sri Lankan civil war was fought from 1983 to 2009. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sri_Lanka_North_Eastern_Province_locator_map.svg/330px-Sri_Lanka_North_Eastern_Province_locator_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The best crime and thrillers of 2026",
+      "body": "<p>Murder solved through crossword clues; new adventures for Miss Marple, James Bond and George Smiley; a thrilling debut set in 1970s Glasgow and more</p><p>Freida McFadden’s reign has continued unabated this year; she was the UK’s bestsel",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "Okay, this one's fun —",
-      "hook": "Wanderer of the Wasteland is a 1935 American Western film directed by Otho Lovering and written by Stuart Anthony.",
-      "body": "It is based on the 1923 novel Wanderer of the Wasteland by Zane Grey. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1d/Wanderer_of_the_Wasteland_%281935_film%29.jpg/330px-Wanderer_of_the_Wasteland_%281935_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hook": "Robert Welch Herrick was an American novelist who was part of a new generation of American realists.",
+      "body": "His novels deal with the turbulence of industrialized society and the turmoil it can create in sensitive, isolated people. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Picture_of_Robert_Herrick.jpg/330px-Picture_of_Robert_Herrick.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Wanderer_of_the_Wasteland_(1935_film)"
+      "url": "https://en.wikipedia.org/wiki/Robert_Herrick_(novelist)"
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1110 —",
-      "hook": "An army led by Baldwin I of Jerusalem and Sigurd the Crusader of Norway captures Sidon at the end of the First Crusade.",
-      "body": "Baldwin I was the first count of Edessa from 1098 to 1100 and king of Jerusalem from 1100 to his death in 1118. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Baldwin_1_of_Jerusalem.jpg/330px-Baldwin_1_of_Jerusalem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem"
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "UK-Ireland box office posts November year-on-year increase ahead of Dunesday in December",
+      "body": "Year to date now 21% ahead of 2025 as ‘Hunger Games’ heads up November.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/news/uk-ireland-box-office-posts-november-year-on-year-increase-ahead-of-dunesday-in-december/5223099.article"
     },
     {
       "type": "card",
@@ -138,22 +79,51 @@
     {
       "type": "card",
       "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "Gangubai Kathiawadi is a 2022 Indian Hindi-language biographical crime drama film directed by Sanjay Leela Bhansali and produced by Bhansali and Jayantilal Gada.",
-      "body": "Based on the book Mafia Queens of Mumbai by S. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/8/89/Gangubai_Kathiawadi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "opener": "You probably never noticed this —",
+      "hook": "The Death of William Posters is a 1965 novel by the British writer Alan Sillitoe.",
+      "body": "It is the first in a trilogy featuring the Nottingham factory worker Frank Dawley, followed by A Tree on Fire (1967) and The Flame of Life (1974). Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/3/33/The_Death_of_William_Posters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gangubai_Kathiawadi"
+      "url": "https://en.wikipedia.org/wiki/The_Death_of_William_Posters"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Too Much Money is the last novel written by Dominick Dunne, published posthumously in the year of his death 2009.",
+      "body": "A roman à clef, its protagonist, August (Gus) Bailey, is an alter ego of the author. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/b/b9/Too_Much_Money.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Too_Much_Money_(novel)"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1808 —",
-      "hook": "Napoleonic Wars: Under the orders by commander Tomás de Morla, the city of Madrid surrenders to French Emperor Napoleon I after a 4 day long siege.",
-      "body": "The Peninsular War (1808–1814) was fought in the Iberian Peninsula by the Iberian nations Spain and Portugal, along with the United Kingdom, against the invading and occupying forces of the First French Empire during the Napoleonic Wars. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Peninsular_war_collage.jpg/330px-Peninsular_war_collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Peninsular_War"
+      "opener": "File under 'wait, really?' —",
+      "hook": "It has had three editors: Lester Breslow, Gilbert S.",
+      "body": "The Annual Review of Public Health is a peer-reviewed academic journal that publishes review articles about public health, including epidemiology, biostatistics, occupational safety and health, environmental health, and health policy. One of those things you c",
+      "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Annual_Review_of_Public_Health_journal_cover.png/330px-Annual_Review_of_Public_Health_journal_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Annual_Review_of_Public_Health"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "US federal incentive will have major impact on global production sector, says Olsberg SPI",
+      "body": "Olsberg SPI consultant Joe Stirling Lee said the federal tax credit is “highly competitive”.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/news/us-federal-incentive-will-have-major-impact-on-global-production-sector-says-olsberg-spi/5223096.article"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Franklyn Roger Margason who used the pseudonym of Dorien Grey, was an openly gay American author,.",
+      "body": "Margason served in the U.S. One of those things you can't un-know.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Roger_Margason"
     }
   ]
 }
