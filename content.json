@@ -1,45 +1,114 @@
 {
-  "generated": "2026-12-18T20:10:51.085Z",
-  "count": 19,
+  "generated": "2026-12-18T23:57:24.493Z",
+  "count": 20,
   "items": [
     {
       "type": "card",
       "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "T790M, also known as Thr790Met, is a gatekeeper mutation of the epidermal growth factor receptor (EGFR).",
-      "body": "The mutation substitutes a threonine (T) with a methionine (M) at position 790 of exon 20, affecting the ATP binding pocket of the EGFR kinase domain. Bring it up somewhere. Watch the reaction.",
-      "img": null,
+      "opener": "Here's one for the group chat —",
+      "hook": "Wolf Hall is a 2009 historical novel by English author Hilary Mantel, published by Fourth Estate, named after the Seymour family's seat of Wolfhall, or Wulfhall, in Wiltshire.",
+      "body": "The novel won both the Booker Prize and the National Book Critics Circle Award. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/ed/Wolf_Hall_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/T790M"
+      "url": "https://en.wikipedia.org/wiki/Wolf_Hall"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1977 —",
-      "hook": "SA de Transport Aérien Flight 730 crashes near Madeira Airport in Funchal, Madeira, Portugal, killing 36.",
-      "body": "SA de Transport Aérien Flight 730 was a Sud Aviation SE-210 Caravelle 10R aircraft, registered as HB-ICK, that crashed on approach to Funchal Airport, Madeira, on December 18, 1977. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/SATA_Sud_SE-210_Caravelle_10B1R_take_off_at_Gatwick.jpg/330px-SATA_Sud_SE-210_Caravelle_10B1R_take_off_at_Gatwick.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "File under 'wait, really?' —",
+      "hook": "He played college football for the Alabama Crimson Tide and Louisiana–Monroe Warhawks.",
+      "body": "Derrick Gore is an American professional football running back. Worth a quiet trip down the rabbit hole.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Derrick_Gore"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1944 —",
+      "hook": "The Supreme Court of the United States issued its decision in Korematsu v. United States supporting Franklin D. Roosevelt's Executive Order 9066 which cleared the way for the incarceration of nearly all 120,000 Japanese Americans, two-thirds of whom were U.S. citizens, born and raised in the United States.",
+      "body": "The Supreme Court of the United States, commonly known as the Supreme Court or SCOTUS, is the highest court in the federal judiciary of the United States. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/330px-Seal_of_the_United_States_Supreme_Court.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/SA_de_Transport_A%C3%A9rien_Flight_730"
+      "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1833 —",
+      "hook": "The national anthem of the Russian Empire, \"God Save the Tsar!\", is first performed.",
+      "body": "A national anthem is a patriotic musical composition symbolizing and evoking eulogies of the history and traditions of a country or nation. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Image-Inno_di_Mameli_2.jpg/330px-Image-Inno_di_Mameli_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/National_anthem"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-      "body": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss"
+      "opener": "The Guardian · Books —",
+      "hook": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "body": "<p>Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books</p><p>Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, accord",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Ask Me Anything is a 2014 American drama film written and directed by Allison Burnett, based on his novel Undiscovered Gyrl.",
+      "body": "The film stars Britt Robertson, Justin Long, Martin Sheen, Christian Slater, Robert Patrick, and Max Carver. One of those things you can't un-know.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ask_Me_Anything_(film)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
+      "body": "<p>Writers and Guardian readers discuss the titles they have read over the last month. Join the conversation in the comments</p><p>Years ago, a teacher told me that a story can be described in two modes: a person takes a trip or a person co",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1499 —",
-      "hook": "A rebellion breaks out in Alpujarras in response to the forced conversions of Muslims in Spain. [citation needed ]",
-      "body": "The first rebellion of the Alpujarras of 1499–1501 was a series of uprisings by the Muslim population of the Kingdom of Granada, Crown of Castile against their Catholic rulers. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Reino_de_Granada_loc_1590.svg/330px-Reino_de_Granada_loc_1590.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1271 —",
+      "hook": "Kublai Khan renames his empire \"Yuan\" (元 yuán), officially marking the start of the Yuan dynasty of Mongolia and China.",
+      "body": "Kublai Khan, also known by his temple name as the Emperor Shizu of Yuan and his regnal name Setsen Khan, was the founder and first emperor of the Mongol-led Yuan dynasty of China. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg/330px-YuanEmperorAlbumKhubilaiPortrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Rebellion_of_the_Alpujarras_(1499%E2%80%931501)"
+      "url": "https://en.wikipedia.org/wiki/Kublai_Khan"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "The Watsons is an abandoned novel by Jane Austen, probably begun about 1803.",
+      "body": "There have been a number of arguments advanced as to why she did not complete it, and other authors have since attempted the task. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/The_Watsons_Manuscript.jpg/330px-The_Watsons_Manuscript.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Watsons"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Published in 1997, Country of the Blind is Christopher Brookmyre's second novel.",
+      "body": "Following the adventures of Quite Ugly One Morning, the storyline finds Parlabane living in domestic bliss and about to get married. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/5/58/Countryoftheblind1997.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Country_of_the_Blind"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Doctor in the House is a 1954 British comedy film directed by Ralph Thomas and starring Dirk Bogarde, Kenneth More, Donald Sinden, Donald Houston and James Robertson Justice.",
+      "body": "It was produced by Betty Box. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/e4/Doctor_in_the_House_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Doctor_in_the_House_(film)"
     },
     {
       "type": "card",
@@ -54,136 +123,77 @@
     {
       "type": "card",
       "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
-      "body": "<p>You need a degree in Marvel studies to enjoy its latest superhero outing – but charming sci-fi Project Hail Mary and the refreshingly simple Star Wars: Starfighter are beacons of hope for next year</p><p>What did we learn about Hollywood",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "007 will return - James Bond game sequel revealed to be in the works",
-      "body": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
+      "opener": "The Guardian · Books —",
+      "hook": "The 100 best novels of all time",
+      "body": "<p><em>The top 100 novels of all time published in English, as voted for by authors, critics and academics worldwide. How many have you read?</em></p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels-of-all-time"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "The Guardian · Books —",
-      "hook": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
-      "body": "<p>He was sampled by Mariah Carey and inspired REM – but the composer remained intensely private until this memoir</p><p>Influential Japanese musician Ryuichi Sakamoto is perhaps best known for the ghostly theme to the David Bowie-starring ",
+      "hook": "The Winter Guest by Sarah Moss audiobook review – a festive tale of reckless confessions",
+      "body": "<p>Actor Niamh Cusack captures the intimacy of this tense novella, in which two strangers open up about the worst things they’ve ever done</p><p>It’s Christmas Eve on the west coast of Ireland and a snowstorm is swirling outside. Two strang",
       "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament"
+      "url": "https://www.theguardian.com/books/2026/dec/17/the-winter-guest-by-sarah-moss-audiobook-review-a-festive-tale-of-reckless-confessions"
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "VY Canis Majoris is an extreme oxygen-rich red hypergiant or red supergiant and pulsating variable star 1.2 kiloparsecs from the Solar System in the slightly southern constellation of Canis Major.",
-      "body": "It is one of the largest known stars, one of the most luminous and massive red supergiants, and one of the most luminous stars in the Milky Way. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/VY_Canis_Majoris%2C_Rutherford_Observatory%2C_07_September_2014.jpeg/330px-VY_Canis_Majoris%2C_Rutherford_Observatory%2C_07_September_2014.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/VY_Canis_Majoris"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "Fauquier White Sulphur Springs was a resort area located in Fauquier County, Virginia.",
-      "body": "Established in the 19th century, it was renowned for its mineral springs, which were purported to cure many diseases. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Album_of_Virginia_%281858%29_%2814778372282%29.jpg/330px-Album_of_Virginia_%281858%29_%2814778372282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Fauquier_White_Sulphur_Springs"
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "body": "<p>Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career</p><p>Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in ",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1271 —",
-      "hook": "Kublai Khan renames his empire \"Yuan\" (元 yuán), officially marking the start of the Yuan dynasty of Mongolia and China.",
-      "body": "Kublai Khan, also known by his temple name as the Emperor Shizu of Yuan and his regnal name Setsen Khan, was the founder and first emperor of the Mongol-led Yuan dynasty of China. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg/330px-YuanEmperorAlbumKhubilaiPortrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Kublai_Khan"
+      "opener": "Okay, this one's fun —",
+      "hook": "A member of the Democratic Party, he previously served as the 38th governor of Wisconsin from 1971 to 1977.",
+      "body": "Patrick Joseph Lucey was an American politician who served as the United States ambassador to Mexico from 1977 to 1979. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Patrick_Lucey.png/330px-Patrick_Lucey.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Lucey"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1999 —",
-      "hook": "NASA launches into orbit the Terra platform carrying five Earth Observation instruments, including ASTER, CERES, MISR, MODIS and MOPITT.",
-      "body": "The National Aeronautics and Space Administration is an independent agency of the U.S. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1878 —",
+      "hook": "The Al-Thani family become the rulers of the state of Qatar.",
+      "body": "The House of Thani is the ruling family of Qatar, with origins tracing back to the Adnanite Banu Tamim tribe. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Emblem_of_Qatar-2022.svg/330px-Emblem_of_Qatar-2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/NASA"
+      "url": "https://en.wikipedia.org/wiki/House_of_Thani"
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "In software engineering and development, a software metric is a standard of measure of a degree to which a software system or process possesses some property.",
-      "body": "Even if a metric is not a measurement, often the two terms are used as synonyms. The world is stranger than it lets on.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Software_metric"
+      "cat": "history",
+      "opener": "On this day in 1935 —",
+      "hook": "The Lanka Sama Samaja Party is founded in Ceylon.",
+      "body": "The Lanka Sama Samaja Party, often abbreviated as LSSP, is a major Trotskyist political party in Sri Lanka. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/LankaSamaSamajaLogo.png/330px-LankaSamaSamajaLogo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Lanka_Sama_Samaja_Party"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "BBC Entertainment —",
-      "hook": "Avengers director tells fans to 'form your own opinions' following poor reviews",
-      "body": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+      "hook": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "body": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2015 —",
-      "hook": "Kellingley Colliery, the last deep coal mine in Great Britain, closes.",
-      "body": "Kellingley Colliery, known affectionately as the 'Big K', was a deep coal mine in North Yorkshire, England, 3.6 miles (5.8 km) east of Ferrybridge power station. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kellingley_Colliery_-_geograph.org.uk_-_579893.jpg/330px-Kellingley_Colliery_-_geograph.org.uk_-_579893.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Kellingley_Colliery"
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "True Brit collapse: details emerge of beleaguered distributor’s financial challenges",
-      "body": "Uncertainty remains over several films still to be released on the company’s slate.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/true-brit-collapse-details-emerge-of-beleaguered-distributors-financial-challenges/5223477.article"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Måns Petter Albert Sahlén Zelmerlöw is a Swedish singer and television presenter.",
-      "body": "He took part in Idol 2005, eventually finishing fifth, won the first season of Let's Dance, and scored a hit with his 2007 song \"Cara Mia\", which was his entry in that year's Melodifestivalen. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Melodifestivalen_2025_delt%C3%A4vling_4_Malm%C3%B6_M%C3%A5ns_Zelmerl%C3%B6w_presentation_03.jpg/330px-Melodifestivalen_2025_delt%C3%A4vling_4_Malm%C3%B6_M%C3%A5ns_Zelmerl%C3%B6w_presentation_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/M%C3%A5ns_Zelmerl%C3%B6w"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Culture —",
-      "hook": "Jimmy Kimmel on Congress overriding Trump’s Epstein files veto: ‘Maga fever has finally broken’",
-      "body": "<p>Late-night hosts discussed the unforced error of Trump vetoing the second Epstein files transparency act, which was quickly overruled by Congress</p><p>Late-night hosts dissected <a href=\"https://www.theguardian.com/us-news/donaldtrump\">",
-      "src": "The Guardian · Culture",
-      "url": "https://www.theguardian.com/culture/2026/dec/18/jimmy-kimmel-epstein-veto-trump"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Born to a Dutch mother and Filipino sea-captain father in a family of seafarers, she works with video, sound and installation to explore histories of migration, labour, identity and environmental degradation.",
-      "body": "Martha Atienza is a Dutch-Filipino video artist born in Manila. One of those things you can't un-know.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Martha_Atienza"
+      "opener": "The Guardian · Books —",
+      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
+      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
     }
   ]
 }
