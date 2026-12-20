@@ -1,132 +1,64 @@
 {
-  "generated": "2026-12-19T22:36:49.523Z",
-  "count": 18,
+  "generated": "2026-12-20T01:29:45.589Z",
+  "count": 20,
   "items": [
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Isabel Boyer Gillies is an American author and actress.",
-      "body": "She played Kathy Stabler, Elliot Stabler's wife in Law & Order: Special Victims Unit. One of those things you can't un-know.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Isabel_Gillies"
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "Christmas in a brothel: from Munch to Leonardo, five festive masterpieces too disturbing for Christmas cards",
+      "body": "<p>A semi-naked antichrist peeping into the stable, three very stupid kings, a bunch of resurrected corpses hugging angels … these yuletide paintings will have you spluttering into your mince pies</p><p>There’s nothing like a painting by an",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/18/christmas-brothel-munch-leonardo-five-festive-masterpieces-cards"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "French Silk is a 1994 television film directed by Noel Nosseck and produced for ABC.",
-      "body": "One of those things you can't un-know.",
-      "img": null,
+      "opener": "Bet you didn't know —",
+      "hook": "The Death Dealers is a 1958 mystery novel by American writer Isaac Asimov.",
+      "body": "Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Death_Dealers_%28Isaac_Asimov_novel%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/French_Silk_(film)"
+      "url": "https://en.wikipedia.org/wiki/The_Death_Dealers"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1957 —",
+      "hook": "The initial production version of the Boeing 707 makes its first flight.",
+      "body": "The Boeing 707 is an early American long-range narrow-body airliner, the first jetliner developed and produced by Boeing Commercial Airplanes. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Boeing_707-321B_Pan_Am_Freer.jpg/330px-Boeing_707-321B_Pan_Am_Freer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Boeing_707"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "‘I’ll have my head up a turkey, pretending I’m not on TV!’ Janet McTeer on magic, monsters and coping with Harry Potter nerves",
+      "body": "<p>Meet the new Minerva McGonagall! As Harry Potter prepares to set the world ablaze, the star talks about joining the mega-franchise at the age of 65, her fears about all the attention – and being upstaged by a cat</p><p>As befits the high",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/janet-mcteer-harry-potter-tv-series-interview"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 1984 —",
-      "hook": "The Sino-British Joint Declaration, stating that China would resume the exercise of sovereignty over Hong Kong and the United Kingdom would restore Hong Kong to China with effect from July 1, 1997, is signed in Beijing by Deng Xiaoping and Margaret Thatcher.",
-      "body": "The Sino-British Joint Declaration was a bilateral treaty signed in 1984 between the governments of China and the United Kingdom on the Hong Kong handover to be taken place on 1 July 1997. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Great_Hall_of_the_People_%E4%BA%BA%E6%B0%91%E5%A4%A7%E4%BC%9A%E5%A0%82_%28Tomoaki_INABA%29_-_Flickr.jpg/330px-Great_Hall_of_the_People_%E4%BA%BA%E6%B0%91%E5%A4%A7%E4%BC%9A%E5%A0%82_%28Tomoaki_INABA%29_-_Flickr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hook": "Disappearance of Jonelle Matthews from Greeley, Colorado. Her remains were discovered on July 23, 2019, located about 24 km (15 mi) southeast of Jonelle's home. The cause of death \"was a gunshot wound to the head.\"",
+      "body": "Jonelle Renee Matthews was a 12-year-old American girl who disappeared near Greeley, Colorado, on December 20, 1984. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/01/Jonelle_Matthews.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Justin Timberlake tells documentary he was abused as a toddler",
-      "body": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "Six talking points for the US film industry in 2027",
-      "body": "The next steps for the US federal incentive, which companies could merge next, and the impact of Netflix’s refreshed film team.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/six-talking-points-for-the-us-film-industry-in-2027/5223461.article"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "Global box office predicted to dip slightly in 2027",
-      "body": "Annual total to reach $34.9bn, down less than 2% on 2026, say experts.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/global-box-office-predicted-to-dip-slightly-in-2027/5223539.article"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "New Scientist —",
-      "hook": "US-approved nerve stimulator may not actually help children with ADHD",
-      "body": "A medical device that was the first to be approved in the US for children with ADHD increasingly seems to have no benefits, but some researchers stand by its potential",
-      "src": "New Scientist",
-      "url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+      "url": "https://en.wikipedia.org/wiki/Murder_of_Jonelle_Matthews"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1995 —",
-      "hook": "The United States Government restores federal recognition to the Nottawaseppi Huron Band of Potawatomi Native American tribe.",
-      "body": "The Nottawaseppi Huron Band of Potawatomi (NHBP) is a federally-recognized tribe of Potawatomi in the United States. The world is stranger than it lets on.",
-      "img": null,
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Nottawaseppi_Huron_Band_of_Potawatomi"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1961 —",
-      "hook": "India annexes Daman and Diu, part of Portuguese India.",
-      "body": "The Republic of India annexed the Portuguese State of India, the then Portuguese Indian territories of Goa, Daman and Diu, starting with the armed action carried out by the Indian Armed Forces in December 1961. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/IN-GDD.svg/330px-IN-GDD.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Indian_annexation_of_Goa"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1924 —",
-      "hook": "German serial killer Fritz Haarmann is sentenced to death for a series of murders.",
-      "body": "Friedrich Heinrich Karl \"Fritz\" Haarmann was a German serial rapist and serial killer, known as the Butcher of Hanover, the Vampire of Hanover and the Wolf Man, who committed the sexual assault, murder, mutilation and dismemberment of at least twenty-four young men and boys in the city of Hanover between 1918 and 1924. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Friedrich_Haarmann.jpg/330px-Friedrich_Haarmann.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Fritz_Haarmann"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "The Dark Tower: The Gunslinger is a dark-fantasy novel by American author Stephen King.",
-      "body": "It is the first volume in his Dark Tower series. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_Dark_Tower_%E2%80%93_The_Gunslinger_%281982%29_front_cover%2C_first_edition.jpg/330px-The_Dark_Tower_%E2%80%93_The_Gunslinger_%281982%29_front_cover%2C_first_edition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Dark_Tower%3A_The_Gunslinger"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "The Philco Television Playhouse is an American television anthology series that was broadcast live on NBC from 1948 to 1955.",
-      "body": "Produced by Fred Coe, the series was sponsored by Philco. The world is stranger than it lets on.",
+      "opener": "You probably never noticed this —",
+      "hook": "This Code recodified Czech private law and replaced the previous Civil Code of 1964, enacted during the period of communist Czechoslovakia, which, in an amended form, still remains in force in Slovakia today.",
+      "body": "The Czech Civil Code was promulgated on 3 February 2012 and entered into force on 1 January 2014. Worth a quiet trip down the rabbit hole.",
       "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Philco_Television_Playhouse"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1932 —",
-      "hook": "BBC World Service begins broadcasting as the BBC Empire Service.",
-      "body": "The BBC World Service is a British public service broadcaster owned and operated by the BBC. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BBC_World_Service_2022_%28Boxed%29.svg/330px-BBC_World_Service_2022_%28Boxed%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/BBC_World_Service"
+      "url": "https://en.wikipedia.org/wiki/Czech_Civil_Code"
     },
     {
       "type": "card",
@@ -140,40 +72,128 @@
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1900 —",
-      "hook": "French parliament votes amnesty for all involved in scandalous army treason trial known as Dreyfus affair.",
-      "body": "The Dreyfus affair was a political scandal that divided the Third French Republic from 1894 until its resolution in 1906. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Alfred_Dreyfus_%281859-1935%29_-_photo_originale.jpg/330px-Alfred_Dreyfus_%281859-1935%29_-_photo_originale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 69 —",
+      "hook": "Antonius Primus enters Rome to claim the title of Emperor for Nero's former general Vespasian.",
+      "body": "AD 69 (LXIX) was a common year starting on Sunday of the Julian calendar. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Roman_Empire_69.svg/330px-Roman_Empire_69.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Dreyfus_affair"
+      "url": "https://en.wikipedia.org/wiki/AD_69"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "The Indian giant squirrel or Malabar giant squirrel is a large multi-coloured tree squirrel species endemic to forests and woodlands in India.",
-      "body": "It is a diurnal, arboreal, and mainly herbivorous squirrel. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Indian_giant_squirrel_in_Kuldiha_Wildlife_Sanctuary_March_2025_by_Tisha_Mukherjee_01.jpg/330px-Indian_giant_squirrel_in_Kuldiha_Wildlife_Sanctuary_March_2025_by_Tisha_Mukherjee_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "Okay, this one's fun —",
+      "hook": "The Moorchild is a 1996 children's novel by Eloise McGraw that centers on the life of a changeling girl.",
+      "body": "The novel draws heavily on Irish and European folklore about changelings, leprechauns, and fairies. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/6/63/The_Moorchild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Indian_giant_squirrel"
+      "url": "https://en.wikipedia.org/wiki/The_Moorchild"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "Six talking points for the US film industry in 2027",
+      "body": "The next steps for the US federal incentive, which companies could merge next, and the impact of Netflix’s refreshed film team.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/news/six-talking-points-for-the-us-film-industry-in-2027/5223461.article"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1987 —",
+      "hook": "In the worst peacetime sea disaster, the passenger ferry Doña Paz sinks after colliding with the oil tanker MT Vector in the Tablas Strait of the Philippines, killing an estimated 4,000 people (1,749 official).",
+      "body": "Doña Paz was a Japanese-built and Philippine-registered passenger ferry that sank after she collided with the oil tanker MT Vector on December 20, 1987. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Do%C3%B1a_Paz_at_Tacloban.jpg/330px-Do%C3%B1a_Paz_at_Tacloban.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Do%C3%B1a_Paz"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "The 50 best TV shows of 2026: No 2 – Widow’s Bay",
+      "body": "<p>It didn’t just deliver some of the scariest TV moments of the year, it also gave us some of the funniest. Add in the brilliant acting, and no wonder it won 14 Emmys</p><p>• <a href=\"https://uploads.guim.co.uk/2026/12/14/cult_eoy_TV_SHARE",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/the-50-best-tv-shows-of-2026-no-2-widows-bay"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1848 —",
+      "hook": "French presidential election: Having won the popular vote in a landslide, Louis Napoleon Bonaparte is inaugurated in the chamber of the National Assembly as the first (and only) president of the French Second Republic.",
+      "body": "Presidential elections were held for the first time in France on 10 and 11 December 1848, electing the first and only president of the Second Republic. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848_carte_par_d%C3%A9partements.svg/330px-%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848_carte_par_d%C3%A9partements.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/1848_French_presidential_election"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Marens lille ugle is a Norwegian children's book from 1957, written by Finn Havrevold.",
+      "body": "The story is about the young girl Maren and her rag owl, which needs comfort when Maren is anxious. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/d/d7/Marens_lille_ugle.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Marens_lille_ugle"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "File under 'wait, really?' —",
+      "hook": "Chain of Command is a techno-thriller novel, written by Marc Cameron and published on November 16, 2021.",
+      "body": "It is his fifth book in the Jack Ryan series, which is part of the Ryanverse featuring characters created by Tom Clancy. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/0e/Chain_of_Command_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chain_of_Command_(novel)"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 2007 —",
+      "hook": "Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days.",
+      "body": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg/330px-Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_II"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "Global box office predicted to dip slightly in 2027",
+      "body": "Annual total to reach $34.9bn, down less than 2% on 2026, say experts.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/news/global-box-office-predicted-to-dip-slightly-in-2027/5223539.article"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "Kamisama Game is a Japanese light novel series by Shū Miyazaki, with illustrations by Nanakusa.",
+      "body": "The first novel was released on June 30, 2005, and as of August 1, 2008, seven volumes have been published by Kadokawa Shoten under their Kadokawa Sneaker Bunko imprint. Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamisama_Game"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "BBC Entertainment —",
-      "hook": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "body": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "hook": "Justin Timberlake tells documentary he was abused as a toddler",
+      "body": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
       "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "West End star Kerry Ellis 'unnerved' after hotel staff entered room",
-      "body": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss"
+      "cat": "history",
+      "opener": "You probably never noticed this —",
+      "hook": "is a Japanese entertainment conglomerate, which was founded in 1998 by Susumu Fujita and headquartered in Shibuya, Tokyo.",
+      "body": "It is owned by Susumu Fujita with 20.50% interest; Fujita is the representative director, while Yusuke Hidaka is the executive vice president. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Abema_Towers_%281%29.png/330px-Abema_Towers_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CyberAgent"
     }
   ]
 }
