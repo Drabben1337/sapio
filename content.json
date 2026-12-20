@@ -1,55 +1,73 @@
 {
-  "generated": "2026-12-20T13:51:31.399Z",
-  "count": 19,
+  "generated": "2026-12-20T17:59:36.276Z",
+  "count": 18,
   "items": [
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Gift Rap is a Christmas compilation album released by Cross Movement Records on October 26, 2004.",
-      "body": "The album features artists associated with the label as well as guest performers. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/6/67/Gift_Rap.album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gift_Rap"
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "Claude conjectures have nothing to do with the big problems in biology",
+      "body": "Anthropic has released a list of potential biological discoveries made with the help of Claude AI agents, but they are trifling curiosities that don't address any big questions in biology",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1917 —",
-      "hook": "Cheka, the first Soviet secret police force, is founded.",
-      "body": "The All-Russian Extraordinary Commission, abbreviated as VChK, and commonly known as the Cheka, was the first Soviet secret police organization. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/GPU_5th_anniversary_emblem.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Cheka"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1968 —",
-      "hook": "The Zodiac Killer murders his first two officially confirmed victims, David Arthur Faraday and Betty Lou Jensen, on Lake Herman Road in Benicia, California, United States.",
-      "body": "The Zodiac Killer is an unidentified serial killer who murdered at least five people in the San Francisco Bay Area between December 1968 and October 1969. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Zodiac-Killer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Zodiac_Killer"
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "Fungus-infused wood glows in the dark",
+      "body": "Infecting blocks of wood with a bioluminescent fungus made them glow in the dark, which could be useful for eco-friendly lights or jewellery",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "The 1996 New Mexico Lobos football team was an American football team that represented the University of New Mexico in the Western Athletic Conference (WAC) during the 1996 NCAA Division I-A football season.",
-      "body": "In their fifth season under head coach Dennis Franchione, the Lobos compiled a 6–5 record and outscored opponents by a total of 331 to 280. The world is stranger than it lets on.",
+      "opener": "Okay, this one's fun —",
+      "hook": "Louis-François L'Héritier, also known as L'Héritier de l'Ain, was a French journalist, playwright, novelist, translator, and writer of historical and biographical works.",
+      "body": "Bring it up somewhere. Watch the reaction.",
       "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/1996_New_Mexico_Lobos_football_team"
+      "url": "https://en.wikipedia.org/wiki/Louis-Fran%C3%A7ois_L'H%C3%A9ritier"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1848 —",
+      "hook": "French presidential election: Having won the popular vote in a landslide, Louis Napoleon Bonaparte is inaugurated in the chamber of the National Assembly as the first (and only) president of the French Second Republic.",
+      "body": "Presidential elections were held for the first time in France on 10 and 11 December 1848, electing the first and only president of the Second Republic. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848_carte_par_d%C3%A9partements.svg/330px-%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848_carte_par_d%C3%A9partements.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/1848_French_presidential_election"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1995 —",
+      "hook": "American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board.",
+      "body": "American Airlines Flight 965 was a regularly scheduled flight from Miami International Airport in Miami, Florida, to Alfonso Bonilla Aragón International Airport in Cali, Colombia. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/AA965_main_wreckage_area_%28cropped%29.png/330px-AA965_main_wreckage_area_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "The Guardian · Books —",
-      "hook": "Elizabeth Gilbert: ‘The chaos and perversion of Alice in Wonderland creeped me out’",
-      "body": "<p>The Eat, Pray, Love author on how Pema Chödrön helped her through divorce and depression, the thrill of Vladimir Nabokov and being inspired by Hilary Mantel</p><p><strong>My earliest reading memory</strong> <br> I faked reading before I ",
+      "hook": "Tom Gauld on Scrooge – cartoon",
+      "body": "<p> </p> <a href=\"https://www.theguardian.com/books/picture/2026/dec/20/tom-gauld-on-scrooge-cartoon\">Continue reading...</a>",
       "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/18/elizabeth-gilbert-the-chaos-and-perversion-of-alice-in-wonderland-creeped-me-out"
+      "url": "https://www.theguardian.com/books/picture/2026/dec/20/tom-gauld-on-scrooge-cartoon"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "File under 'wait, really?' —",
+      "hook": "Never Flinch is a crime novel by American author Stephen King.",
+      "body": "The book was published on May 27, 2025, by Scribner. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/c/c1/Never_Flinch_Stephen_King_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Never_Flinch"
     },
     {
       "type": "card",
@@ -62,32 +80,81 @@
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "New Scientist —",
-      "hook": "The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant",
-      "body": "Adventures in space, disappearing ships and horrifying mutants all appear in Bethan Ackerley’s pick of the year’s best sci-fi films. But which was her favourite?",
-      "src": "New Scientist",
-      "url": "https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Here's one for the group chat —",
-      "hook": "Free to Choose: A Personal Statement is a 1980 book by economists Milton and Rose Friedman that advocates free market principles.",
-      "body": "It was a response to an earlier landmark book and television series The Age of Uncertainty, by the noted economist John Kenneth Galbraith. Bring it up somewhere. Watch the reaction.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/5/5a/Free_to_Choose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "The Good Shepherd is a 1955 British novel about naval warfare during World War II, by C.",
+      "body": "Forester, exploring the difficulties of the Battle of the Atlantic, specifically as seen through the eyes of the United States commander of an escort fleet during a 52-hour period: the crews' struggle against the sea, the enemy, and the exhaustion brought on b",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/e3/GoodShepherd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Free_to_Choose_(book)"
+      "url": "https://en.wikipedia.org/wiki/The_Good_Shepherd_(novel)"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1848 —",
-      "hook": "French presidential election: Having won the popular vote in a landslide, Louis Napoleon Bonaparte is inaugurated in the chamber of the National Assembly as the first (and only) president of the French Second Republic.",
-      "body": "Presidential elections were held for the first time in France on 10 and 11 December 1848, electing the first and only president of the Second Republic. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848_carte_par_d%C3%A9partements.svg/330px-%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1848_carte_par_d%C3%A9partements.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1951 —",
+      "hook": "The EBR-1 in Arco, Idaho becomes the first nuclear power plant to generate electricity. The electricity powered four light bulbs.",
+      "body": "Experimental Breeder Reactor I (EBR-I) is a decommissioned research reactor and U.S. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cf/EBR-1%2C_August_2012.jpg/330px-EBR-1%2C_August_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/1848_French_presidential_election"
+      "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Robin Furth is the personal research assistant to Stephen King and the author of Stephen King's The Dark Tower: A Complete Concordance, which was published by Scribner on December 5, 2006.",
+      "body": "It is a compilation of her two previous encyclopedic books dealing with King's magnum opus, The Dark Tower: A Concordance, volume I - which explores the first four books in King's series - and A Concordance II, which gives the reader definitions and explanatio",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Robin_Furth"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "ESA —",
+      "hook": "Evidence stacks up: Webb details some of first stars to form",
+      "body": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own ",
+      "src": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1940 —",
+      "hook": "Captain America Comics #1, containing the first appearance of the superhero Captain America, is published.",
+      "body": "Captain America Comics is a comic book series featuring the superhero character Captain America. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/9/9c/Captain_America_Comics-1_%28March_1941_Timely_Comics%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Mansfield Park is a 1983 British six-part television drama serial, made by the BBC, and adapted from Jane Austen's 1814 novel of the same name.",
+      "body": "The serial was the first screen adaptation of the novel. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/1/12/Mansfield_Park_1983_TV_serial_titlecard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mansfield_Park_(1983_serial)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+      "body": "<p>On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date</p><p>Some weekends at the AMC Empire in Times Square, one of the",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1917 —",
+      "hook": "Cheka, the first Soviet secret police force, is founded.",
+      "body": "The All-Russian Extraordinary Commission, abbreviated as VChK, and commonly known as the Cheka, was the first Soviet secret police organization. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/GPU_5th_anniversary_emblem.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Cheka"
     },
     {
       "type": "card",
@@ -101,89 +168,12 @@
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1999 —",
-      "hook": "Macau is handed over to China by Portugal.",
-      "body": "Macau or Macao is a special administrative region of China. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Macau.svg/330px-Flag_of_Macau.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1955 —",
+      "hook": "Cardiff is proclaimed the capital city of Wales, United Kingdom.",
+      "body": "Cardiff is the capital and largest city of Wales. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cardiff_Bay_WMC.jpg/330px-Cardiff_Bay_WMC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Macau"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "Toma Petre Ghițulescu was a Romanian engineer, politician, and Olympic bobsledder.",
-      "body": "He is known for being an officially-rehabilitated member of the Axis-aligned World War II-era Government of Marshal Ion Antonescu. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Prof.dr.ing._Toma_Petre_Ghitulescu.jpg/330px-Prof.dr.ing._Toma_Petre_Ghitulescu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Toma_Ghi%C8%9Bulescu"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "Kalfa was a general term in the Ottoman Empire for the women attendants and supervisors in service in the imperial palace.",
-      "body": "Novice girls had to await promotion to the rank of kalfa. The world is stranger than it lets on.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Kalfa_(harem_title)"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Need a last-minute Christmas present? The best books to give every type of reader",
-      "body": "<p>What to buy the spy fiction fan who’s finished the Slow Horses series, or the Booker‑inspired newcomer to weird fiction? A guide to literary stocking-fillers for everyone in your life</p><p>Christmas is, I think we can all agree, a compl",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The best recent crime and thrillers – review roundup",
-      "body": "<p>A Knock at the Door by Louise Candlish; The Patriot by Ajay Chowdhury; The Christmas Tree Murders by Katie Lumsden; The Advent of Death by Alexandra Benedict; The Murdered Husband Returns by Mina Sakurai</p><p><strong><a href=\"https://gu",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/18/the-best-recent-and-thrillers-review-roundup"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1192 —",
-      "hook": "Richard I of England is captured and imprisoned by Leopold V of Austria on his way home to England after the Third Crusade.",
-      "body": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg/330px-Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Richard_I_of_England"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "The 1881 Minnesota gubernatorial election was held on November 8, 1881, to elect the governor of Minnesota.",
-      "body": "Incumbent governor John S. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/1881_Minnesota_gubernatorial_election_results_map_by_county.svg/330px-1881_Minnesota_gubernatorial_election_results_map_by_county.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/1881_Minnesota_gubernatorial_election"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1046 —",
-      "hook": "Emperor Henry III convenes the synod of Sutri to mediate between different claimants to the papacy.",
-      "body": "Henry III, called Heinrich the Pious, was Holy Roman Emperor from 1046 until his death in 1056. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Heinrich_III._%28HRR%29_Miniatur.jpg/330px-Heinrich_III._%28HRR%29_Miniatur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Henry_III%2C_Holy_Roman_Emperor"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-      "body": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss"
+      "url": "https://en.wikipedia.org/wiki/Cardiff"
     }
   ]
 }
