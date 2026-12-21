@@ -1,239 +1,66 @@
 {
-  "generated": "2026-12-21T00:47:10.867Z",
-  "count": 26,
+  "generated": "2026-12-21T06:31:20.518Z",
+  "count": 20,
   "items": [
     {
       "type": "card",
       "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "The Torch is a science fiction novel by author Jack Bechdolt.",
+      "body": "It was first published in book form in 1948 by Prime Press in an edition of 3,000 copies. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/f/f1/Torch_bechdolt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Torch_(novel)"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Here's one for the group chat —",
+      "hook": "Kelley Eskridge is an American writer of fiction, non-fiction and screenplays.",
+      "body": "Her work is generally regarded as speculative fiction and is associated with the more literary edge of the category, as well as with the category of slipstream fiction. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kelley_Eskridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kelley_Eskridge"
+    },
+    {
+      "type": "card",
+      "cat": "books",
       "opener": "Okay, this one's fun —",
-      "hook": "Darul Uloom Deoband is an Islamic seminary in Deoband, Uttar Pradesh, India, established on 15 Muharram 1283 AH / 31 May 1866, in the aftermath of the 1857 revolt, through the efforts of Sayyid Muhammad Abid and other local scholars and notables.",
-      "body": "Muhammad Qasim Nanautawi is later described in historiography as the seminary’s intellectual guide and principal founder. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/4/4f/Darul_Uloom_Deoband_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hook": "Ma Mère is a 2004 erotic drama film written and directed by Christophe Honoré, based on the posthumous 1966 novel of the same name by French author Georges Bataille.",
+      "body": "The film follows the incestuous relationship between a 17-year-old boy and his attractive, promiscuous, 43-year-old mother. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/d/d6/Ma_m%C3%A8re_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Darul_Uloom_Deoband"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "body": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://en.wikipedia.org/wiki/Ma_M%C3%A8re"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "You probably never noticed this —",
-      "hook": "It was the fourth year in the reign of King Vajiralongkorn, and is reckoned as year 2562 in the Buddhist Era.",
-      "body": "The year 2019 is the 238th year of the Rattanakosin Kingdom of Thailand. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Vajiralongkorn_April_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/2019_in_Thailand"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The 100 best novels of all time",
-      "body": "<p><em>The top 100 novels of all time published in English, as voted for by authors, critics and academics worldwide. How many have you read?</em></p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels-of-all-time"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "Yoshifumi Kondō was a Japanese animator who worked for Studio Ghibli in his last years.",
-      "body": "He was born in Gosen, Niigata Prefecture, Japan. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/9/9f/Yoshifumi_kondo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Yoshifumi_Kond%C5%8D"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1907 —",
-      "hook": "The Chilean Army commits a massacre of at least 2,000 striking saltpeter miners in Iquique, Chile.",
-      "body": "The Chilean Army is the land arm of the Chilean Armed Forces. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Coat_of_arms_of_the_Chilean_Army.svg/330px-Coat_of_arms_of_the_Chilean_Army.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1988 —",
+      "hook": "A bomb explodes on board Pan Am Flight 103 over Lockerbie, Dumfries and Galloway, Scotland, killing 270. This is to date the deadliest air disaster to occur on British soil.",
+      "body": "Pan Am Flight 103 was a regularly scheduled Pan Am flight from Frankfurt to Detroit, with stopovers in London and New York City. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg/330px-Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Chilean_Army"
+      "url": "https://en.wikipedia.org/wiki/Pan_Am_Flight_103"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "You probably never noticed this —",
-      "hook": "Hornstedtia havilandii, also known as panyun or telidus, is a species of flowering plant, a perennial tropical forest herb in the ginger family, that is endemic to Borneo.",
-      "body": "One of those things you can't un-know.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Hornstedtia_havilandii"
-    },
-    {
-      "type": "card",
-      "cat": "geography",
       "opener": "Bet you didn't know —",
-      "hook": "Before 1965, the area was part of the historic county of Essex.",
-      "body": "Channelsea Island is a small man-made island in the centre of the Channelsea River in East London, near Three Mills Island in the London Borough of Newham. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Channelsea_River_%28Channelsea_Island%29.jpg/330px-Channelsea_River_%28Channelsea_Island%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hook": "Completed in 2006, the LS1, initially using a 6-litre Ford V8 engine, made its racing debut at the last race of the year at Jarama, driven by the driver-constructor himself and by Xavier Pompidou as co-driver.",
+      "body": "The Lavaggi LS1 is a Le Mans Prototype (LMP1) built by Scuderia Lavaggi of the former F1 driver Giovanni Lavaggi. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lavaggi_LS1_Spa_2009.JPG/330px-Lavaggi_LS1_Spa_2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Channelsea_Island"
+      "url": "https://en.wikipedia.org/wiki/Lavaggi_LS1"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1832 —",
-      "hook": "Egyptian–Ottoman War: Egyptian forces decisively defeat Ottoman troops at the Battle of Konya.",
-      "body": "The First Egyptian–Ottoman War or First Syrian War (1831–1833) was a military conflict between the Ottoman Empire and Egypt brought about by Muhammad Ali Pasha's demand to the Sublime Porte for control of Greater Syria, as reward for aiding the Sultan during the Greek War of Independence. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D0%BA%D0%BE-%D1%82%D1%83%D1%80%D0%B5%D1%86%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Ottoman_War_(1831%E2%80%931833)"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
-      "body": "<p>Writers and Guardian readers discuss the titles they have read over the last month. Join the conversation in the comments</p><p>Years ago, a teacher told me that a story can be described in two modes: a person takes a trip or a person co",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Geneviève Bujold obituary",
-      "body": "<p>Canadian actor best known for her roles in the films Anne of the Thousand Days and Dead Ringers</p><p>Geneviève Bujold, who has died aged 84, gave a spirited performance as Anne Boleyn opposite <a href=\"https://www.theguardian.com/film/r",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/20/genevieve-bujold-obituary"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "qutebrowser is a web browser for the operating systems Linux, Windows, and macOS, with vim-style key bindings and a minimal graphical user interface (GUI).",
-      "body": "It is keyboard-driven and is inspired by similar software such as Vimperator and dwb. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Qutebrowser-screenshot.png/330px-Qutebrowser-screenshot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Qutebrowser"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
-      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
-    },
-    {
-      "type": "card",
-      "cat": "geography",
-      "opener": "You probably never noticed this —",
-      "hook": "One of the highest peaks on the Sunshine Coast, it rises to an elevation of 1739 metres (5705 ft), with a prominence of 1164 metres (3819 ft).",
-      "body": "Tetrahedron Peak is a mountain in British Columbia, Canada. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tetrahedron_Peak.jpg/330px-Tetrahedron_Peak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Tetrahedron_Peak"
-    },
-    {
-      "type": "card",
-      "cat": "geography",
-      "opener": "File under 'wait, really?' —",
-      "hook": "Discovered by the United States Antarctic Service (USAS) (1939–41) and named by the Advisory Committee on Antarctic Names (US-ACAN) for Sir Ernest Shackleton, British Antarctic explorer.",
-      "body": "Shackleton Glacier is a major Antarctic glacier, over 60 nautical miles long and from 5 to 10 nautical miles wide, descending from the Antarctic Plateau from the vicinity of Roberts Massif and flowing north through the Queen Maud Mountains to enter the Ross Ic",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Defense.gov_News_Photo_960122-N-1259S-005.jpg/330px-Defense.gov_News_Photo_960122-N-1259S-005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Shackleton_Glacier"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1620 —",
-      "hook": "Plymouth Colony: William Bradford and the Mayflower Pilgrims land near what is now known as Plymouth Rock in Plymouth, Massachusetts.",
-      "body": "Plymouth Colony was the first permanent English colony in New England, founded in 1620, and the third permanent English colony in America, after Newfoundland and the Jamestown Colony. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Plymouth_Colony_map.svg/330px-Plymouth_Colony_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Plymouth_Colony"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
-      "body": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
-      "body": "<p>You need a degree in Marvel studies to enjoy its latest superhero outing – but charming sci-fi Project Hail Mary and the refreshingly simple Star Wars: Starfighter are beacons of hope for next year</p><p>What did we learn about Hollywood",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Completed in 1941, she took part in the Channel Dash in early 1942 as flagship of the escort force.",
-      "body": "Z29 was one of fifteen Type 1936A destroyers built for the Kriegsmarine during World War II. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Z_29-ZerstoererTyp36A-USN_Photo_from_1945.jpg/330px-Z_29-ZerstoererTyp36A-USN_Photo_from_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/German_destroyer_Z29"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2012 —",
-      "hook": "2012 phenomenon: Festivities are held in parts of Mesoamerica to commemorate the conclusion of b'ak'tun 13, a roughly 5,126-year-long cycle in the Mesoamerican Long Count Calendar whose passing many New Age spiritualists had earlier held to portend a variety of cataclysmic or transformative events.",
-      "body": "The 2012 phenomenon was a range of eschatological beliefs that cataclysmic or transformative events would occur on or around 21 December 2012. One of those things you can't un-know.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/East_side_of_stela_C%2C_Quirigua.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/2012_phenomenon"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "\"You in Your Small Corner\" is a British television play shown in the Play of the Week series on the Independent Television (ITV) on 5 June 1962.",
-      "body": "It was formerly believed to include the first televised interracial kiss on British television until the rediscovery of an earlier interracial kiss featuring the same male actor in an ITV broadcast of Hot Summer Night on 1 February 1959. Worth a quiet trip dow",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/You_in_Your_Small_Corner"
-    },
-    {
-      "type": "card",
-      "cat": "books",
       "opener": "Here's one for the group chat —",
-      "hook": "Arjun Appadurai FRAI is an Indian-American anthropologist who has been recognized as a major theorist in globalization studies.",
-      "body": "He is an elected fellow of the Royal Anthropological Institute of Great Britain and Ireland. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Arjun_Appadurai%2C_2009_%28cropped%29.jpg/330px-Arjun_Appadurai%2C_2009_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hook": "US 30 runs through several towns including Collingswood, Berlin, Hammonton, Egg Harbor City, and Absecon.",
+      "body": "highway running from Philadelphia, Pennsylvania east to Atlantic City, New Jersey. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/US_30.svg/330px-US_30.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Arjun_Appadurai"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1919 —",
-      "hook": "American anarchist Emma Goldman is deported to Russia.",
-      "body": "Anarchism is a political philosophy and movement that seeks to abolish all institutions that perpetuate authority, coercion, or hierarchy, primarily targeting the state and capitalism. One of those things you can't un-know.",
-      "img": null,
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Anarchism"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "You probably never noticed this —",
-      "hook": "Licensed to Malone, New York, United States, the station is currently owned by the Educational Media Foundation.",
-      "body": "WMWA is an American radio station broadcasting a Christian worship music radio format. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Air1_logo_2019.svg/330px-Air1_logo_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/WMWA"
+      "url": "https://en.wikipedia.org/wiki/U.S._Route_30_in_New_Jersey"
     },
     {
       "type": "card",
@@ -247,13 +74,126 @@
     },
     {
       "type": "card",
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "Robert Pattinson’s stellar 2026: the future 007 looks back at ‘Primetime’, ‘The Drama’, ‘The Odyssey’ and ‘Dune: Part Three’",
+      "body": "Screen talks to the future 007 about a quartet of powerful performances seducing audiences this year.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/features/robert-pattinsons-stellar-2026-the-future-007-looks-back-at-primetime-the-drama-the-odyssey-and-dune-part-three/5223395.article"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Four Seasons singer Frankie Valli has died aged 92",
+      "body": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
       "cat": "history",
-      "opener": "You probably never noticed this —",
-      "hook": "The roster mainly consists of civilians from N'Tomikorobougou, a neighborhood in Bamako, and police officers.",
-      "body": "Association Sportive Police, commonly known as AS Police, is a basketball club based in Bamako, Mali. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/3/3d/AS_Police_Basketball_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "opener": "On this day in 1844 —",
+      "hook": "The Rochdale Society of Equitable Pioneers commences business at its cooperative in Rochdale, England, starting the Cooperative movement.",
+      "body": "The Rochdale Society of Equitable Pioneers, founded in 1844, was an early consumers' co-operative, and one of the first to pay a patronage dividend, forming the basis for the modern co-operative movement. Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "A Gamble with Hearts is a 1923 British silent crime film produced by Master Films, directed by Edwin J.",
+      "body": "Collins and starring Milton Rosmer, Madge Stuart, and Olaf Hytten. Worth a quiet trip down the rabbit hole.",
+      "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/AS_Police_(basketball%2C_Mali)"
+      "url": "https://en.wikipedia.org/wiki/A_Gamble_with_Hearts"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+      "body": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "ESA —",
+      "hook": "How did a secret dust help blindly test BepiColombo’s instruments?",
+      "body": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away from us?",
+      "src": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+      "body": "<p>The hit horror movie grossed more than $500m on a $750,000 budget and made its lead a bona fide star. She discusses the career lull after filming it – and her upcoming Marvel role</p><p>For anyone who saw the breakout horror hit <a href=",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1861 —",
+      "hook": "Medal of Honor: Public Resolution 82, containing a provision for a Navy Medal of Valor, is signed into law by President Abraham Lincoln.",
+      "body": "The Medal of Honor (MOH) is the highest military decoration of the United States Armed Forces and is awarded to recognize American soldiers, sailors, marines, airmen, guardians, and coast guardsmen who have distinguished themselves by acts of valor. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tri-service_medal_of_honor.jpg/330px-Tri-service_medal_of_honor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Medal_of_Honor"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
+      "body": "Some of the biggest mathematical breakthroughs of all time are being announced in social media posts with scant explanation or detail – that's just not good enough, says Matthew Sparkes",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1963 —",
+      "hook": "\"Bloody Christmas\" begins in Cyprus, ultimately resulting in the displacement of 25,000–30,000 Turkish Cypriots and destruction of more than 100 villages.",
+      "body": "Bloody Christmas refers to intercommunal violence between Turkish Cypriot and Greek Cypriot populations during the Cyprus crisis of 1963–64, on the night of 20–21 December 1963 and the subsequent period of island-wide violence amounting to civil war. Worth a quiet trip down the rabbit hole.",
+      "img": null,
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Bloody_Christmas_(1963)"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "File under 'wait, really?' —",
+      "hook": "Edgar Huntly, Or, Memoirs of a Sleepwalker is a 1799 Gothic novel set in rural Pennsylvania in 1787 by the American author Charles Brockden Brown.",
+      "body": "The novel was published by Hugh Maxwell. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Edgar_Huntly_1st_ed.jpg/330px-Edgar_Huntly_1st_ed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Edgar_Huntly"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 69 —",
+      "hook": "The Roman Senate declares Vespasian emperor of Rome, the last in the Year of the Four Emperors.",
+      "body": "AD 69 (LXIX) was a common year starting on Sunday of the Julian calendar. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Roman_Empire_69.svg/330px-Roman_Empire_69.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/AD_69"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Geneviève Bujold obituary",
+      "body": "<p>Canadian actor best known for her roles in the films Anne of the Thousand Days and Dead Ringers</p><p>Geneviève Bujold, who has died aged 84, gave a spirited performance as Anne Boleyn opposite <a href=\"https://www.theguardian.com/film/r",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/20/genevieve-bujold-obituary"
     }
   ]
 }
