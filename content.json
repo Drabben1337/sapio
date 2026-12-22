@@ -1,7 +1,83 @@
 {
-  "generated": "2026-12-22T19:41:30.705Z",
-  "count": 19,
+  "generated": "2026-12-22T23:59:09.652Z",
+  "count": 20,
   "items": [
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Tina Daheley named as new BBC Breakfast host",
+      "body": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "In broadcasting, a dark television station or silent radio station is one that has gone off the air for an indefinite period of time.",
+      "body": "Usually unlike dead air, a station that is dark or silent does not even transmit a carrier signal. The world is stranger than it lets on.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dark_(broadcasting)"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1894 —",
+      "hook": "The Dreyfus affair begins in France, when Alfred Dreyfus is wrongly convicted of treason.",
+      "body": "The Dreyfus affair was a political scandal that divided the Third French Republic from 1894 until its resolution in 1906. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Alfred_Dreyfus_%281859-1935%29_-_photo_originale.jpg/330px-Alfred_Dreyfus_%281859-1935%29_-_photo_originale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Dreyfus_affair"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "body": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "The Wilmington Football League, also known as the Wilmington Football Association, was a semi-professional American football league that existed from 1929 to 1956.",
+      "body": "It was based in Wilmington, Delaware. One of those things you can't un-know.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wilmington_Football_League"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "AI claims another Millennium Prize Problem – the third this year",
+      "body": "With a proof almost 900 pages long, OpenAI’s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Here's one for the group chat —",
+      "hook": "The third legislative council election to Madras Presidency after the establishment of dyarchical system of government by the Government of India Act, 1919, was held in November 1926.",
+      "body": "Justice party lost the election to Swaraj Party. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/08/S._Srinivasa_Iyengar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1926_Madras_Presidency_Legislative_Council_election"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "ESA —",
+      "hook": "How did a secret dust help blindly test BepiColombo’s instruments?",
+      "body": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away from us?",
+      "src": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments"
+    },
     {
       "type": "card",
       "cat": "news",
@@ -13,177 +89,111 @@
     },
     {
       "type": "card",
+      "cat": "history",
+      "opener": "Bet you didn't know —",
+      "hook": "Mark Edward Freitas Ice Forum was a 2,000-seat hockey rink in Storrs, Connecticut.",
+      "body": "It was the longtime home arena and recent practice facility for the University of Connecticut women's and men's college ice hockey teams. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/MarkEdwardFreitasIceForum2017.jpg/330px-MarkEdwardFreitasIceForum2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_Edward_Freitas_Ice_Forum"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 856 —",
+      "hook": "Damghan earthquake: An earthquake near the Persian city of Damghan kills an estimated 200,000 people, the sixth deadliest earthquake in recorded history.",
+      "body": "The Damghan earthquake or the Qumis earthquake occurred on 22 December 856 in Khorasan province, then in the Abbasid Caliphate. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/856_Damghan_setting.png/330px-856_Damghan_setting.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/856_Damghan_earthquake"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1992 —",
+      "hook": "During approach to Tripoli International Airport, a Boeing 727 operating as Libyan Arab Airlines Flight 1103 collides in mid-air with a Libyan Air Force Mikoyan-Gurevich MiG-23, killing 157 people.",
+      "body": "Tripoli International Airport was an international airport built to serve Tripoli, the capital city of Libya. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Tripoli_Airport.jpg/330px-Tripoli_Airport.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Tripoli_International_Airport"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Cyril Walter Hodges was an English artist and writer best known for illustrating children's books and for helping to recreate Elizabethan theatre.",
+      "body": "He won the annual Greenaway Medal for British children's book illustration in 1964. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/f/fe/Cyril_Walter_Hodges.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/C._Walter_Hodges"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The 100 best novels of all time",
+      "body": "<p><em>The top 100 novels of all time published in English, as voted for by authors, critics and academics worldwide. How many have you read?</em></p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels-of-all-time"
+    },
+    {
+      "type": "card",
       "cat": "books",
       "opener": "Okay, this one's fun —",
-      "hook": "On Basilisk Station is a science fiction novel by American writer David Weber, first published in 1993.",
-      "body": "It is the first book in his Honor Harrington series, and follows Commander Honor Harrington and Her Majesty’s light cruiser Fearless during their assignment to the Basilisk system. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/a/ae/OnBasiliskStation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hook": "Sedat Laçiner is a Turkish academic specialist on the Middle East and International Relations, with particular reference to Turkish foreign policy and the former rector of Çanakkale Onsekiz Mart University (COMU).",
+      "body": "Bring it up somewhere. Watch the reaction.",
+      "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/On_Basilisk_Station"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Ante Up is a 1974 Italian comedy film directed by Paolo Nuzzi.",
-      "body": "It is based on a novel by Piero Chiara. One of those things you can't un-know.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/e/e8/Ante_Up_%28film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Ante_Up_(film)"
+      "url": "https://en.wikipedia.org/wiki/Sedat_La%C3%A7iner"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Tyler Perry’s The Gospel of Christmas review – Netflix unloads more slapdash festive fare",
-      "body": "<p>Incompetent direction almost kills the Christmas spirit but American Idol winner Fantasia Barrino Taylor brings down the house</p><p>Thanksgiving is right around the corner, which means Christmas creep is in full effect and the floodgate",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/nov/11/tyler-perry-gospel-of-christmas-review-netflix"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
-      "body": "<p>Thirty years on from the first shake of the dice, this last round of body-hopping hijinks offers low-key comedy riposte to massive mythic franchises</p><p>For the fifth and reportedly last time, the players, avatars, demo avatars, mystic",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1999 —",
-      "hook": "Just after taking off from London Stansted Airport, Korean Air Cargo Flight 8509 crashes into Hatfield Forest near Great Hallingbury, killing all four people on board.",
-      "body": "London Stansted Airport is an international airport serving London and the south-east of England. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Stansted_Airport_-_geograph.org.uk_-_1710808.jpg/330px-Stansted_Airport_-_geograph.org.uk_-_1710808.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/London_Stansted_Airport"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Pierre Grassou is an 1839 short story by French author Honoré de Balzac (1799–1850) and included in the Scènes de la vie privee section of his novel sequence La Comédie humaine.",
-      "body": "One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/BalzacPierreGrassou01.jpg/330px-BalzacPierreGrassou01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Pierre_Grassou"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
-      "body": "<p>The book, which combines sudoku and murder mystery, sold roughly one copy every 15 seconds last week</p><p>M Garand’s Murdoku has scored the literary world’s Christmas No 1, making it only the second mystery puzzle book to top the festiv",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1807 —",
-      "hook": "The Embargo Act, forbidding trade with all foreign countries, is passed by the U.S. Congress at the urging of President Thomas Jefferson.",
-      "body": "The Embargo Act of 1807 was a general trade embargo on all foreign nations that was enacted by the United States Congress. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Great_Seal_of_the_United_States_%28obverse%29.svg/330px-Great_Seal_of_the_United_States_%28obverse%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Embargo_Act_of_1807"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
-      "body": "<p>Writers and Guardian readers discuss the titles they have read over the last month. Join the conversation in the comments</p><p>Years ago, a teacher told me that a story can be described in two modes: a person takes a trip or a person co",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
-      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
+      "opener": "BBC Entertainment —",
+      "hook": "Four Seasons singer Frankie Valli dies aged 92",
+      "body": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 1989 —",
-      "hook": "German reunification: Berlin's Brandenburg Gate re-opens after nearly 30 years, effectively ending the division of East and West Germany.",
-      "body": "German reunification, also known as the expansion of the Federal Republic of Germany (BRD), was the process of re-establishing Germany as a single sovereign state, which began on 9 November 1989 and culminated on 3 October 1990 with the dissolution of the German Democratic Republic and the integration of its re-established constituent federated states into the Federal Republic of Germany to form present-day Germany. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg/330px-West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hook": "Romanian Revolution: Communist President of Romania Nicolae Ceaușescu is overthrown by Ion Iliescu after days of bloody confrontations. The deposed dictator and his wife Elena flee Bucharest in a helicopter as protesters erupt in cheers.",
+      "body": "The Romanian Revolution, also known as the Christmas Revolution, was a period of violent civil unrest in the Socialist Republic of Romania during December 1989 as a part of the revolutions of 1989 that occurred in several countries around the world, primarily within the Eastern Bloc. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Revolutia_Bucuresti_1989_000.JPG/330px-Revolutia_Bucuresti_1989_000.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/German_reunification"
+      "url": "https://en.wikipedia.org/wiki/Romanian_revolution"
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "\"Breakaway\" is a song recorded by American singer Kelly Clarkson.",
-      "body": "The folk-pop and pop-punk ballad, written by Matthew Gerrard, Bridget Benenate, and Avril Lavigne, was originally intended for Lavigne's debut studio album, Let Go (2002). The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/7/79/Kelly_Clarkson_Breakaway_original_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Breakaway_(Kelly_Clarkson_song)"
+      "cat": "history",
+      "opener": "On this day in 1965 —",
+      "hook": "In the United Kingdom, a 70 miles per hour (110 km/h) speed limit is applied to all rural roads including motorways for the first time.",
+      "body": "Speed limits on road traffic, as used in most countries, set the legal maximum speed at which vehicles may travel on a given stretch of road. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Expwy_Spdlmt_CHN.jpg/330px-Expwy_Spdlmt_CHN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Speed_limit"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "I Play Rocky review – Anthony Ippolito adds knockout sweetness to the story of Stallone’s Hollywood triumph",
-      "body": "<p>Portraying the humour, passion and grit that took the actor from bit parts to Oscar glory, this making-of tale is even more mythic than the original movie</p><p>For fun, excitement and the transcendental thrill of success, there’s nothin",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/nov/05/i-play-rocky-review-anthony-ippolito-adds-knockout-sweetness-to-the-story-of-stallones-hollywood-triumph"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Guy Fawkes is a 1923 British silent historical film directed by Maurice Elvey and starring Matheson Lang, Nina Vanna and Hugh Buckler.",
-      "body": "The film depicts the Gunpowder Plot of 1605 in which a group of plotters planned to blow up the Houses of Parliament. Bring it up somewhere. Watch the reaction.",
+      "cat": "history",
+      "opener": "On this day in 1636 —",
+      "hook": "Election of Ferdinand III as king of the Romans at Regensburg.",
+      "body": "The imperial election of 1636 was an imperial election held to select the emperor of the Holy Roman Empire. One of those things you can't un-know.",
       "img": null,
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/1636_imperial_election"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "The Fossa Corbulonis was a Roman canal that was dug around 50 AD under the direction of Gnaeus Domitius Corbulo.",
+      "body": "The project was mentioned by the historians Tacitus and Cassius Dio, who reported its length as 23 Roman miles and accounted for its purpose as \"in order to keep the soldiers busy and to avoid the dangers of the Ocean\". Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Fossa_Corbulonis_map.png/330px-Fossa_Corbulonis_map.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Guy_Fawkes_(film)"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1888 —",
-      "hook": "The Christmas Meeting of 1888, considered to be the official start of the Faroese independence movement.",
-      "body": "The Christmas Meeting of 1888 is considered to be the official start of the Faroese National Movement. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/J%C3%B3lafundurin1888_300.png/330px-J%C3%B3lafundurin1888_300.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Christmas_Meeting_of_1888"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1299 —",
-      "hook": "A Ilkhanid army defeats a Mamluk army under sultan Al-Nasir Muhammad in the battle of Wadi al-Khaznadar.",
-      "body": "The Ilkhanate or Il-khanate was a Mongol khanate founded in the southwestern territories of the Mongol Empire. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Historical_Atlas_of_Iran_-_Plate_No._17_%28cropped%29.jpg/330px-Historical_Atlas_of_Iran_-_Plate_No._17_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Ilkhanate"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Bet you didn't know —",
-      "hook": "The station is located at street level not far from the town centre and the Loughor estuary.",
-      "body": "Pontarddulais railway station serves the town of Pontarddulais and village of Hendy in Swansea, Wales. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Northward_shot_of_Pontarddulais_railway_station_%28geograph_7447593%29.jpg/330px-Northward_shot_of_Pontarddulais_railway_station_%28geograph_7447593%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Pontarddulais_railway_station"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1990 —",
-      "hook": "Final independence of Marshall Islands and Federated States of Micronesia after termination of trusteeship.",
-      "body": "The Marshall Islands, officially the Republic of the Marshall Islands, is an archipelagic country in Oceania. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/330px-Flag_of_the_Marshall_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+      "url": "https://en.wikipedia.org/wiki/Fossa_Corbulonis"
     }
   ]
 }
