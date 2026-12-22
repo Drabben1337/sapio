@@ -1,146 +1,156 @@
 {
-  "generated": "2026-12-22T12:12:17.164Z",
-  "count": 18,
+  "generated": "2026-12-22T19:41:30.705Z",
+  "count": 19,
   "items": [
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+      "body": "<p>Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86</p><ul><li><p><a href=\"https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86\">Lance Henri",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "On Basilisk Station is a science fiction novel by American writer David Weber, first published in 1993.",
+      "body": "It is the first book in his Honor Harrington series, and follows Commander Honor Harrington and Her Majesty’s light cruiser Fearless during their assignment to the Basilisk system. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/ae/OnBasiliskStation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/On_Basilisk_Station"
+    },
     {
       "type": "card",
       "cat": "books",
       "opener": "Small thing, surprisingly big deal —",
-      "hook": "The Reef is a 1999 American-Czech-German made-for-television historical drama film directed by Robert Allan Ackerman based on the book The Reef by Edith Wharton.",
-      "body": "It starred Sela Ward, Timothy Dalton, Alicia Witt, Jamie Glover. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/1/14/The_Reef_VideoCover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hook": "Ante Up is a 1974 Italian comedy film directed by Paolo Nuzzi.",
+      "body": "It is based on a novel by Piero Chiara. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/e/e8/Ante_Up_%28film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Reef_(1999_film)"
+      "url": "https://en.wikipedia.org/wiki/Ante_Up_(film)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Tyler Perry’s The Gospel of Christmas review – Netflix unloads more slapdash festive fare",
+      "body": "<p>Incompetent direction almost kills the Christmas spirit but American Idol winner Fantasia Barrino Taylor brings down the house</p><p>Thanksgiving is right around the corner, which means Christmas creep is in full effect and the floodgate",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/nov/11/tyler-perry-gospel-of-christmas-review-netflix"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+      "body": "<p>Thirty years on from the first shake of the dice, this last round of body-hopping hijinks offers low-key comedy riposte to massive mythic franchises</p><p>For the fifth and reportedly last time, the players, avatars, demo avatars, mystic",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1999 —",
+      "hook": "Just after taking off from London Stansted Airport, Korean Air Cargo Flight 8509 crashes into Hatfield Forest near Great Hallingbury, killing all four people on board.",
+      "body": "London Stansted Airport is an international airport serving London and the south-east of England. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Stansted_Airport_-_geograph.org.uk_-_1710808.jpg/330px-Stansted_Airport_-_geograph.org.uk_-_1710808.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/London_Stansted_Airport"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "Pierre Jodlowski is a French composer of mixed music.",
-      "body": "He works in particular on intermediality, music informatics, staging, image and interactive arts. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jod-Concert3.jpg/330px-Jod-Concert3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Pierre Grassou is an 1839 short story by French author Honoré de Balzac (1799–1850) and included in the Scènes de la vie privee section of his novel sequence La Comédie humaine.",
+      "body": "One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/BalzacPierreGrassou01.jpg/330px-BalzacPierreGrassou01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Pierre_Jodlowski"
+      "url": "https://en.wikipedia.org/wiki/Pierre_Grassou"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "International shoots push up total 25/26 Australian production spend to second highest of all time",
-      "body": "‘Spaceballs: The New One’ is one of nine international features that pushed up production expenditure in Australia.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/international-shoots-push-up-total-25/26-australian-production-spend-to-second-highest-of-all-time/5223605.article"
+      "opener": "The Guardian · Books —",
+      "hook": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
+      "body": "<p>The book, which combines sudoku and murder mystery, sold roughly one copy every 15 seconds last week</p><p>M Garand’s Murdoku has scored the literary world’s Christmas No 1, making it only the second mystery puzzle book to top the festiv",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1807 —",
+      "hook": "The Embargo Act, forbidding trade with all foreign countries, is passed by the U.S. Congress at the urging of President Thomas Jefferson.",
+      "body": "The Embargo Act of 1807 was a general trade embargo on all foreign nations that was enacted by the United States Congress. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Great_Seal_of_the_United_States_%28obverse%29.svg/330px-Great_Seal_of_the_United_States_%28obverse%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Embargo_Act_of_1807"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "The Guardian · Culture —",
-      "hook": "The 20 best video games of 2026",
-      "body": "<p>Racing through a galaxy far, far away, taking a delightful daily challenge to rival Wordle … along with a couple of decade-defining releases. Our critics on the year’s best games</p><ul><li><p><a href=\"https://uploads.guim.co.uk/2026/12/",
-      "src": "The Guardian · Culture",
-      "url": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026"
+      "opener": "The Guardian · Books —",
+      "hook": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
+      "body": "<p>Writers and Guardian readers discuss the titles they have read over the last month. Join the conversation in the comments</p><p>Years ago, a teacher told me that a story can be described in two modes: a person takes a trip or a person co",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
+      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 1989 —",
       "hook": "German reunification: Berlin's Brandenburg Gate re-opens after nearly 30 years, effectively ending the division of East and West Germany.",
-      "body": "German reunification, also known as the expansion of the Federal Republic of Germany (BRD), was the process of re-establishing Germany as a single sovereign state, which began on 9 November 1989 and culminated on 3 October 1990 with the dissolution of the German Democratic Republic and the integration of its re-established constituent federated states into the Federal Republic of Germany to form present-day Germany. One of those things you can't un-know.",
+      "body": "German reunification, also known as the expansion of the Federal Republic of Germany (BRD), was the process of re-establishing Germany as a single sovereign state, which began on 9 November 1989 and culminated on 3 October 1990 with the dissolution of the German Democratic Republic and the integration of its re-established constituent federated states into the Federal Republic of Germany to form present-day Germany. The world is stranger than it lets on.",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg/330px-West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
       "url": "https://en.wikipedia.org/wiki/German_reunification"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "Germany confirms introduction of 8% local investment obligation for streamers in 2027",
-      "body": "Industry is now calling for a much more competitive tax incentive to attract production to Germany.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/germany-confirms-introduction-of-8-local-investment-obligation-for-streamers-in-2027/5223606.article"
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "\"Breakaway\" is a song recorded by American singer Kelly Clarkson.",
+      "body": "The folk-pop and pop-punk ballad, written by Matthew Gerrard, Bridget Benenate, and Avril Lavigne, was originally intended for Lavigne's debut studio album, Let Go (2002). The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/79/Kelly_Clarkson_Breakaway_original_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Breakaway_(Kelly_Clarkson_song)"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "The Guardian · Film —",
-      "hook": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
-      "body": "<p>Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves</p><p>Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might ha",
+      "hook": "I Play Rocky review – Anthony Ippolito adds knockout sweetness to the story of Stallone’s Hollywood triumph",
+      "body": "<p>Portraying the humour, passion and grit that took the actor from bit parts to Oscar glory, this making-of tale is even more mythic than the original movie</p><p>For fun, excitement and the transcendental thrill of success, there’s nothin",
       "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Wilderness Songs by Justin Anderson review – a guide to the music of nature",
-      "body": "<p>From the calls of snow leopards to the growls of hippos, an eye-opening tour of animal sounds that includes audio clips</p><p>When I first set foot in the Borneo jungle, the biggest shock was the noise. I kept thinking: this can’t be rea",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature"
+      "url": "https://www.theguardian.com/film/2026/nov/05/i-play-rocky-review-anthony-ippolito-adds-knockout-sweetness-to-the-story-of-stallones-hollywood-triumph"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "The Yarkand hare is a species of mammal in the family Leporidae.",
-      "body": "It has soft, straight, sandy brown dorsal pelage which has grayish-black stripes, and completely white ventral pelage. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lepus_yarkandensis.jpg/330px-Lepus_yarkandensis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Yarkand_hare"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1636 —",
-      "hook": "Election of Ferdinand III as king of the Romans at Regensburg.",
-      "body": "The imperial election of 1636 was an imperial election held to select the emperor of the Holy Roman Empire. Worth a quiet trip down the rabbit hole.",
+      "opener": "Bet you didn't know —",
+      "hook": "Guy Fawkes is a 1923 British silent historical film directed by Maurice Elvey and starring Matheson Lang, Nina Vanna and Hugh Buckler.",
+      "body": "The film depicts the Gunpowder Plot of 1605 in which a group of plotters planned to blow up the Houses of Parliament. Bring it up somewhere. Watch the reaction.",
       "img": null,
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/1636_imperial_election"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "Department K is a 1964 spy thriller novel by Hartley Howard, a pen name of British author Leo Ognall.",
-      "body": "It was published in the United States under the alternative title Assignment K. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/1/16/Department_K.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Department_K"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1921 —",
-      "hook": "Opening of Visva-Bharati College, also known as Santiniketan College, now Visva Bharati University, India.",
-      "body": "Visva-Bharati is a public central university and an Institute of National Importance located in Shantiniketan, West Bengal, India. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a8/Visva-Bharati_University_Logo.svg/330px-Visva-Bharati_University_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Visva-Bharati_University"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The Adventures of Natsuko by Yukio Mishima review – everything about the Japanese great’s early novel is a surprise",
-      "body": "<p>With an impulsive heroine and a wild bear chase, this farcical romantic comedy, written in 1951 but only now published in English, shows Mishima’s lighter side</p><p>It’s hard to write about Yukio Mishima without beginning with the facts",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "New Scientist —",
-      "hook": "Organisms found in ancient charcoal appear to be like no other kind of life",
-      "body": "Within tiny fragments of the world's oldest charcoal, researchers have found evidence of mysterious life forms that were among the first colonists of the land",
-      "src": "New Scientist",
-      "url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+      "url": "https://en.wikipedia.org/wiki/Guy_Fawkes_(film)"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 1888 —",
       "hook": "The Christmas Meeting of 1888, considered to be the official start of the Faroese independence movement.",
-      "body": "The Christmas Meeting of 1888 is considered to be the official start of the Faroese National Movement. One of those things you can't un-know.",
+      "body": "The Christmas Meeting of 1888 is considered to be the official start of the Faroese National Movement. Worth a quiet trip down the rabbit hole.",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/J%C3%B3lafundurin1888_300.png/330px-J%C3%B3lafundurin1888_300.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
       "url": "https://en.wikipedia.org/wiki/Christmas_Meeting_of_1888"
@@ -148,32 +158,32 @@
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 2001 —",
-      "hook": "Burhanuddin Rabbani, political leader of the Northern Alliance, hands over power in Islamic State of Afghanistan to the interim government headed by President Hamid Karzai.",
-      "body": "Burhanuddin Rabbani was an Afghan politician and teacher who served as the sixth president of Afghanistan from 1992 to 1996, and again from November to December 2001. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Burhanuddin_Rabbani_Cropped_DVIDS.jpg/330px-Burhanuddin_Rabbani_Cropped_DVIDS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1299 —",
+      "hook": "A Ilkhanid army defeats a Mamluk army under sultan Al-Nasir Muhammad in the battle of Wadi al-Khaznadar.",
+      "body": "The Ilkhanate or Il-khanate was a Mongol khanate founded in the southwestern territories of the Mongol Empire. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Historical_Atlas_of_Iran_-_Plate_No._17_%28cropped%29.jpg/330px-Historical_Atlas_of_Iran_-_Plate_No._17_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Burhanuddin_Rabbani"
+      "url": "https://en.wikipedia.org/wiki/Ilkhanate"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1963 —",
-      "hook": "The cruise ship Lakonia burns 290 kilometres (180 mi) north of Madeira, Portugal with the loss of 128 lives.",
-      "body": "Cruise ships are large passenger ships used mainly for vacationing. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Icon_of_the_Seas_Puerto_Rico_2025_%28cropped%29.jpg/330px-Icon_of_the_Seas_Puerto_Rico_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Cruise_ship"
+      "opener": "Bet you didn't know —",
+      "hook": "The station is located at street level not far from the town centre and the Loughor estuary.",
+      "body": "Pontarddulais railway station serves the town of Pontarddulais and village of Hendy in Swansea, Wales. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Northward_shot_of_Pontarddulais_railway_station_%28geograph_7447593%29.jpg/330px-Northward_shot_of_Pontarddulais_railway_station_%28geograph_7447593%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pontarddulais_railway_station"
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "From the time of Constantine I's conversion to Christianity in the 4th century, the question of the relationship between temporal and spiritual power was constant, causing a clash between the Church and the Empire.",
-      "body": "The decline of imperial power initially allowed the pope to assert greater independence. The world is stranger than it lets on.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Clash_between_the_Church_and_the_Empire"
+      "cat": "history",
+      "opener": "On this day in 1990 —",
+      "hook": "Final independence of Marshall Islands and Federated States of Micronesia after termination of trusteeship.",
+      "body": "The Marshall Islands, officially the Republic of the Marshall Islands, is an archipelagic country in Oceania. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/330px-Flag_of_the_Marshall_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
     }
   ]
 }
