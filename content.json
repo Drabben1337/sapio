@@ -1,25 +1,45 @@
 {
-  "generated": "2026-12-27T02:57:50.011Z",
-  "count": 18,
+  "generated": "2026-12-27T09:43:09.625Z",
+  "count": 21,
   "items": [
     {
       "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1927 —",
+      "hook": "Kern and Hammerstein's musical play Show Boat, considered to be the first true American musical play, opens at the Ziegfeld Theatre on Broadway.",
+      "body": "Show Boat is a musical with music by Jerome Kern and book and lyrics by Oscar Hammerstein II. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Show_Boat.jpg/330px-Show_Boat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Show_Boat"
+    },
+    {
+      "type": "card",
       "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Victorian Psycho review – Maika Monroe has a blast in unsteady horror romp",
-      "body": "<p>The It Follows and Longlegs star tears into the role of a murderous governess in this hit-and-miss adaptation of Virginia Feito’s gory novel</p><p>It’s not that hard to figure out why a lower-class woman toiling away in Victorian England",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/nov/12/victorian-psycho-review-maika-monroe"
+      "opener": "New Scientist —",
+      "hook": "John Scalzi chooses his favourite science-fiction novel",
+      "body": "We wanted to know what the best science-fiction novel is, so we asked the experts: the writers. Here, John Scalzi makes the case for a tale set on a far-flung and very dangerous planet",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2604765-john-scalzi-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1814 —",
-      "hook": "War of 1812: The destruction of the schooner USS Carolina brings to an end Commodore Daniel Patterson's makeshift fleet, which fought a series of delaying actions that contributed to Andrew Jackson's victory at the Battle of New Orleans.",
-      "body": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/War_of_1812_Montage.jpg/330px-War_of_1812_Montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1983 —",
+      "hook": "Pope John Paul II visits Mehmet Ali Ağca in Rebibbia's prison and personally forgives him for the 1981 attack on him in St. Peter's Square.",
+      "body": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_%28cropped%29.jpg/330px-ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/War_of_1812"
+      "url": "https://en.wikipedia.org/wiki/Pope_John_Paul_II"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1836 —",
+      "hook": "The worst ever avalanche in England occurs at Lewes, Sussex, killing eight people.",
+      "body": "The Lewes avalanche occurred on 27 December 1836 in Lewes, East Sussex, when a huge build-up of snow on a chalk cliff overlooking the town collapsed into the settlement 100 metres (330 ft) below, destroying a row of cottages and killing eight people. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Lewes-udsigt.jpg/330px-Lewes-udsigt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Lewes_avalanche"
     },
     {
       "type": "card",
@@ -32,98 +52,53 @@
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "In game theory, the homicidal chauffeur problem is a mathematical pursuit problem which pits a hypothetical runner, who can only move slowly, but is highly maneuverable, against the driver of a motor vehicle, which is much faster but far less maneuverable, who is attempting to run him down.",
-      "body": "Both runner and driver are assumed to never tire. The world is stranger than it lets on.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Homicidal_chauffeur_problem"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "11-Aminoundecanoic acid is an organic compound with the formula H2N(CH2)10CO2H.",
-      "body": "This compound is classified as an amine and a fatty acid. The world is stranger than it lets on.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/11-Aminoundecanoic_acid"
-    },
-    {
-      "type": "card",
       "cat": "history",
-      "opener": "On this day in 1985 —",
-      "hook": "Palestinian guerrillas kill eighteen people inside the airports of Rome, Italy, and Vienna, Austria.",
-      "body": "Palestinians are an ethnic group and nation native to the region of Palestine, descended from those who have inhabited the area over the millennia. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/330px-Flag_of_Palestine.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Palestinians"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Culture —",
-      "hook": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
-      "body": "<p>From Badly Drawn Boy to a Yoko Ono B-side, readers share their obscure festive favourites</p><p>As the charts again fill up with the same old tired hits streamed every December, you may be wondering if there is anything more to Christmas",
-      "src": "The Guardian · Culture",
-      "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
-      "body": "<p>Author, known for works on Lytton Strachey, Augustus John and George Bernard Shaw, showed biography ‘could be alive, funny, penetrating’</p><p>The influential biographer Michael Holroyd, best known for his portraits of Lytton Strachey, A",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Culture —",
-      "hook": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
-      "body": "<p>Not long ago, the Australian artist was unpacking boxes at General Pants in Burwood. Now he has won Arias, headlined in New York and featured on COLORS</p><ul><li><p><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for",
-      "src": "The Guardian · Culture",
-      "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high"
-    },
-    {
-      "type": "card",
-      "cat": "books",
       "opener": "Small thing, surprisingly big deal —",
-      "hook": "The Kadazan people, or simply the Kadazan, are an Austronesian ethnic group indigenous to Sabah, Malaysia.",
-      "body": "They primarily live in the West Coast Division, in the districts of Kota Kinabalu, Penampang, Putatan and Papar, the surrounding areas, and various locations in the Interior Division, such as Beaufort and Membakut, as well as, to a lesser extent, the eastern K",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/US_ambassador_Kamala_Shirin_Lakhdhir_with_Kaamatan_pageants_during_a_visit_to_Likas_Hospital_of_Sabah.jpg/330px-US_ambassador_Kamala_Shirin_Lakhdhir_with_Kaamatan_pageants_during_a_visit_to_Likas_Hospital_of_Sabah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hook": "The team compiled a 5–0 record and outscored its opponents by a combined score of 102 to 10.",
+      "body": "The 1887 Michigan Wolverines football team represented the University of Michigan in the 1887 college football season. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1887_Michigan_Wolverines_football_team.jpg/330px-1887_Michigan_Wolverines_football_team.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Kadazan_people"
+      "url": "https://en.wikipedia.org/wiki/1887_Michigan_Wolverines_football_team"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Culture —",
-      "hook": "The 10 best global albums of 2026",
-      "body": "<p>Gaia Wilmer reworks Gilberto Gil, Serokolo 7 provides a dancefloor barrage and Brazilian Joyce Moreno makes a late-career gem</p><p>• <a href=\"https://www.theguardian.com/music/series/best-music-of-2026\">More on the best music of 2026</a",
-      "src": "The Guardian · Culture",
-      "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026"
+      "cat": "books",
+      "opener": "File under 'wait, really?' —",
+      "hook": "Putting a Price on World Peace is a Japanese light novel written by Daken and illustrated by Bench Kanase.",
+      "body": "It was published online in March 2023 on the user-generated novel publishing website Shōsetsuka ni Narō. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/0d/Tsuih%C5%8D_Sareta_Sh%C5%8Dnin_wa_Kin_no_Chikara_de_Sekai_wo_Suk%C5%AB_LN_vol_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Putting_a_Price_on_World_Peace"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "How to Rob a Bank review – Amazon’s anti-capitalist caper is far from a riot",
-      "body": "<p>Nicholas Hoult, Anna Sawai and Pete Davidson play Robin Hood in this simple-minded and unexciting attempt to mix social commentary with action</p><p>In case you were somehow blissfully unaware, America is in a very dark place and America",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/nov/11/how-to-rob-a-bank-movie-review-amazon"
+      "cat": "books",
+      "opener": "File under 'wait, really?' —",
+      "hook": "Rift Trooper is a 1976 two player board wargame designed by Richard Bartucci and published by Attack Wargaming Association (AWA).",
+      "body": "It includes three tactical simulations of the science fiction novel Starship Troopers; \"Squad Sweep\", \"Operation Royalty\", and \"Encounter\". Worth a quiet trip down the rabbit hole.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rift_Trooper"
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2007 —",
-      "hook": "Former Pakistani prime minister Benazir Bhutto is assassinated in a shooting incident.",
-      "body": "A prime minister, also known as a chief of cabinet, chief minister, first minister, minister-president or premier, is the head of the cabinet and the leader of the ministers in the executive branch of government, often in a parliamentary or semi-presidential system. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg/330px-The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Prime_minister"
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "Scary Movie 2 is a 2001 American parody film directed by Keenen Ivory Wayans.",
+      "body": "It is the sequel to Scary Movie (2000) and the second installment in the Scary Movie film series. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/6/61/ScaryMovie2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Scary_Movie_2"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Indubala Bhaater Hotel is a 2023 drama Bengali web series available on the streaming platform Hoichoi.",
+      "body": "Directed by Debaloy Bhattacharya, the series is based on an eponymous Bengali novel by Kallol Lahiri, which revolves around the life and struggles of Indubala, the protagonist. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/f/fc/Indubala_Bhaater_Hotel_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Indubala_Bhaater_Hotel"
     },
     {
       "type": "card",
@@ -138,42 +113,97 @@
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1939 —",
-      "hook": "Winter War: Finland holds off a Soviet attack in the Battle of Kelja.",
-      "body": "The Winter War was a war between the Soviet Union and Finland. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg/330px-A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1949 —",
+      "hook": "Indonesian National Revolution: The Netherlands officially recognizes Indonesian independence. End of the Dutch East Indies.",
+      "body": "The Indonesian National Revolution, also known as the Indonesian War of Independence, was an armed conflict and diplomatic struggle between the Republic of Indonesia and the Dutch Empire and an internal social revolution during postwar and postcolonial Indonesia. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Indonesia_declaration_of_independence_17_August_1945.jpg/330px-Indonesia_declaration_of_independence_17_August_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Winter_War"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "\"Livin' for You\" is a song recorded by Al Green and co-written by Green and Willie Mitchell.",
-      "body": "It was the title track of Green's 1973 album Livin' for You. Bring it up somewhere. Watch the reaction.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/2/25/Livin%27_for_You_%28song%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Livin'_for_You_(song)"
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 2008 —",
-      "hook": "Operation Cast Lead: Israel launches three-week operation on Gaza.",
-      "body": "The Gaza War, also known as the First Gaza War, Operation Cast Lead, or the Gaza Massacre, and referred to as the Battle of al-Furqan by Hamas, was a three-week armed conflict between Gaza Strip Palestinian paramilitary groups and the Israel Defense Forces (IDF) that began on 27 December 2008 and ended on 18 January 2009 with a unilateral ceasefire. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cast_lead_map.png/330px-Cast_lead_map.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1845 —",
+      "hook": "Having coined the phrase \"manifest destiny\" the previous July, journalist John L. O'Sullivan argued in his newspaper New York Morning News that the United States had the right to claim the entire Oregon Country.",
+      "body": "Manifest destiny was the expansionist colonial belief in the 19th-century United States that American settlers were destined to expand westward across North America, and that this belief was both obvious (\"manifest\") and certain (\"destiny\"). The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/American_Progress_%28John_Gast_painting%29.jpg/330px-American_Progress_%28John_Gast_painting%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Gaza_War_(2008%E2%80%932009)"
+      "url": "https://en.wikipedia.org/wiki/Manifest_destiny"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Here's one for the group chat —",
+      "hook": "The role involves providing expert counsel on matters related to warrant officer management, training, education, and policies, while also supporting broader Army strategic goals.",
+      "body": "The Chief Warrant Officer of the Army (CWA) is the most senior warrant officer position in the United States Department of the Army and serves as a key advisor within the Office of the Chief of Staff of the Army. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/United_States_Army_Staff_Identification_Badge.png/330px-United_States_Army_Staff_Identification_Badge.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chief_Warrant_Officer_of_the_Army"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Here's one for the group chat —",
+      "hook": "It began operation on 5 December 2009 with the official name Chuanchang Road station.",
+      "body": "Middle Longhua Road, formerly Chuanchang Road, is an interchange station between Line 7 and Line 12 of the Shanghai Metro located in Xuhui District. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_Line_7_Platform_of_Middle_Longhua_Road_Station_in_Shanghai_2025.jpg/330px-The_Line_7_Platform_of_Middle_Longhua_Road_Station_in_Shanghai_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Middle_Longhua_Road_station"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "How to Rob a Bank review – Amazon’s anti-capitalist caper is far from a riot",
+      "body": "<p>Nicholas Hoult, Anna Sawai and Pete Davidson play Robin Hood in this simple-minded and unexciting attempt to mix social commentary with action</p><p>In case you were somehow blissfully unaware, America is in a very dark place and America",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/nov/11/how-to-rob-a-bank-movie-review-amazon"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "AI vs encryption – will our data be safe in 2027?",
+      "body": "Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Virgil Ivan \"Gus\" Grissom was an American astronaut, and one of the original Mercury Seven selected by the National Aeronautics and Space Administration (NASA) for Project Mercury, a program to train and launch astronauts into outer space.",
-      "body": "Grissom went on to be a Project Gemini and Apollo program astronaut for NASA. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Virgil_I._%28Gus%29_Grissom_portrait.jpg/330px-Virgil_I._%28Gus%29_Grissom_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "You probably never noticed this —",
+      "hook": "ANIMUS is a graphic novel written and illustrated by French cartoonist Antoine Revoy.",
+      "body": "Part ghost story, part detective-fiction, it was published by First Second Books on 8 May 2018. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/04/ANIMUS%2C_graphic_novel%2C_paperback_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gus_Grissom"
+      "url": "https://en.wikipedia.org/wiki/ANIMUS_(graphic_novel)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Rare The Hobbit book found in Oxfam sells for £5,200",
+      "body": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+      "body": "<p>Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite</p><p>Robert Eggers has created a tiring folk horror about the mythology of the",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Victorian Psycho review – Maika Monroe has a blast in unsteady horror romp",
+      "body": "<p>The It Follows and Longlegs star tears into the role of a murderous governess in this hit-and-miss adaptation of Virginia Feito’s gory novel</p><p>It’s not that hard to figure out why a lower-class woman toiling away in Victorian England",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/nov/12/victorian-psycho-review-maika-monroe"
     }
   ]
 }
