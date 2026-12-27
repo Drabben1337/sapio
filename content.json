@@ -1,15 +1,66 @@
 {
-  "generated": "2026-12-27T16:41:41.994Z",
-  "count": 18,
+  "generated": "2026-12-27T21:08:35.599Z",
+  "count": 19,
   "items": [
     {
       "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Ruth Jones vows Gavin and Stacey will not return to screens",
-      "body": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
+      "cat": "history",
+      "opener": "File under 'wait, really?' —",
+      "hook": "The storyline is primarily written by Matt Fraction and G.",
+      "body": "Batman: Bad Seeds is an American comic book crossover storyline published by DC Comics as part of the DC All In initiative. One of those things you can't un-know.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bad_Seeds_(comics)"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Intal is an international auxiliary language, published in 1956 by the German linguist Erich Weferling.",
+      "body": "Its name is an acronym for INTernational Auxiliary Language. One of those things you can't un-know.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Intal_language"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1985 —",
+      "hook": "Palestinian guerrillas kill eighteen people inside the airports of Rome, Italy, and Vienna, Austria.",
+      "body": "Palestinians are an ethnic group and nation native to the region of Palestine, descended from those who have inhabited the area over the millennia. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/330px-Flag_of_Palestine.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Palestinians"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 2007 —",
+      "hook": "Riots erupt in Mombasa, Kenya, after Mwai Kibaki is declared the winner of the presidential election, triggering a political, economic, and humanitarian crisis.",
+      "body": "Mombasa is a coastal city in southeastern Kenya along the Indian Ocean. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mombasa_Island.jpg/330px-Mombasa_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Mombasa"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1932 —",
+      "hook": "Radio City Music Hall, \"Showplace of the Nation\", opens in New York City.",
+      "body": "Radio City Music Hall is an entertainment venue and theater at 1260 Avenue of the Americas, within Rockefeller Center, in the Midtown Manhattan neighborhood of New York City. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Radio_City_Music_Hall_%2851395756913%29.jpg/330px-Radio_City_Music_Hall_%2851395756913%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Radio_City_Music_Hall"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1935 —",
+      "hook": "Regina Jonas is ordained as the first female rabbi in the history of Judaism.",
+      "body": "Regina Jonas was a Berlin-born Reform rabbi. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Regina_Jonas.jpg/330px-Regina_Jonas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Regina_Jonas"
     },
     {
       "type": "card",
@@ -23,109 +74,21 @@
     {
       "type": "card",
       "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "body": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1703 —",
-      "hook": "Portugal and England sign the Methuen Treaty which allows Portugal to export wines to England on favorable trade terms.",
-      "body": "The Methuen Treaty was a military and commercial treaty between England and Portugal signed in 1703 as part of the War of the Spanish Succession. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Assinatura_do_Tratado_de_Methuen_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg/330px-Assinatura_do_Tratado_de_Methuen_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Methuen_Treaty"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1918 —",
-      "hook": "Ukrainian War of Independence: The Revolutionary Insurgent Army of Ukraine occupies Yekaterinoslav and seizes seven airplanes from the UPRAF, establishing an Insurgent Air Fleet.",
-      "body": "The Ukrainian War of Independence, also referred to as the Ukrainian–Soviet War in Ukraine, lasted from March 1917 to November 1921 and was part of the wider Russian Civil War. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/1917._%D0%A7%D0%BB%D0%B5%D0%BD%D1%8B_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D1%83%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%BC%D0%B0_%D0%AE%D0%B7%D0%BE%D0%B2%D0%BA%D0%B8.jpg/330px-1917._%D0%A7%D0%BB%D0%B5%D0%BD%D1%8B_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D1%83%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%BC%D0%B0_%D0%AE%D0%B7%D0%BE%D0%B2%D0%BA%D0%B8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Ukrainian_War_of_Independence"
-    },
-    {
-      "type": "card",
-      "cat": "news",
       "opener": "Screen Daily —",
-      "hook": "Screen critics’ top documentaries of 2026",
-      "body": "Screen’s top critics select their favourite documentaries from 2026.",
+      "hook": "2027 UK-Ireland cinema release dates: latest updates",
+      "body": "Bookmark this page and keep track of the latest film release dates in the UK & Ireland in 2027.",
       "src": "Screen Daily",
-      "url": "https://www.screendaily.com/features/screen-critics-top-documentaries-of-2026/5223679.article"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1922 —",
-      "hook": "Japanese aircraft carrier Hōshō becomes the first purpose-built aircraft carrier to be commissioned in the world.",
-      "body": "Hōshō was the world's first commissioned ship that was built as an aircraft carrier, and the first aircraft carrier of the Imperial Japanese Navy (IJN). The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Japanese_aircraft_carrier_H%C5%8Dsh%C5%8D_Tokyo_Bay.jpg/330px-Japanese_aircraft_carrier_H%C5%8Dsh%C5%8D_Tokyo_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_H%C5%8Dsh%C5%8D"
+      "url": "https://www.screendaily.com/news/2027-uk-ireland-cinema-release-dates-latest-updates/5223666.article"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "Huangfu Mi, courtesy name Shi'an, was a Chinese scholar, historian, physician, and writer of the Cao Wei and Western Jin periods.",
-      "body": "He was born in a poor farming family in present-day Sanli village, Chaona, Pingliang, despite being a great-grandson of the famous Eastern Han general Huangfu Song, via Song's son Huangfu Shuxian. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chinese_woodcut%2C_Famous_medical_figures%3B_Huangfu_Mi_Wellcome_L0039322.jpg/330px-Chinese_woodcut%2C_Famous_medical_figures%3B_Huangfu_Mi_Wellcome_L0039322.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "Here's one for the group chat —",
+      "hook": "This is a list of the earliest railroads in North America, including various railroad-like precursors to the general modern form of a company or government agency operating locomotive-drawn trains on metal tracks.",
+      "body": "Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Summit_Hill_switchback_station.jpg/330px-Summit_Hill_switchback_station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Huangfu_Mi"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "Hāna is a census-designated place (CDP) in Maui County, Hawaii, United States.",
-      "body": "The population was 1,526 at the 2020 census. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Hana%2C_Maui%2C_2006_%28cropped%29.jpg/330px-Hana%2C_Maui%2C_2006_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/H%C4%81na%2C_Hawaii"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Roy Jay Glauber was an American theoretical physicist.",
-      "body": "He was the Mallinckrodt Professor of Physics at Harvard University and Adjunct Professor of Optical Sciences at the University of Arizona. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Roy_Glauber.jpg/330px-Roy_Glauber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Roy_J._Glauber"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "Active shape models (ASMs) are statistical models of the shape of objects which iteratively deform to fit to an example of the object in a new image, developed by Tim Cootes and Chris J.",
-      "body": "The shapes are constrained by the point distribution model (PDM) statistical shape analysis to vary only in ways seen in a training set of labelled examples. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Operation_Of_Shape_Model_In_Active_Shape_Model.jpg/330px-Operation_Of_Shape_Model_In_Active_Shape_Model.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Active_shape_model"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Deluxe albums are keeping us hooked - for better or worse",
-      "body": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2004 —",
-      "hook": "Radiation from an explosion on the magnetar SGR 1806-20 reaches Earth. It is the brightest extrasolar event known to have been witnessed on the planet.",
-      "body": "In physics, radiation is the emission or transmission of energy in the form of waves or particles through space or a material medium. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Alfa_beta_gamma_radiation_penetration.svg/330px-Alfa_beta_gamma_radiation_penetration.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Radiation"
+      "url": "https://en.wikipedia.org/wiki/Oldest_railroads_in_North_America"
     },
     {
       "type": "card",
@@ -138,16 +101,6 @@
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2019 —",
-      "hook": "Bek Air Flight 2100 crashes during takeoff from Almaty International Airport in Almaty, Kazakhstan, killing 13.",
-      "body": "Bek Air Flight 2100 was a domestic passenger flight from Almaty to Nur-Sultan, Kazakhstan, operated by a Fokker 100 that crashed on 27 December 2019 while taking off from Almaty International Airport. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%90%D0%B2%D0%B8%D0%B0%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D0%B0_%D1%84%D0%BE%D0%BA%D0%BA%D0%B5%D1%80_100_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D0%B5.jpg/330px-%D0%90%D0%B2%D0%B8%D0%B0%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D0%B0_%D1%84%D0%BE%D0%BA%D0%BA%D0%B5%D1%80_100_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D0%B5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Bek_Air_Flight_2100"
-    },
-    {
-      "type": "card",
       "cat": "news",
       "opener": "The Guardian · Film —",
       "hook": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
@@ -157,23 +110,80 @@
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2009 —",
-      "hook": "Iranian election protests: On the Day of Ashura in Tehran, Iran, government security forces fire upon demonstrators.",
-      "body": "After incumbent president Mahmoud Ahmadinejad declared victory in the 2009 Iranian presidential election, protests broke out in major cities across Iran in support of reformist candidates Mir-Hossein Mousavi and Mehdi Karroubi. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/3rd_Day_-_The_Green_Protest_Rally.jpg/330px-3rd_Day_-_The_Green_Protest_Rally.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests"
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "Buena Vista Social Club is the only studio album by Cuban musical ensemble Buena Vista Social Club, directed by Juan de Marcos González and American guitarist Ry Cooder.",
+      "body": "Produced by Cooder, it was recorded at Havana's EGREM studios in March 1996 and released on June 23, 1997, through World Circuit internationally. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/4a/Buenavistasocialclubalbumcover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "Thijs Timmermans is a Dutch footballer who plays for ARC.",
-      "body": "As well as the Netherlands, he has also played in Poland, Cyprus and Ireland during his professional career. Worth a quiet trip down the rabbit hole.",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Li Suwen was a Chinese politician who served as the vice chairperson of the Standing Committee of the National People's Congress.",
+      "body": "She rose in the ranks quickly during the Great Proletarian Revolution, from below the township level to a national leadership position in only seven years. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/1966-03_1966%E5%B9%B4%E6%9D%8E%E7%B4%A0%E6%96%87.jpg/330px-1966-03_1966%E5%B9%B4%E6%9D%8E%E7%B4%A0%E6%96%87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Li_Suwen"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
+      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1945 —",
+      "hook": "The International Monetary Fund is created with the signing of an agreement by 29 nations.",
+      "body": "The International Monetary Fund (IMF) is an international financial institution and a specialized agency of the United Nations, headquartered in Washington, D.C. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/IMF-Seal_ENG_RGB.svg/330px-IMF-Seal_ENG_RGB.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1989 —",
+      "hook": "The Romanian Revolution concludes, as the last minor street confrontations and stray shootings abruptly end in the country's capital, Bucharest.",
+      "body": "The Romanian Revolution, also known as the Christmas Revolution, was a period of violent civil unrest in the Socialist Republic of Romania during December 1989 as a part of the revolutions of 1989 that occurred in several countries around the world, primarily within the Eastern Bloc. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Revolutia_Bucuresti_1989_000.JPG/330px-Revolutia_Bucuresti_1989_000.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Romanian_revolution"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "We&#8217;ll soon find out if banning social media boosts children&#8217;s mental health",
+      "body": "Social media has been implicated in worsening mental health problems among young people. In 2027, the results of the first randomised trial into the issue will confirm whether these concerns are valid",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
+      "body": "<p>Writers and Guardian readers discuss the titles they have read over the last month. Join the conversation in the comments</p><p>Years ago, a teacher told me that a story can be described in two modes: a person takes a trip or a person co",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "Melanie Crump is a British professional celebrity hair and makeup artist, makeup tutor, founder and Academy Principal of the Bath Academy of Media Makeup and former team member of reality television show Most Haunted.",
+      "body": "Bring it up somewhere. Watch the reaction.",
       "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Thijs_Timmermans"
+      "url": "https://en.wikipedia.org/wiki/Melanie_Crump"
     }
   ]
 }
