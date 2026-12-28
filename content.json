@@ -1,85 +1,170 @@
 {
-  "generated": "2026-12-28T08:54:51.701Z",
-  "count": 17,
+  "generated": "2026-12-28T19:30:15.445Z",
+  "count": 20,
   "items": [
     {
       "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+      "body": "<p>The latest in our series of writers picking their go-to comfort rewatches is a tribute to Hayao Miyazaki’s inspiring fantasy</p><p>If you were a young witch tasked with figuring out what your power is, what would you choose? As an elemen",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "‘Avengers: Doomsday’ hits $1.5bn worldwide on second weekend; ‘Jumanji: Open World’ debuts on $114m",
+      "body": "The Christmas weekend saw a big refresh in the worldwide top 10 chart with seven new entries.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article"
+    },
+    {
+      "type": "card",
       "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "Molly Applebaum is a Polish-Canadian Holocaust survivor and diarist.",
-      "body": "Scholars describe how her diary addressed aspects of surviving the Holocaust that usually went unaddressed. The world is stranger than it lets on.",
-      "img": null,
+      "opener": "Bet you didn't know —",
+      "hook": "A Vision of Battlements is a 1965 novel by Anthony Burgess based on his experiences during World War II in Gibraltar, where he was serving with the British army.",
+      "body": "It is Burgess's first novel: while it was not published until 1965, Burgess wrote it in 1949. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/45/Burgessvb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Molly_Applebaum"
+      "url": "https://en.wikipedia.org/wiki/A_Vision_of_Battlements"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+      "body": "<p>Cinematographers and colourists explain how changing technology, visual fashions and a desire for realism have shaped what we see on screen</p><p>When the first trailer for HBO’s new Harry Potter series was released, viewers were quick t",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+      "body": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human activity",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 418 —",
-      "hook": "A papal election begins, resulting in the election of Pope Boniface I.",
-      "body": "Pope Boniface I was the bishop of Rome from 28 December 418 to his death on 4 September 422. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/H._Augustinus_met_brandend_hart_Titelpagina_voor_Cornelius_Jansenius%2C_Augustinus%2C_Leuven%2C_1640%2C_RP-P-OB-6932%28cropped2%29.jpg/330px-H._Augustinus_met_brandend_hart_Titelpagina_voor_Cornelius_Jansenius%2C_Augustinus%2C_Leuven%2C_1640%2C_RP-P-OB-6932%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Pope_Boniface_I"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Punathil Kunjabdulla was an Indian writer from Kerala.",
-      "body": "A medical doctor by profession, Kunjabdulla was a practitioner of the avant-garde in Malayalam literature. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Punathil_W.jpg/330px-Punathil_W.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Punathil_Kunjabdulla"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "The Nublu Club is a club in East Village, Manhattan, New York, that was opened in 2002 by Swedish-Turkish saxophonist Ilhan Ersahin.",
-      "body": "On its 10th anniversary the club's namesake festival presented what it calls the Nublu Sound, a combination of jazz, African, South American, Caribbean, electronic, and dance music. One of those things you can't un-know.",
+      "opener": "File under 'wait, really?' —",
+      "hook": "The National Security Coordination Secretariat (NSCS) is a unit under the Prime Minister's Office (PMO) of the Government of Singapore.",
+      "body": "Established in 1999, it was tasked to strengthen coordination amongst Singapore's existing security agencies; Singapore Armed Forces (SAF), Singapore Police Force (SPF), Internal Security Department (ISD) and Security and Intelligence Division (SID). One of th",
       "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Nublu_Club"
+      "url": "https://en.wikipedia.org/wiki/National_Security_Coordination_Secretariat"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1918 —",
+      "hook": "Constance Markievicz, while detained in Holloway prison, becomes the first woman to be elected Member of Parliament (MP) to the British House of Commons.",
+      "body": "Constance Georgine Markievicz, also known as Countess Markievicz and Madame Markievicz, was an Irish republican politician, suffragist, socialist and labour activist who was the first woman elected to the Parliament of the United Kingdom. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Countess_Constance_Markiewicz-1.1.2_%28cropped%29.jpg/330px-Countess_Constance_Markiewicz-1.1.2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Constance_Markievicz"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Red Sky at Morning is a 1968 novel by Richard Bradford.",
+      "body": "It was made into a 1971 film of the same name. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/d/d0/Red_Sky_at_Morning_%28Bradford_novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Red_Sky_at_Morning_(Bradford_novel)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "New Scientist —",
+      "hook": "How white and pink noise really affect your sleep and your brain",
+      "body": "Many people use white noise to fall asleep, and recent research has shown promise for treating conditions like Alzheimer’s with pink noise. Columnist Helen Thomson explores how coloured noises can affect our brains, and when they might do m",
+      "src": "New Scientist",
+      "url": "https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1956 —",
+      "hook": "Chin Peng, David Marshall and Tunku Abdul Rahman meet in Baling, Malaya to try to resolve the Malayan Emergency situation.",
+      "body": "Chin Peng, born Ong Boon Hua, was a Malayan communist politician, guerrilla leader, and revolutionary. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Chin_Peng_%28portrait%29.jpg/330px-Chin_Peng_%28portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Chin_Peng"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1902 —",
+      "hook": "The Syracuse Athletic Club defeat the New York Philadelphians, 5–0, in the first indoor professional football game, which was held at Madison Square Garden.",
+      "body": "A nameless professional American football team, based in Syracuse, New York and generically known as the Syracuse Pros or Syracuse Eleven, was once thought to have joined the American Professional Football Association (now the National Football League for the 1921 season. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Syracuse_Pros_Logo%3F.png/330px-Syracuse_Pros_Logo%3F.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Syracuse_Pros"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "File under 'wait, really?' —",
+      "hook": "The Codfish Musket is a 1936 children's historical novel written by Agnes Hewes and illustrated by Armstrong Sperry.",
+      "body": "In 1803, Bostonian Dan Boit sees the Columbia Rediviva return to port after sailing around the world. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/2/22/The_Codfish_Musket_%28Book_Cover%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Codfish_Musket"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1895 —",
+      "hook": "Wilhelm Röntgen publishes a paper detailing his discovery of a new type of radiation, which later will be known as X-rays.",
+      "body": "Wilhelm Conrad Röntgen was a German experimental physicist who produced and detected electromagnetic radiation in a wavelength range known as X-rays. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/330px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 1885 —",
       "hook": "The Indian National Congress is founded in Bombay Presidency, British India.",
-      "body": "The Indian National Congress (INC), also known as the Congress Party, or simply the Congress, is a political party in India with widespread roots. The world is stranger than it lets on.",
+      "body": "The Indian National Congress (INC), also known as the Congress Party, or simply the Congress, is a political party in India with widespread roots. Bring it up somewhere. Watch the reaction.",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Indian_National_Congress_hand_logo.svg/330px-Indian_National_Congress_hand_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
       "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2017 —",
-      "hook": "The 2017–2018 Iranian protests begin in Mashhad over economic grievances before spreading across Iran.",
-      "body": "Public protests took place in several cities in Iran beginning on 28 December 2017 and continued into early 2018, sometimes called the Dey protests. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Protests_in_Tehran_by_Fars_News_03.jpg/330px-Protests_in_Tehran_by_Fars_News_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/2017%E2%80%932018_Iranian_protests"
-    },
-    {
-      "type": "card",
       "cat": "news",
-      "opener": "New Scientist —",
-      "hook": "We finally know which neurons trigger the release of breast milk",
-      "body": "The discovery of nipple neurons that sense suckling and induce lactation could lead to a better understanding of why some people are unable to breastfeed",
-      "src": "New Scientist",
-      "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+      "opener": "The Guardian · Books —",
+      "hook": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+      "body": "<p>There’s plenty to enjoy in this bold and bawdy novel about a missing teenager in Austin, Texas, but it’s baggy and prone to over-explaining</p><p>Everybody’s an actor in Lucas Schaefer’s entertaining hot mess of a debut novel. They’re we",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "The Crown Snatchers is a self-described \"superstorybook\" written by German authors F.",
+      "body": "Waechter and Bernd Eilert. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/d/df/The_Crown_Snatchers_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Crown_Snatchers"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1832 —",
-      "hook": "John C. Calhoun becomes the first Vice President of the United States to resign. He resigned after being elected Senator from South Carolina.",
-      "body": "John Caldwell Calhoun was an American statesman and political theorist who served as the seventh vice president of the United States from 1825 to 1832. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/George_Peter_Alexander_Healy_-_Portrait_of_John_C._Calhoun_%28ca._1845%29_-_Google_Art_Project_%28cropped%29.jpg/330px-George_Peter_Alexander_Healy_-_Portrait_of_John_C._Calhoun_%28ca._1845%29_-_Google_Art_Project_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/John_C._Calhoun"
+      "opener": "Okay, this one's fun —",
+      "hook": "It is located 16 km towards west from District headquarters Rajanna Sircilla",
+      "body": "Kanagarthi is one of the Villages in Konaraopeta mandal which is in Rajanna Sircilla District in Telangana State in India. Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kanagarthi%2C_Rajanna_Sircilla_district"
     },
     {
       "type": "card",
@@ -92,78 +177,23 @@
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "I Play Rocky review – Anthony Ippolito adds knockout sweetness to the story of Stallone’s Hollywood triumph",
-      "body": "<p>Portraying the humour, passion and grit that took the actor from bit parts to Oscar glory, this making-of tale is even more mythic than the original movie</p><p>For fun, excitement and the transcendental thrill of success, there’s nothin",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/nov/05/i-play-rocky-review-anthony-ippolito-adds-knockout-sweetness-to-the-story-of-stallones-hollywood-triumph"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "‘Avengers: Doomsday’ US box office climbs to $637m as 2026 eyes $10.5bn",
-      "body": "‘Artificial’ arrives with one of the highest per-theatre averages of the year.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/avengers-doomsday-us-box-office-climbs-to-637m-as-2026-eyes-10-5bn/5223680.article"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "New Scientist —",
-      "hook": "Landmark approvals of psychedelic drugs expected in 2027",
-      "body": "A whole new avenue for helping people with treatment-resistant anxiety and depression could open up in the US in the coming year",
-      "src": "New Scientist",
-      "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
-      "body": "<p>The director brings us another joyously geeky novelistic interpretation of his alternative history of Hollywood’s 1970s underbelly</p><p>He’s done it again. In 2021 Quentin Tarantino published a novelisation of his 2019 film Once Upon a ",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
-      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
-    },
-    {
-      "type": "card",
       "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Vladimir Markotić is a Bosnian Croat retired goalkeeper who played in the Premier League of Bosnia and Herzegovina, Croatian First Football League, Second League of the Federation of Bosnia and Herzegovina, and the Canadian Soccer League.",
-      "body": "Bring it up somewhere. Watch the reaction.",
-      "img": null,
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Young Noszty and Mary Toth is a 1938 Hungarian-German romantic comedy film directed by Steve Sekely and starring Pál Jávor, Éva Szörényi and Erika von Thellmann.",
+      "body": "It is based on the 1909 novel of the same title by Kálmán Mikszáth. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/7/76/Young_Noszty_and_Mary_Toth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Vladimir_Markoti%C4%87"
+      "url": "https://en.wikipedia.org/wiki/Young_Noszty_and_Mary_Toth"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1895 —",
-      "hook": "Portuguese conquest of the Gaza Empire: Portuguese cavalry officer Mouzinho de Albuquerque captures Emperor Gungunhana.",
-      "body": "The Portuguese conquest of the Gaza Empire was an armed conflict that took place in 1895 in territory that is now part of Mozambique. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chaimite.jpg/330px-Chaimite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 2017 —",
+      "hook": "The 2017–2018 Iranian protests begin in Mashhad over economic grievances before spreading across Iran.",
+      "body": "Public protests took place in several cities in Iran beginning on 28 December 2017 and continued into early 2018, sometimes called the Dey protests. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Protests_in_Tehran_by_Fars_News_03.jpg/330px-Protests_in_Tehran_by_Fars_News_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2006 —",
-      "hook": "War in Somalia: The militaries of Somalia's Transitional Federal Government and Ethiopian troops capture Mogadishu unopposed.",
-      "body": "The Ethiopian invasion of Somalia, also known as the Ethiopian occupation of Somalia was an armed conflict lasting from mid-2006 to early 2009. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Ethiopian_tank_somalia.jpg/330px-Ethiopian_tank_somalia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)"
+      "url": "https://en.wikipedia.org/wiki/2017%E2%80%932018_Iranian_protests"
     }
   ]
 }
