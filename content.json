@@ -1,13 +1,127 @@
 {
-  "generated": "2026-12-29T10:07:35.964Z",
-  "count": 18,
+  "generated": "2026-12-29T18:20:56.726Z",
+  "count": 19,
   "items": [
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "The biggest UK Global Screen Fund awards of 2026",
+      "body": "The fund announced £5.5m of awards in 2026 across international co-production, international distribution and international business development.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/features/the-biggest-uk-global-screen-fund-awards-of-2026/5223380.article"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1862 —",
+      "hook": "American Civil War: The Battle of Chickasaw Bayou ends in a Union defeat as forces under General William T. Sherman are repulsed with heavy losses by Confederate troops under General John C. Pemberton.",
+      "body": "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/American_Civil_War"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 2020 —",
+      "hook": "A magnitude 6.4 earthquake hits near the town of Petrinja in Sisak-Moslavina County, Croatia, killing seven people.",
+      "body": "At 12:19 PM CET on 29 December 2020, an earthquake of magnitude 6.4 Mw hit central Croatia, with an epicenter located roughly 3 km (1.9 mi) west-southwest of Petrinja. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg/330px-2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/2020_Petrinja_earthquake"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Animal Crossing: New Horizons is a 2020 social simulation game developed and published by Nintendo for the Nintendo Switch.",
+      "body": "It is the fifth main installment in the Animal Crossing series, following Animal Crossing: New Leaf. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/1/1f/Animal_Crossing_New_Horizons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Animal_Crossing%3A_New_Horizons"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Why 2026 was the best year for gamer cinema yet",
+      "body": "<p>Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptations</p><p>For decades, movies and video games were anything but easy bedfellows. Hollywood’s pre-Covid swings at bringing small pi",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Brock Williams was a prolific English screenwriter with over 100 films to his credit between 1930 and 1962.",
+      "body": "He also had a brief directorial career, and later also worked in television. Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Brock_Williams_(screenwriter)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "Christmas turkeys: the 11 worst films released in 2026",
+      "body": "<p>This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters</p><ul><li><p><a href=\"https://www.theguardian.com/film/ng-interactive/2026/dec/0",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1994 —",
+      "hook": "Turkish Airlines Flight 278 (a Boeing 737-400) crashes on approach to Van Ferit Melen Airport in Van, Turkey, killing 57 of the 76 people on board.",
+      "body": "Turkish Airlines Flight 278, operated by a Boeing 737-400 registered TC-JES and named Mersin, was a domestic scheduled flight from Ankara Esenboğa Airport to Van Ferit Melen Airport in eastern Turkey that crashed on 29 December 1994 during its final approach to land in driving snow. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg/330px-Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_278"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+      "body": "<p>As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’</p><p>It was love at first byte. It <a href=\"https://www.theguardian.com/technology/20",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+      "body": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Hardwick is a town in Worcester County, Massachusetts, United States, about 20 miles (32 km) northwest of the city of Worcester.",
+      "body": "It had a population of 2,667 at the 2020 census. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/WareRiverCoverBridge.jpg/330px-WareRiverCoverBridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hardwick%2C_Massachusetts"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+      "body": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 2006 —",
       "hook": "The UK settles its Anglo-American loan, post-WWII loan debt.",
-      "body": "The Anglo-American loan, officially the Anglo-American Loan Agreement, was made to the United Kingdom by the United States on 15 July 1946. Bring it up somewhere. Watch the reaction.",
+      "body": "The Anglo-American loan, officially the Anglo-American Loan Agreement, was made to the United Kingdom by the United States on 15 July 1946. Worth a quiet trip down the rabbit hole.",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Signature_Anglo_American_loan_agreement_1945.jpg/330px-Signature_Anglo_American_loan_agreement_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
       "url": "https://en.wikipedia.org/wiki/Anglo-American_loan"
@@ -15,47 +129,29 @@
     {
       "type": "card",
       "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "It is a 1990 ABC two-part psychological horror drama miniseries directed by Tommy Lee Wallace and adapted by Lawrence D.",
-      "body": "Cohen from Stephen King's 1986 novel of the same name. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/b/b0/It_1990_Promotional_Poster.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Allied Capital was a private equity investment firm and mezzanine capital lender providing debt and equity capital for leveraged buyouts, acquisitions and restructurings of established businesses.",
+      "body": "Allied operated as a Business Development Company, a form of publicly traded private equity company, and was among the largest BDCs. One of those things you can't un-know.",
+      "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/It_(miniseries)"
+      "url": "https://en.wikipedia.org/wiki/Allied_Capital"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-      "body": "<p>Godzilla and Kong duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot. Our pick of the best films coming to UK cinemas over the next six months<br><strong>• </strong><a href=\"https://www.theguardian.com",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Compensation by Augustine Cerf review – a savagely funny debut about surrogacy",
-      "body": "<p>A grieving mother harvests her dead son’s sperm in a comic satire that speaks to our times</p><p>Bad mothers stalk through literature, overprotecting and neglecting their children by turns. In her polemical essay Mothers, Jacqueline Rose",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "Josh Swade is an American documentary filmmaker working primarily in the sports, music, art and fashion genres.",
-      "body": "His films include Empire Skate, an ESPN 30 for 30 that tells the story of the brand Supreme and how it rose from a tiny New York skateboard shop to a global enterprise. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Josh_Swade_Still_Photo.png/330px-Josh_Swade_Still_Photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Josh_Swade"
+      "cat": "history",
+      "opener": "On this day in 1860 —",
+      "hook": "The launch of HMS Warrior, with her combination of screw propeller, iron hull and iron armour, renders all previous warships obsolete.",
+      "body": "HMS Warrior is a 40-gun steam-powered armoured frigate built for the Royal Navy in 1859–1861. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HMS_warriorjune20092.jpg/330px-HMS_warriorjune20092.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/HMS_Warrior_(1860)"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "On this day in 1940 —",
       "hook": "World War II: in the Second Great Fire of London, the Luftwaffe fire-bombs London, England, killing almost 200 civilians.",
-      "body": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Bring it up somewhere. Watch the reaction.",
+      "body": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Worth a quiet trip down the rabbit hole.",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
       "url": "https://en.wikipedia.org/wiki/World_War_II"
@@ -63,117 +159,31 @@
     {
       "type": "card",
       "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "Prayer Book of Queen Bona, or the Book of Hours of Queen Bona, is an illuminated manuscript of the book of hours, created in the 1520s by the Polish Renaissance painter and illuminator Stanisław Samostrzelnik and his collaborators.",
-      "body": "The manuscript was intended for Queen Bona of the Sforza family – the second wife of Sigismund I the Old. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Book_of_Hours_of_Queen_Bona%2C_fol.65v.jpg/330px-Book_of_Hours_of_Queen_Bona%2C_fol.65v.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Prayer_Book_of_Queen_Bona"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
-      "body": "<p>A fine lead performance and good intentions can’t undo the ingenuousness of this account of their fallout. Happily, another film on the horizon takes a different approach</p><p>• <a href=\"https://www.theguardian.com/film/2026/dec/29/30-f",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "The Avant-Garde is an album credited to jazz musicians John Coltrane and Don Cherry that was released in 1966 by Atlantic Records.",
-      "body": "It features Coltrane playing several compositions by Ornette Coleman accompanied by the members of Coleman's quartet: Cherry, Charlie Haden, and Ed Blackwell. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/6/66/The_Avant-Garde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Avant-Garde_(album)"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Samantha Morton says being in The Odyssey 'has changed my life'",
-      "body": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1937 —",
-      "hook": "The Irish Free State is replaced by a new state called Ireland with the adoption of a new constitution.",
-      "body": "The Irish Free State, also known by its Irish name Saorstát Éireann, was the Irish state established in December 1922 under the Anglo-Irish Treaty of December 1921, initially as a Dominion. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/330px-Flag_of_Ireland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Irish_Free_State"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1862 —",
-      "hook": "American Civil War: The Battle of Chickasaw Bayou ends in a Union defeat as forces under General William T. Sherman are repulsed with heavy losses by Confederate troops under General John C. Pemberton.",
-      "body": "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/American_Civil_War"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
-      "body": "<p>The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poet</p><p>When Edmund de Waal was training to be a potter in the early 1980s, his teacher Geoffrey Whiting told him that “the first th",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The Phantom Mind by Baland Jalal review – the science of nightmares",
-      "body": "<p>A psychologist on the chilling phenomenon of sleep paralysis – and some surprising ideas for how to treat it</p><p>In medieval Europe, people would sometimes awaken in the night to find a male demon (incubus) or female demon (succubus) w",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares"
-    },
-    {
-      "type": "card",
-      "cat": "books",
       "opener": "Here's one for the group chat —",
-      "hook": "Bruce Angus Fraser was an author that specialized in digital color technology, including hardware and software for creating and managing color images and publications.",
-      "body": "He was a founding member of PixelGenius, LLC. Bring it up somewhere. Watch the reaction.",
-      "img": null,
+      "hook": "Thrust reversal, also called reverse thrust, is an operating mode for jet engines equipped with a thrust reverser when thrust is directed forwards for slowing an aircraft after landing.",
+      "body": "It assists wheel braking and reduces brake wear. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/A6-EDW_A380_Emirates_engine_cu_b_%288079823886%29.jpg/330px-A6-EDW_A380_Emirates_engine_cu_b_%288079823886%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Bruce_Fraser_(author)"
+      "url": "https://en.wikipedia.org/wiki/Thrust_reversal"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1911 —",
-      "hook": "Mongolia gains independence from the Qing dynasty, enthroning 8th Jebtsundamba Khutughtu as Khagan of Mongolia.",
-      "body": "Mongolia is a landlocked country in East Asia. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/330px-Flag_of_Mongolia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Mongolia"
+      "opener": "File under 'wait, really?' —",
+      "hook": "Five sparsely populated rural localities, with a collective population of 101, comprise the entire shire.",
+      "body": "The Shire of Murchison is a 49,500 km² local government area (LGA), within the Murchison sub-region, in the Mid West region of Western Australia. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Murchison_Shire_Office%2C_July_2020.jpg/330px-Murchison_Shire_Office%2C_July_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shire_of_Murchison"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
-      "body": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2003 —",
-      "hook": "The last known speaker of Akkala Sami dies, rendering the language extinct.",
-      "body": "Akkala Sámi, also referred to, particularly in Russia, as Babin Sámi, was a Sámi language spoken in the Sámi villages of Aʼkkel, Čuʼkksuâl and Sââʼrvesjäuʼrr, in the inland parts of the Kola Peninsula in Russia. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Akkala-SamiLanguageLocatorMap.svg/330px-Akkala-SamiLanguageLocatorMap.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Akkala_S%C3%A1mi"
+      "opener": "Screen Daily —",
+      "hook": "Mike Leigh on ‘Tender Loving Care’ and bowing out of directing: “It’s not the end of the world”",
+      "body": "The filmmaker talks to Screen about more than five decades pursuing his own, highly distinctive creative path.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/features/mike-leigh-on-tender-loving-care-and-bowing-out-of-directing-its-not-the-end-of-the-world/5223371.article"
     }
   ]
 }
