@@ -1,34 +1,56 @@
 {
-  "generated": "2026-12-28T19:30:15.445Z",
-  "count": 20,
+  "generated": "2026-12-29T02:38:29.875Z",
+  "count": 19,
   "items": [
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
-      "body": "<p>The latest in our series of writers picking their go-to comfort rewatches is a tribute to Hayao Miyazaki’s inspiring fantasy</p><p>If you were a young witch tasked with figuring out what your power is, what would you choose? As an elemen",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie"
+      "cat": "history",
+      "opener": "On this day in 2020 —",
+      "hook": "A magnitude 6.4 earthquake hits near the town of Petrinja in Sisak-Moslavina County, Croatia, killing seven people.",
+      "body": "At 12:19 PM CET on 29 December 2020, an earthquake of magnitude 6.4 Mw hit central Croatia, with an epicenter located roughly 3 km (1.9 mi) west-southwest of Petrinja. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg/330px-2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/2020_Petrinja_earthquake"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "‘Avengers: Doomsday’ hits $1.5bn worldwide on second weekend; ‘Jumanji: Open World’ debuts on $114m",
-      "body": "The Christmas weekend saw a big refresh in the worldwide top 10 chart with seven new entries.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article"
+      "cat": "history",
+      "opener": "On this day in 1989 —",
+      "hook": "The Nikkei 225 for the Tokyo Stock Exchange hits its all-time intra-day high of 38,957.44 and closing high at 38,915.87, serving as the apex of the Japanese asset price bubble.",
+      "body": "The Nikkei 225, or the Nikkei Stock Average , more commonly called the Nikkei or the Nikkei index, is a stock market index for the Tokyo Stock Exchange (TSE). One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nikkei_225%281970-%29.svg/330px-Nikkei_225%281970-%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Nikkei_225"
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "A Vision of Battlements is a 1965 novel by Anthony Burgess based on his experiences during World War II in Gibraltar, where he was serving with the British army.",
-      "body": "It is Burgess's first novel: while it was not published until 1965, Burgess wrote it in 1949. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/4/45/Burgessvb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cat": "history",
+      "opener": "On this day in 1607 —",
+      "hook": "According to John Smith, Pocahontas, daughter of Powhatan leader Wahunsenacawh, successfully pleads for his life after tribal leaders attempt to execute him.",
+      "body": "John Smith was an English soldier, explorer, Admiral of New England, and author. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Houghton_STC_22790_-_Generall_Historie_of_Virginia%2C_New_England%2C_and_the_Summer_Isles%2C_John_Smith.jpg/330px-Houghton_STC_22790_-_Generall_Historie_of_Virginia%2C_New_England%2C_and_the_Summer_Isles%2C_John_Smith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/John_Smith_(explorer)"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "You probably never noticed this —",
+      "hook": "Prometheus is a 2012 science fiction horror film directed by Ridley Scott and written by Jon Spaihts and Damon Lindelof.",
+      "body": "It is the fifth installment of the Alien film series and features an ensemble cast including Noomi Rapace, Michael Fassbender, Guy Pearce, Idris Elba, Logan Marshall-Green, and Charlize Theron. One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/a3/Prometheusposterfixed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/A_Vision_of_Battlements"
+      "url": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1890 —",
+      "hook": "Wounded Knee Massacre: On Pine Ridge Indian Reservation, 300 Lakota are killed by the United States 7th Cavalry Regiment.",
+      "body": "The Wounded Knee Massacre, also known as the Battle of Wounded Knee, was an 1890 armed conflict between Native Americans and the United States Army. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg/330px-Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
     },
     {
       "type": "card",
@@ -42,158 +64,126 @@
     {
       "type": "card",
       "cat": "news",
-      "opener": "New Scientist —",
-      "hook": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
-      "body": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human activity",
-      "src": "New Scientist",
-      "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+      "opener": "The Guardian · Books —",
+      "hook": "Wintering by Katherine May audiobook review – finding joy in the season",
+      "body": "<p>A lyrical and evocative memoir that seeks warmth and comfort in the coldest months</p><p>Not everyone loves winter. For some, the months from November to March represent too much clothing, an absence of light, carb cravings, reduced soci",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season"
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "File under 'wait, really?' —",
-      "hook": "The National Security Coordination Secretariat (NSCS) is a unit under the Prime Minister's Office (PMO) of the Government of Singapore.",
-      "body": "Established in 1999, it was tasked to strengthen coordination amongst Singapore's existing security agencies; Singapore Armed Forces (SAF), Singapore Police Force (SPF), Internal Security Department (ISD) and Security and Intelligence Division (SID). One of th",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/National_Security_Coordination_Secretariat"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1918 —",
-      "hook": "Constance Markievicz, while detained in Holloway prison, becomes the first woman to be elected Member of Parliament (MP) to the British House of Commons.",
-      "body": "Constance Georgine Markievicz, also known as Countess Markievicz and Madame Markievicz, was an Irish republican politician, suffragist, socialist and labour activist who was the first woman elected to the Parliament of the United Kingdom. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Countess_Constance_Markiewicz-1.1.2_%28cropped%29.jpg/330px-Countess_Constance_Markiewicz-1.1.2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Constance_Markievicz"
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The 100 best novels of all time",
+      "body": "<p><em>The top 100 novels of all time published in English, as voted for by authors, critics and academics worldwide. How many have you read?</em></p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels-of-all-time"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "Bet you didn't know —",
-      "hook": "Red Sky at Morning is a 1968 novel by Richard Bradford.",
-      "body": "It was made into a 1971 film of the same name. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/d/d0/Red_Sky_at_Morning_%28Bradford_novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hook": "In Another World, My Sister Stole My Name is a Japanese manga series written by Kotoko and illustrated by NiKrome.",
+      "body": "It began serialization on Kadokawa Corporation's KadoComi and Nico Nico Seiga websites in September 2022. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/4c/In_Another_World%2C_My_Sister_Stole_My_Name_volume_1_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Red_Sky_at_Morning_(Bradford_novel)"
+      "url": "https://en.wikipedia.org/wiki/In_Another_World%2C_My_Sister_Stole_My_Name"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "New Scientist —",
-      "hook": "How white and pink noise really affect your sleep and your brain",
-      "body": "Many people use white noise to fall asleep, and recent research has shown promise for treating conditions like Alzheimer’s with pink noise. Columnist Helen Thomson explores how coloured noises can affect our brains, and when they might do m",
-      "src": "New Scientist",
-      "url": "https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&#038;utm_content=home&#038;utm_medium=RSS&#038;utm_source=NSNS"
+      "opener": "Screen Daily —",
+      "hook": "Team Screen’s top films of 2026",
+      "body": "Screen’s editorial team has selected their top five films of the year plus their favourite scene.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/features/team-screens-top-films-of-2026/5223404.article"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1956 —",
-      "hook": "Chin Peng, David Marshall and Tunku Abdul Rahman meet in Baling, Malaya to try to resolve the Malayan Emergency situation.",
-      "body": "Chin Peng, born Ong Boon Hua, was a Malayan communist politician, guerrilla leader, and revolutionary. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Chin_Peng_%28portrait%29.jpg/330px-Chin_Peng_%28portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1911 —",
+      "hook": "Mongolia gains independence from the Qing dynasty, enthroning 8th Jebtsundamba Khutughtu as Khagan of Mongolia.",
+      "body": "Mongolia is a landlocked country in East Asia. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/330px-Flag_of_Mongolia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Chin_Peng"
+      "url": "https://en.wikipedia.org/wiki/Mongolia"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1902 —",
-      "hook": "The Syracuse Athletic Club defeat the New York Philadelphians, 5–0, in the first indoor professional football game, which was held at Madison Square Garden.",
-      "body": "A nameless professional American football team, based in Syracuse, New York and generically known as the Syracuse Pros or Syracuse Eleven, was once thought to have joined the American Professional Football Association (now the National Football League for the 1921 season. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Syracuse_Pros_Logo%3F.png/330px-Syracuse_Pros_Logo%3F.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1835 —",
+      "hook": "The Treaty of New Echota is signed, ceding all the lands of the Cherokee east of the Mississippi River to the United States.",
+      "body": "The Treaty of New Echota was a treaty signed on December 29, 1835, in New Echota, Georgia, by officials of the United States government and representatives of a minority Cherokee political faction, the Treaty Party. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cherokeenation1830map.jpg/330px-Cherokeenation1830map.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Syracuse_Pros"
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_New_Echota"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Here's one for the group chat —",
+      "hook": "The Nice and the Good is a novel by Iris Murdoch.",
+      "body": "Published in 1968, it was her eleventh novel. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/2/2f/First_English_edition_cover_of_Iris_Murdoch%27s_novel_The_Nice_and_the_Good.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Nice_and_the_Good"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Tyler Perry’s The Gospel of Christmas review – Netflix unloads more slapdash festive fare",
+      "body": "<p>Incompetent direction almost kills the Christmas spirit but American Idol winner Fantasia Barrino Taylor brings down the house</p><p>Thanksgiving is right around the corner, which means Christmas creep is in full effect and the floodgate",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/nov/11/tyler-perry-gospel-of-christmas-review-netflix"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+      "body": "<p>The latest in our series of writers picking their go-to comfort rewatches is a tribute to Hayao Miyazaki’s inspiring fantasy</p><p>If you were a young witch tasked with figuring out what your power is, what would you choose? As an elemen",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Márta Mészáros obituary",
+      "body": "<p>Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s history</p><p>Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” d",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Stone and Sky is a fantasy novel written by Graham Edwards.",
+      "body": "The novel was first published in 1999 by Voyager Books (UK) and HarperPrism (US). Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/4/45/Stone_and_sky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stone_and_Sky_(Edwards_novel)"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "\"The Billiard Ball\" is a science fiction short story by American author Isaac Asimov, written in September 1966 and first published in the March 1967 issue of If.",
+      "body": "It appeared in Asimov's 1968 collection Asimov's Mysteries, in his 1973 collection The Best of Isaac Asimov, in his 1986 collection Robot Dreams and in The Complete Stories, Vol. Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Billiard_Ball"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "File under 'wait, really?' —",
-      "hook": "The Codfish Musket is a 1936 children's historical novel written by Agnes Hewes and illustrated by Armstrong Sperry.",
-      "body": "In 1803, Bostonian Dan Boit sees the Columbia Rediviva return to port after sailing around the world. One of those things you can't un-know.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/2/22/The_Codfish_Musket_%28Book_Cover%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hook": "Against the Odds is a 2000 science fiction novel by American writer Elizabeth Moon, published by Baen Books.",
+      "body": "It is the seventh and final novel in her Familias Regnant series. Worth a quiet trip down the rabbit hole.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/0/01/Against_the_Odds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Codfish_Musket"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1895 —",
-      "hook": "Wilhelm Röntgen publishes a paper detailing his discovery of a new type of radiation, which later will be known as X-rays.",
-      "body": "Wilhelm Conrad Röntgen was a German experimental physicist who produced and detected electromagnetic radiation in a wavelength range known as X-rays. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/330px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1885 —",
-      "hook": "The Indian National Congress is founded in Bombay Presidency, British India.",
-      "body": "The Indian National Congress (INC), also known as the Congress Party, or simply the Congress, is a political party in India with widespread roots. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Indian_National_Congress_hand_logo.svg/330px-Indian_National_Congress_hand_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
-      "body": "<p>There’s plenty to enjoy in this bold and bawdy novel about a missing teenager in Austin, Texas, but it’s baggy and prone to over-explaining</p><p>Everybody’s an actor in Lucas Schaefer’s entertaining hot mess of a debut novel. They’re we",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "The Crown Snatchers is a self-described \"superstorybook\" written by German authors F.",
-      "body": "Waechter and Bernd Eilert. The world is stranger than it lets on.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/d/df/The_Crown_Snatchers_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Crown_Snatchers"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Okay, this one's fun —",
-      "hook": "It is located 16 km towards west from District headquarters Rajanna Sircilla",
-      "body": "Kanagarthi is one of the Villages in Konaraopeta mandal which is in Rajanna Sircilla District in Telangana State in India. Bring it up somewhere. Watch the reaction.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Kanagarthi%2C_Rajanna_Sircilla_district"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
-      "body": "<p>The pioneering DJ takes us back to 70s and 80s New York to witness the making of a revolutionary new genre</p><p>There’s a lovely, revealing scene in Everybody’s Fly, the memoir of artist and hip-hop scene-maker Fab 5 Freddy, that descri",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Young Noszty and Mary Toth is a 1938 Hungarian-German romantic comedy film directed by Steve Sekely and starring Pál Jávor, Éva Szörényi and Erika von Thellmann.",
-      "body": "It is based on the 1909 novel of the same title by Kálmán Mikszáth. One of those things you can't un-know.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/7/76/Young_Noszty_and_Mary_Toth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Young_Noszty_and_Mary_Toth"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2017 —",
-      "hook": "The 2017–2018 Iranian protests begin in Mashhad over economic grievances before spreading across Iran.",
-      "body": "Public protests took place in several cities in Iran beginning on 28 December 2017 and continued into early 2018, sometimes called the Dey protests. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Protests_in_Tehran_by_Fars_News_03.jpg/330px-Protests_in_Tehran_by_Fars_News_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/2017%E2%80%932018_Iranian_protests"
+      "url": "https://en.wikipedia.org/wiki/Against_the_Odds_(novel)"
     }
   ]
 }
