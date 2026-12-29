@@ -1,45 +1,122 @@
 {
-  "generated": "2026-12-29T18:20:56.726Z",
-  "count": 19,
+  "generated": "2026-12-29T23:58:08.794Z",
+  "count": 24,
   "items": [
     {
       "type": "card",
+      "cat": "history",
+      "opener": "Bet you didn't know —",
+      "hook": "The genus is endemic to Africa and contains 43 described species, with 29 species occurring in South Africa.",
+      "body": "Ancylotrypa is a genus of mygalomorph spiders in the family Cyrtaucheniidae, commonly known as African wafer-lid trapdoor spiders. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ancylotrypa_brevipalpis_559259812.jpg/330px-Ancylotrypa_brevipalpis_559259812.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ancylotrypa"
+    },
+    {
+      "type": "card",
       "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "The biggest UK Global Screen Fund awards of 2026",
-      "body": "The fund announced £5.5m of awards in 2026 across international co-production, international distribution and international business development.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/features/the-biggest-uk-global-screen-fund-awards-of-2026/5223380.article"
+      "opener": "The Guardian · Culture —",
+      "hook": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+      "body": "<p>As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’</p><p>It was love at first byte. It <a href=\"https://www.theguardian.com/technology/20",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1862 —",
-      "hook": "American Civil War: The Battle of Chickasaw Bayou ends in a Union defeat as forces under General William T. Sherman are repulsed with heavy losses by Confederate troops under General John C. Pemberton.",
-      "body": "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/330px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1911 —",
+      "hook": "Mongolia gains independence from the Qing dynasty, enthroning 8th Jebtsundamba Khutughtu as Khagan of Mongolia.",
+      "body": "Mongolia is a landlocked country in East Asia. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/330px-Flag_of_Mongolia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/American_Civil_War"
+      "url": "https://en.wikipedia.org/wiki/Mongolia"
+    },
+    {
+      "type": "card",
+      "cat": "geography",
+      "opener": "Here's one for the group chat —",
+      "hook": "He served as the president of Ireland from 1959 to 1973, and three terms as head of government.",
+      "body": "Éamon de Valera was an Irish statesman. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/De_Valera_LCCN2016822004_%28headshot%29.jpg/330px-De_Valera_LCCN2016822004_%28headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/%C3%89amon_de_Valera"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "‘I was proud of growing bigger on camera’: Justine Lupe on pregnancy, sex anthems and TV’s kiss of the year",
+      "body": "<p>The Nobody Wants This star finally got her leading lady moment in the show’s swooniest series yet – and behind the scenes, her own love story was packed with plot twists. Could this be our new queen of romcoms?</p><p>After just one month",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 2020 —",
-      "hook": "A magnitude 6.4 earthquake hits near the town of Petrinja in Sisak-Moslavina County, Croatia, killing seven people.",
-      "body": "At 12:19 PM CET on 29 December 2020, an earthquake of magnitude 6.4 Mw hit central Croatia, with an epicenter located roughly 3 km (1.9 mi) west-southwest of Petrinja. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg/330px-2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 2006 —",
+      "hook": "The UK settles its Anglo-American loan, post-WWII loan debt.",
+      "body": "The Anglo-American loan, officially the Anglo-American Loan Agreement, was made to the United Kingdom by the United States on 15 July 1946. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Signature_Anglo_American_loan_agreement_1945.jpg/330px-Signature_Anglo_American_loan_agreement_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/2020_Petrinja_earthquake"
+      "url": "https://en.wikipedia.org/wiki/Anglo-American_loan"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Animal Crossing: New Horizons is a 2020 social simulation game developed and published by Nintendo for the Nintendo Switch.",
-      "body": "It is the fifth main installment in the Animal Crossing series, following Animal Crossing: New Leaf. Bring it up somewhere. Watch the reaction.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/1/1f/Animal_Crossing_New_Horizons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "opener": "File under 'wait, really?' —",
+      "hook": "Ruedi Gerber is a Swiss actor, film producer and director.",
+      "body": "He is best known for the documentary film Breath Made Visible about the dancer Anna Halprin. Worth a quiet trip down the rabbit hole.",
+      "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Animal_Crossing%3A_New_Horizons"
+      "url": "https://en.wikipedia.org/wiki/Ruedi_Gerber"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Story & Pictures Media (Korean: 글앤그림미디어) is a South Korean TV series production company, founded in 2017 by former AStory producer Hwang Jee-woo.",
+      "body": "As of 2021, it is a subsidiary of Kakao Entertainment. One of those things you can't un-know.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Story_%26_Pictures_Media"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+      "body": "<p>From Badly Drawn Boy to a Yoko Ono B-side, readers share their obscure festive favourites</p><p>As the charts again fill up with the same old tired hits streamed every December, you may be wondering if there is anything more to Christmas",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "You probably never noticed this —",
+      "hook": "Urologic diseases or conditions include urinary tract infections, kidney stones, bladder control problems, and prostate problems, among others.",
+      "body": "Some urologic conditions do not affect a person for long and some are lifetime conditions. Worth a quiet trip down the rabbit hole.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Urologic_disease"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Culture —",
+      "hook": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+      "body": "<p>After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career</p><ul><li><p><a href=\"https://www.theguardian.com/film/2026/dec/23/clint-eastwood",
+      "src": "The Guardian · Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 2013 —",
+      "hook": "A suicide bomb attack at the Volgograd-1 railway station in the southern Russian city of Volgograd kills at least 18 people and wounds 40 others.",
+      "body": "In December 2013, two separate suicide bombings a day apart targeted mass transportation in the city of Volgograd, in the Volgograd Oblast of Southern Russia, killing 34 people overall, including both perpetrators. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%D0%92%D0%B7%D1%80%D1%8B%D0%B2_%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_I_%281%29.jpg/330px-%D0%92%D0%B7%D1%80%D1%8B%D0%B2_%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_I_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/December_2013_Volgograd_bombings"
     },
     {
       "type": "card",
@@ -52,13 +129,72 @@
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Brock Williams was a prolific English screenwriter with over 100 films to his credit between 1930 and 1962.",
-      "body": "He also had a brief directorial career, and later also worked in television. Bring it up somewhere. Watch the reaction.",
+      "cat": "history",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "The fortress capitulated on 30 April 1794.",
+      "body": "The siege of Landrecies was a military operation during the Spring 1794 campaign in the Low Countries theatre of the War of the First Coalition. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Si%C3%A8ge_et_prise_de_Landr%C3%A9cies_par_les_coalis%C3%A9s.jpg/330px-Si%C3%A8ge_et_prise_de_Landr%C3%A9cies_par_les_coalis%C3%A9s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Landrecies_(1794)"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1934 —",
+      "hook": "Japan renounces the Washington Naval Treaty of 1922 and the London Naval Treaty of 1930.",
+      "body": "The Washington Naval Treaty, also known as the Five-Power Treaty, was signed during 1922 among the major Allies of World War I, who agreed to prevent an arms race by limiting naval construction. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Washington_Naval_Treaty.jpg/330px-Washington_Naval_Treaty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Washington_Naval_Treaty"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The big books quiz of 2026",
+      "body": "<p>Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover</p> <a href=\"https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026\">Continue re",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 2020 —",
+      "hook": "A magnitude 6.4 earthquake hits near the town of Petrinja in Sisak-Moslavina County, Croatia, killing seven people.",
+      "body": "At 12:19 PM CET on 29 December 2020, an earthquake of magnitude 6.4 Mw hit central Croatia, with an epicenter located roughly 3 km (1.9 mi) west-southwest of Petrinja. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg/330px-2020-12-29_Petrinja%2C_Croatia_M6.4_earthquake_shakemap_%28USGS%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/2020_Petrinja_earthquake"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Okay, this one's fun —",
+      "hook": "The parts are mated by inserting the male side into the receptor and twisting.",
+      "body": "A bayonet mount or bayonet connector is a fastening mechanism consisting of a cylindrical male side with one or more radial pegs, and a female receptor with matching L-shaped slots. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bayonet-mount-01.svg/330px-Bayonet-mount-01.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bayonet_mount"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Okay, this one's fun —",
+      "hook": "Animal Health was a UK government executive agency primarily responsible for ensuring that farmed animals in Great Britain were healthy, disease-free and well looked after.",
+      "body": "Bring it up somewhere. Watch the reaction.",
       "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Brock_Williams_(screenwriter)"
+      "url": "https://en.wikipedia.org/wiki/Animal_Health"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1940 —",
+      "hook": "World War II: in the Second Great Fire of London, the Luftwaffe fire-bombs London, England, killing almost 200 civilians.",
+      "body": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/World_War_II"
     },
     {
       "type": "card",
@@ -72,118 +208,32 @@
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1994 —",
-      "hook": "Turkish Airlines Flight 278 (a Boeing 737-400) crashes on approach to Van Ferit Melen Airport in Van, Turkey, killing 57 of the 76 people on board.",
-      "body": "Turkish Airlines Flight 278, operated by a Boeing 737-400 registered TC-JES and named Mersin, was a domestic scheduled flight from Ankara Esenboğa Airport to Van Ferit Melen Airport in eastern Turkey that crashed on 29 December 1994 during its final approach to land in driving snow. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg/330px-Boeing_737-4Y0%2C_Turkish_Airlines_JP171975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_278"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Culture —",
-      "hook": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-      "body": "<p>As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’</p><p>It was love at first byte. It <a href=\"https://www.theguardian.com/technology/20",
-      "src": "The Guardian · Culture",
-      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-      "body": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Hardwick is a town in Worcester County, Massachusetts, United States, about 20 miles (32 km) northwest of the city of Worcester.",
-      "body": "It had a population of 2,667 at the 2020 census. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/WareRiverCoverBridge.jpg/330px-WareRiverCoverBridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Po Nagar is a Cham tower founded sometime before 781 in the medieval principality of Kauthara.",
+      "body": "It is dedicated to Yang Po Nagar, the goddess and legendary founder of the Cham people, who came to be identified with the Hindu goddesses Bhagavati and Hariti, and the Vietnamese goddess Thiên Y Thánh Mẫu. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg/330px-Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Hardwick%2C_Massachusetts"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
-      "body": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2006 —",
-      "hook": "The UK settles its Anglo-American loan, post-WWII loan debt.",
-      "body": "The Anglo-American loan, officially the Anglo-American Loan Agreement, was made to the United Kingdom by the United States on 15 July 1946. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Signature_Anglo_American_loan_agreement_1945.jpg/330px-Signature_Anglo_American_loan_agreement_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Anglo-American_loan"
+      "url": "https://en.wikipedia.org/wiki/Po_Nagar"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "Small thing, surprisingly big deal —",
-      "hook": "Allied Capital was a private equity investment firm and mezzanine capital lender providing debt and equity capital for leveraged buyouts, acquisitions and restructurings of established businesses.",
-      "body": "Allied operated as a Business Development Company, a form of publicly traded private equity company, and was among the largest BDCs. One of those things you can't un-know.",
-      "img": null,
+      "hook": "The coat of arms of Banja Luka is an official symbol of Banja Luka and exists in three levels – as the basic or small, middle, and great coat of arms.",
+      "body": "One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Veliki_grb_Banja_Luke.svg/330px-Veliki_grb_Banja_Luke.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Allied_Capital"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1860 —",
-      "hook": "The launch of HMS Warrior, with her combination of screw propeller, iron hull and iron armour, renders all previous warships obsolete.",
-      "body": "HMS Warrior is a 40-gun steam-powered armoured frigate built for the Royal Navy in 1859–1861. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HMS_warriorjune20092.jpg/330px-HMS_warriorjune20092.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/HMS_Warrior_(1860)"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1940 —",
-      "hook": "World War II: in the Second Great Fire of London, the Luftwaffe fire-bombs London, England, killing almost 200 civilians.",
-      "body": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/World_War_II"
+      "url": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Banja_Luka"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Here's one for the group chat —",
-      "hook": "Thrust reversal, also called reverse thrust, is an operating mode for jet engines equipped with a thrust reverser when thrust is directed forwards for slowing an aircraft after landing.",
-      "body": "It assists wheel braking and reduces brake wear. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/A6-EDW_A380_Emirates_engine_cu_b_%288079823886%29.jpg/330px-A6-EDW_A380_Emirates_engine_cu_b_%288079823886%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "You probably never noticed this —",
+      "hook": "The Panama Papers are 11.5 million leaked documents that detail financial and attorney–client information for more than 214,488 offshore entities.",
+      "body": "The documents, some dating back to the 1970s, were created by, and taken from, Panamanian law firm and corporate service provider Mossack Fonseca, and were leaked in 2015 by an anonymous source. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Countries_implicated_in_the_Panama_Papers.svg/330px-Countries_implicated_in_the_Panama_Papers.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Thrust_reversal"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "File under 'wait, really?' —",
-      "hook": "Five sparsely populated rural localities, with a collective population of 101, comprise the entire shire.",
-      "body": "The Shire of Murchison is a 49,500 km² local government area (LGA), within the Murchison sub-region, in the Mid West region of Western Australia. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Murchison_Shire_Office%2C_July_2020.jpg/330px-Murchison_Shire_Office%2C_July_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Shire_of_Murchison"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "Mike Leigh on ‘Tender Loving Care’ and bowing out of directing: “It’s not the end of the world”",
-      "body": "The filmmaker talks to Screen about more than five decades pursuing his own, highly distinctive creative path.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/features/mike-leigh-on-tender-loving-care-and-bowing-out-of-directing-its-not-the-end-of-the-world/5223371.article"
+      "url": "https://en.wikipedia.org/wiki/Panama_Papers_and_Asia"
     }
   ]
 }
