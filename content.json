@@ -1,112 +1,200 @@
 {
-  "generated": "2026-12-30T19:57:09.055Z",
-  "count": 18,
+  "generated": "2026-12-31T00:45:07.275Z",
+  "count": 23,
   "items": [
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-      "body": "<p>Industry lauds boom in revenue but is worried by fall in admissions as habits change and cost of living crisis bites</p><p>The latest instalments in the Avengers and Dune franchises are poised to round out a barnstorming year that will s",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue"
+      "cat": "history",
+      "opener": "On this day in 2015 —",
+      "hook": "A fire breaks out at the Downtown Address Hotel in Downtown Dubai, United Arab Emirates, located near the Burj Khalifa, two hours before the fireworks display is due to commence. Sixteen injuries were reported; one had a heart attack, another suffered a major injury, and fourteen others with minor injuries.",
+      "body": "Downtown Dubai or The Dubai Downtown is a large-scale, mixed-use complex in Dubai, United Arab Emirates. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Dubai_skyscrapers_at_night_2011.jpg/330px-Dubai_skyscrapers_at_night_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Downtown_Dubai"
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "Giacomo Fogliano was an Italian composer, organist, harpsichordist, and music teacher of the Renaissance, active mainly in Modena in northern Italy.",
-      "body": "He was a composer of frottole, the popular vocal form ancestral to the madrigal, and later in his career he also wrote madrigals themselves. Worth a quiet trip down the rabbit hole.",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "body": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Here's one for the group chat —",
+      "hook": "Their first record, Company, was released in 2014.",
+      "body": "The Drink is an English odd dark folk pop band based in London, England. Bring it up somewhere. Watch the reaction.",
       "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Giacomo_Fogliano"
+      "url": "https://en.wikipedia.org/wiki/The_Drink"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "The Guardian · Culture —",
-      "hook": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
-      "body": "<p>Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite</p><p>Robert Eggers has created a tiring folk horror about the mythology of the",
-      "src": "The Guardian · Culture",
-      "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe"
+      "opener": "The Guardian · Books —",
+      "hook": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
+      "body": "<p>The pioneering DJ takes us back to 70s and 80s New York to witness the making of a revolutionary new genre</p><p>There’s a lovely, revealing scene in Everybody’s Fly, the memoir of artist and hip-hop scene-maker Fab 5 Freddy, that descri",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1999 —",
+      "hook": "Indian Airlines Flight 814 hijacking ends after seven days with the release of 190 survivors at Kandahar Airport, Afghanistan.",
+      "body": "Indian Airlines Flight 814, commonly known as IC 814, was an Airbus A300 that was hijacked on 24 December 1999 by five members of Harkat-ul-Mujahideen. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/de/KandaharHijacking.jpg/330px-KandaharHijacking.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Indian_Airlines_Flight_814"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "Bet you didn't know —",
-      "hook": "Neverwinter is a fictional city-state in the Forgotten Realms campaign setting for the Dungeons & Dragons fantasy role-playing game.",
-      "body": "Neverwinter was founded by Lord Halueth Never. The world is stranger than it lets on.",
+      "hook": "The Show-Me Institute, or SMI, is an American think tank based in Clayton, Missouri that promotes public policies that advance free market principles.",
+      "body": "Founded in 2005, the organization focuses on economic and good governance issues in the state of Missouri. Bring it up somewhere. Watch the reaction.",
       "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Neverwinter"
+      "url": "https://en.wikipedia.org/wiki/Show-Me_Institute"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1816 —",
-      "hook": "The Treaty of St. Louis between the United States and the united Ottawa, Ojibwa, and Potawatomi Indian tribes is proclaimed.",
-      "body": "The Treaty of St. Worth a quiet trip down the rabbit hole.",
-      "img": null,
+      "opener": "On this day in 1963 —",
+      "hook": "The Central African Federation officially collapses, subsequently becoming Zambia, Malawi and Rhodesia.",
+      "body": "The Federation of Rhodesia and Nyasaland, also known as the Central African Federation (CAF), was a colonial federation that consisted of three southern African territories: the self-governing British colony of Southern Rhodesia and the British protectorates of Northern Rhodesia and Nyasaland. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Rhodesia_and_Nyasaland_%281953%E2%80%931963%29.svg/330px-Flag_of_Rhodesia_and_Nyasaland_%281953%E2%80%931963%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Louis_(1816)"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "Redneck Brawl is an American pay-per-view website that specializes in airing professional boxing in mainland United States.",
-      "body": "Many of the fights have been taken place at the Charleston Coliseum in Charleston, West Virginia. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lil_Smokey_after_winning_Redneck_Brawl_6..jpg/330px-Lil_Smokey_after_winning_Redneck_Brawl_6..jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Redneck_Brawl"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "You probably never noticed this —",
-      "hook": "Avant-Pop: Fiction for a Daydream Nation is a Fiction Collective Two book published by Black Ice Books in 1992 edited by Larry McCaffery.",
-      "body": "It is a collection of fiction, graphic art, and various unclassifiable texts by authors whom McCaffery classifies as Avantpop. Worth a quiet trip down the rabbit hole.",
-      "img": "https://upload.wikimedia.org/wikipedia/en/1/1b/AvantPop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Avant-Pop%3A_Fiction_for_a_Daydream_Nation"
+      "url": "https://en.wikipedia.org/wiki/Federation_of_Rhodesia_and_Nyasaland"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1935 —",
-      "hook": "The Italian Air Force bombs a Swedish Red Cross hospital during the Second Italo-Abyssinian War.",
-      "body": "On 30 December 1935, a Swedish Red Cross field hospital was destroyed in an airstrike by the Regia Aeronautica in Dolo, Ethiopia, killing between 22 and 30 people, mostly Ethiopians. One of those things you can't un-know.",
-      "img": null,
+      "opener": "On this day in 1944 —",
+      "hook": "World War II: Operation Nordwind, the last major Wehrmacht offensive on the Western Front, begins.",
+      "body": "Operation Northwind was the last major German offensive of World War II on the Western Front. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/German_counter_in_Alsace_Lorraine.svg/330px-German_counter_in_Alsace_Lorraine.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Dolo_hospital_airstrike"
+      "url": "https://en.wikipedia.org/wiki/Operation_Northwind_(1944)"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "BBC Entertainment —",
-      "hook": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "body": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "hook": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+      "body": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
       "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1501 —",
+      "hook": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]",
+      "body": "The First Battle of Cannanore was a naval engagement between the Third Portuguese Armada under João da Nova and the naval forces of Calicut, which had been assembled by the Zamorin against the Portuguese in order to prevent their return to Portugal. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Batalha_de_Cananor_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg/330px-Batalha_de_Cananor_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Cannanore"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "‘Avengers: Doomsday’ hits $1.5bn worldwide on second weekend; ‘Jumanji: Open World’ debuts on $114m",
+      "body": "The Christmas weekend saw a big refresh in the worldwide top 10 chart with seven new entries.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "BBC Entertainment —",
-      "hook": "New Dune film to be released in China despite cancellation of premiere",
-      "body": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "hook": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+      "body": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
       "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1844 —",
+      "hook": "The Philippines skipped this date in order to align the country with the rest of Asia, as the trading interest switched to China, Dutch East Indies and neighboring territories after Mexico gained independence from Spain on 27 September 1821. In the islands, Monday, 30 December 1844 was immediately followed by Wednesday, 1 January 1845.",
+      "body": "The Philippines, officially the Republic of the Philippines, is an archipelagic country in Southeast Asia. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/330px-Flag_of_the_Philippines.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Here's one for the group chat —",
+      "hook": "It is found in parts of southern Asia (India), Central America, North America, and South America.",
+      "body": "Erythrodiplax funerea, the black-winged dragonlet, is a species of skimmer in the dragonfly family Libellulidae. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Erythrodiplax_funerea.jpg/330px-Erythrodiplax_funerea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Erythrodiplax_funerea"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
+      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "File under 'wait, really?' —",
-      "hook": "South Australian Literary Societies' Union (1883–1926) was a peak or advocacy organisation of literary societies in South Australia.",
-      "body": "It organised competitions between the member societies and established a \"Union Parliament\" to debate issues of the day. One of those things you can't un-know.",
-      "img": null,
+      "hook": "Jörg Widmann is a German composer, conductor and clarinetist.",
+      "body": "In 2023, Widmann was the third most performed living contemporary composer in the world. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/J%C3%B6rg_Widmann_by_Vladimir_Pavic.jpg/330px-J%C3%B6rg_Widmann_by_Vladimir_Pavic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/South_Australian_Literary_Societies'_Union"
+      "url": "https://en.wikipedia.org/wiki/J%C3%B6rg_Widmann"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "File under 'wait, really?' —",
+      "hook": "She served as a senior advisor to New York City Mayor Eric Adams.",
+      "body": "Savino is an American Democratic politician who represented the 23rd Senate District in the New York State Senate, in northern Staten Island and parts of southern Brooklyn, including Sunset Park, Bay Ridge, Bath Beach, Brighton Beach, and Coney Island. Worth a",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%2803-14-19%29_NY_State_Senator_Diane_Savino_during_Senate_Session_at_the_NY_State_Capitol%2C_Albany_NY_%28cropped%29.jpg/330px-%2803-14-19%29_NY_State_Senator_Diane_Savino_during_Senate_Session_at_the_NY_State_Capitol%2C_Albany_NY_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Diane_Savino"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Colossal Cave Adventure is a text-based adventure game, released in 1976 by Will Crowther for the PDP-10 mainframe computer.",
+      "body": "It was expanded upon in 1977 by Don Woods. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ADVENT_--_Crowther_Woods.png/330px-ADVENT_--_Crowther_Woods.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "In Mandaeism, Hibil or Hibil Ziwa and sometimes pronounced Hīwel is referred to an uthra from the World of Light or the son of Adam.",
+      "body": "Hibil, the man, is considered to be the Mandaean equivalent of Abel while Hibil Ziwa is the Mandaean equivalent of Gabriel Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Diwan_Nahrawata_-_Hibil_Ziwa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hibil"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Okay, this one's fun —",
+      "hook": "He works for Melbourne's The Age, The Sydney Morning Herald and The Australian Financial Review, and has also reported for the Australian Broadcasting Corporation's Four Corners and Nine's 60 Minutes.",
+      "body": "Nick McKenzie ı̇s an Australian investigative journalist. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Nick_McKenzie-2022.jpg/330px-Nick_McKenzie-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nick_McKenzie"
     },
     {
       "type": "card",
@@ -119,61 +207,23 @@
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1890 —",
-      "hook": "Following the Wounded Knee Massacre, the United States Army and Lakota warriors face off in the Drexel Mission Fight.",
-      "body": "The Wounded Knee Massacre, also known as the Battle of Wounded Knee, was an 1890 armed conflict between Native Americans and the United States Army. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg/330px-Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-      "body": "<p>The novelist, who regularly offers cultural criticism on X, backtracked on her critique of The Invite and its ‘heavyset’ star, after Rogen’s mother called her ‘not a nice person’</p><p>Joyce Carol Oates has apologised to Seth Rogen’s mot",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 999 —",
-      "hook": "Battle of Glenmama: The combined forces of Munster and Meath under king Brian Boru inflict a crushing defeat on the allied armies of Leinster and Dublin near Lyons Hill in Ireland.",
-      "body": "Year 999 (CMXCIX) was a common year starting on Sunday of the Julian calendar. Worth a quiet trip down the rabbit hole.",
+      "cat": "books",
+      "opener": "Small thing, surprisingly big deal —",
+      "hook": "Vanhanen is a Finnish surname.",
+      "body": "Notable people with the surname include:Antero Vanhanen (1935–1986), Finnish wrestler Ella Vanhanen, Finnish football player Erkki Vanhanen (1940–2024), Finnish journalist and sportscaster Marko Vanhanen, Finnish YouTuber and inventor Matti Vanhanen, Finnish p",
       "img": null,
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/AD_999"
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vanhanen"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 2009 —",
-      "hook": "A suicide bomber kills nine people at Forward Operating Base Chapman, a key facility of the Central Intelligence Agency in Afghanistan.",
-      "body": "The Camp Chapman attack was a suicide attack by Humam Khalil Abu-Mulal al-Balawi against the Central Intelligence Agency facility inside Forward Operating Base Chapman in Afghanistan on December 30, 2009. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Defense.gov_photo_essay_110731-N-TT977-134.jpg/330px-Defense.gov_photo_essay_110731-N-TT977-134.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Camp_Chapman_attack"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
-      "body": "<p>Writers and Guardian readers discuss the titles they have read over the last month. Join the conversation in the comments</p><p>Years ago, a teacher told me that a story can be described in two modes: a person takes a trip or a person co",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1952 —",
-      "hook": "An RAF Avro Lancaster bomber crashes in Luqa, Malta after an engine failure, killing three crew members and a civilian on the ground.",
-      "body": "The Avro Lancaster, commonly known as the Lancaster Bomber, is a British World War II heavy bomber. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Battle_of_Britain_Memorial_flight_Avro_Lancaster_%28cropped%29.jpg/330px-Battle_of_Britain_Memorial_flight_Avro_Lancaster_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Avro_Lancaster"
+      "opener": "Okay, this one's fun —",
+      "hook": "With Parvati and Sarasvati, she forms the trinity of goddesses called the Tridevi.",
+      "body": "Lakshmi, sometimes spelled Laxmi and also known as Shri, is one of the principal goddesses in Hinduism, revered as the goddess of fortune, wealth, prosperity, beauty, fertility, sovereignty, and abundance. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Raja_Ravi_Varma%2C_Goddess_Lakshmi%2C_1896.jpg/330px-Raja_Ravi_Varma%2C_Goddess_Lakshmi%2C_1896.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lakshmi"
     }
   ]
 }
