@@ -1,229 +1,199 @@
 {
-  "generated": "2026-12-31T00:45:07.275Z",
-  "count": 23,
+  "generated": "2026-12-31T07:29:23.700Z",
+  "count": 20,
   "items": [
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2015 —",
-      "hook": "A fire breaks out at the Downtown Address Hotel in Downtown Dubai, United Arab Emirates, located near the Burj Khalifa, two hours before the fireworks display is due to commence. Sixteen injuries were reported; one had a heart attack, another suffered a major injury, and fourteen others with minor injuries.",
-      "body": "Downtown Dubai or The Dubai Downtown is a large-scale, mixed-use complex in Dubai, United Arab Emirates. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Dubai_skyscrapers_at_night_2011.jpg/330px-Dubai_skyscrapers_at_night_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Downtown_Dubai"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-      "body": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Here's one for the group chat —",
-      "hook": "Their first record, Company, was released in 2014.",
-      "body": "The Drink is an English odd dark folk pop band based in London, England. Bring it up somewhere. Watch the reaction.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Drink"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
-      "body": "<p>The pioneering DJ takes us back to 70s and 80s New York to witness the making of a revolutionary new genre</p><p>There’s a lovely, revealing scene in Everybody’s Fly, the memoir of artist and hip-hop scene-maker Fab 5 Freddy, that descri",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1999 —",
-      "hook": "Indian Airlines Flight 814 hijacking ends after seven days with the release of 190 survivors at Kandahar Airport, Afghanistan.",
-      "body": "Indian Airlines Flight 814, commonly known as IC 814, was an Airbus A300 that was hijacked on 24 December 1999 by five members of Harkat-ul-Mujahideen. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/de/KandaharHijacking.jpg/330px-KandaharHijacking.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Indian_Airlines_Flight_814"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "The Show-Me Institute, or SMI, is an American think tank based in Clayton, Missouri that promotes public policies that advance free market principles.",
-      "body": "Founded in 2005, the organization focuses on economic and good governance issues in the state of Missouri. Bring it up somewhere. Watch the reaction.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Show-Me_Institute"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1963 —",
-      "hook": "The Central African Federation officially collapses, subsequently becoming Zambia, Malawi and Rhodesia.",
-      "body": "The Federation of Rhodesia and Nyasaland, also known as the Central African Federation (CAF), was a colonial federation that consisted of three southern African territories: the self-governing British colony of Southern Rhodesia and the British protectorates of Northern Rhodesia and Nyasaland. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Rhodesia_and_Nyasaland_%281953%E2%80%931963%29.svg/330px-Flag_of_Rhodesia_and_Nyasaland_%281953%E2%80%931963%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_Rhodesia_and_Nyasaland"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1944 —",
-      "hook": "World War II: Operation Nordwind, the last major Wehrmacht offensive on the Western Front, begins.",
-      "body": "Operation Northwind was the last major German offensive of World War II on the Western Front. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/German_counter_in_Alsace_Lorraine.svg/330px-German_counter_in_Alsace_Lorraine.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Operation_Northwind_(1944)"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-      "body": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1501 —",
-      "hook": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]",
-      "body": "The First Battle of Cannanore was a naval engagement between the Third Portuguese Armada under João da Nova and the naval forces of Calicut, which had been assembled by the Zamorin against the Portuguese in order to prevent their return to Portugal. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Batalha_de_Cananor_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg/330px-Batalha_de_Cananor_%E2%80%93_Hist%C3%B3ria_de_Portugal%2C_Popular_e_Ilustrada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Cannanore"
-    },
     {
       "type": "card",
       "cat": "news",
       "opener": "Screen Daily —",
-      "hook": "‘Avengers: Doomsday’ hits $1.5bn worldwide on second weekend; ‘Jumanji: Open World’ debuts on $114m",
-      "body": "The Christmas weekend saw a big refresh in the worldwide top 10 chart with seven new entries.",
+      "hook": "Team Screen’s top films of 2026",
+      "body": "Screen’s editorial team has selected their top five films of the year plus their favourite scene.",
       "src": "Screen Daily",
-      "url": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "BBC Entertainment —",
-      "hook": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
-      "body": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
-      "src": "BBC Entertainment",
-      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1844 —",
-      "hook": "The Philippines skipped this date in order to align the country with the rest of Asia, as the trading interest switched to China, Dutch East Indies and neighboring territories after Mexico gained independence from Spain on 27 September 1821. In the islands, Monday, 30 December 1844 was immediately followed by Wednesday, 1 January 1845.",
-      "body": "The Philippines, officially the Republic of the Philippines, is an archipelagic country in Southeast Asia. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/330px-Flag_of_the_Philippines.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Philippines"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Here's one for the group chat —",
-      "hook": "It is found in parts of southern Asia (India), Central America, North America, and South America.",
-      "body": "Erythrodiplax funerea, the black-winged dragonlet, is a species of skimmer in the dragonfly family Libellulidae. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Erythrodiplax_funerea.jpg/330px-Erythrodiplax_funerea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Erythrodiplax_funerea"
+      "url": "https://www.screendaily.com/features/team-screens-top-films-of-2026/5223404.article"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "The Guardian · Books —",
-      "hook": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
-      "body": "<p>Looking for a new reading recommendation? Here are some must-read new paperbacks, from an experimental novel about a German actor to a study of how the arts can boost our health</p><p>***</p> <a href=\"https://www.theguardian.com/books/ng",
+      "hook": "The 100 best novels of all time",
+      "body": "<p><em>The top 100 novels of all time published in English, as voted for by authors, critics and academics worldwide. How many have you read?</em></p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels",
       "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "Jörg Widmann is a German composer, conductor and clarinetist.",
-      "body": "In 2023, Widmann was the third most performed living contemporary composer in the world. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/J%C3%B6rg_Widmann_by_Vladimir_Pavic.jpg/330px-J%C3%B6rg_Widmann_by_Vladimir_Pavic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/J%C3%B6rg_Widmann"
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/may/12/the-100-best-novels-of-all-time"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "File under 'wait, really?' —",
-      "hook": "She served as a senior advisor to New York City Mayor Eric Adams.",
-      "body": "Savino is an American Democratic politician who represented the 23rd Senate District in the New York State Senate, in northern Staten Island and parts of southern Brooklyn, including Sunset Park, Bay Ridge, Bath Beach, Brighton Beach, and Coney Island. Worth a",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%2803-14-19%29_NY_State_Senator_Diane_Savino_during_Senate_Session_at_the_NY_State_Capitol%2C_Albany_NY_%28cropped%29.jpg/330px-%2803-14-19%29_NY_State_Senator_Diane_Savino_during_Senate_Session_at_the_NY_State_Capitol%2C_Albany_NY_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Diane_Savino"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Colossal Cave Adventure is a text-based adventure game, released in 1976 by Will Crowther for the PDP-10 mainframe computer.",
-      "body": "It was expanded upon in 1977 by Don Woods. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ADVENT_--_Crowther_Woods.png/330px-ADVENT_--_Crowther_Woods.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure"
-    },
-    {
-      "type": "card",
-      "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "In Mandaeism, Hibil or Hibil Ziwa and sometimes pronounced Hīwel is referred to an uthra from the World of Light or the son of Adam.",
-      "body": "Hibil, the man, is considered to be the Mandaean equivalent of Abel while Hibil Ziwa is the Mandaean equivalent of Gabriel Bring it up somewhere. Watch the reaction.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Diwan_Nahrawata_-_Hibil_Ziwa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Hibil"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "Okay, this one's fun —",
-      "hook": "He works for Melbourne's The Age, The Sydney Morning Herald and The Australian Financial Review, and has also reported for the Australian Broadcasting Corporation's Four Corners and Nine's 60 Minutes.",
-      "body": "Nick McKenzie ı̇s an Australian investigative journalist. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Nick_McKenzie-2022.jpg/330px-Nick_McKenzie-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Nick_McKenzie"
+      "opener": "On this day in 870 —",
+      "hook": "Battle of Englefield: The Vikings clash with ealdorman Æthelwulf of Berkshire. The invaders are driven back to Reading (East Anglia); many Danes are killed.",
+      "body": "The Battle of Englefield was a West Saxon victory against a Danish Viking army on about 31 December 870 at Englefield, near Reading in Berkshire. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Anglo-Saxon_Chronicle_-_C_-_871.jpg/330px-Anglo-Saxon_Chronicle_-_C_-_871.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Englefield"
     },
     {
       "type": "card",
       "cat": "news",
       "opener": "The Guardian · Film —",
-      "hook": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
-      "body": "<p>The former presenter of France’s version of Pop Idol and star of fluffy romcoms is now an award-winning actor. She puts her success, including her latest film, All of a Sudden, down to the directors</p><p>For a long time, Virginie Efira ",
+      "hook": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+      "body": "<p>Pegah Ahangarani marks the failed uprisings since 1979 with five poignant moments from her own life and family – up to the anticlimactic ‘freedom’ of her current life in the UK</p><p>UK-based Iranian actor turned film-maker Pegah Ahangar",
       "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese"
+      "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "Vanhanen is a Finnish surname.",
-      "body": "Notable people with the surname include:Antero Vanhanen (1935–1986), Finnish wrestler Ella Vanhanen, Finnish football player Erkki Vanhanen (1940–2024), Finnish journalist and sportscaster Marko Vanhanen, Finnish YouTuber and inventor Matti Vanhanen, Finnish p",
-      "img": null,
+      "opener": "Bet you didn't know —",
+      "hook": "Better Homes and Gardens is, as of September 1st, 2025, the sixth most widely circulated magazine in the United States.",
+      "body": "Better Homes and Gardens focuses on interests regarding homes, cooking, gardening, crafts, healthy living, decorating, and entertaining. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/a/ad/Better_Homes_%26_Gardens_December_2024_cover.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Vanhanen"
+      "url": "https://en.wikipedia.org/wiki/Better_Homes_and_Gardens_(magazine)"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "BBC Entertainment —",
+      "hook": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+      "body": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+      "src": "BBC Entertainment",
+      "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1878 —",
+      "hook": "Karl Benz, working in Mannheim, Germany, files for a patent on his first reliable two-stroke gas engine. He was granted the patent in 1879.",
+      "body": "Carl Friedrich Benz was a German engine designer and automotive engineer. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Carl_Benz_circa_1920.jpg/330px-Carl_Benz_circa_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Carl_Benz"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 192 —",
+      "hook": "Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193.",
+      "body": "Year 192 (CXCII) was a leap year starting on Saturday of the Julian calendar. Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/AD_192"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "body": "<p>Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse</p><p>The reasons pe",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Here's one for the group chat —",
+      "hook": "Antimony potassium tartrate, also known as potassium antimonyl tartrate, potassium antimontarterate, or tartar emetic, has the formula K2Sb2(C4H2O6)2.",
+      "body": "The compound has long been known as a powerful emetic, and was once used in the treatment of schistosomiasis and leishmaniasis. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Potassium_antimonyl_tartrate.png/330px-Potassium_antimonyl_tartrate.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antimony_potassium_tartrate"
     },
     {
       "type": "card",
       "cat": "history",
       "opener": "Okay, this one's fun —",
-      "hook": "With Parvati and Sarasvati, she forms the trinity of goddesses called the Tridevi.",
-      "body": "Lakshmi, sometimes spelled Laxmi and also known as Shri, is one of the principal goddesses in Hinduism, revered as the goddess of fortune, wealth, prosperity, beauty, fertility, sovereignty, and abundance. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Raja_Ravi_Varma%2C_Goddess_Lakshmi%2C_1896.jpg/330px-Raja_Ravi_Varma%2C_Goddess_Lakshmi%2C_1896.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hook": "Clytius, in a rare version of the myth, a son of Phineus and brother of Polymedes: the two brothers killed Phineus' second, Phrygian, wife (Idaea?) at the instigation of Cleopatra.",
+      "body": "Clytius, also spelled Klythios, Clytios, and Klytius, is the name of multiple people in Greek mythology:Clytius, one of the Giants, sons of Gaia, killed by Hecate during the Gigantomachy, the battle of the Giants versus the Olympian gods. The world is stranger",
+      "img": null,
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Lakshmi"
+      "url": "https://en.wikipedia.org/wiki/Clytius"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+      "body": "<p>In this subtle and daring debut from a Booker-longlisted author, the protagonist drives away from her apparently fairytale existence</p><p>Makenna Goodman’s whimsically philosophical second novel, <a href=\"https://www.theguardian.com/boo",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1857 —",
+      "hook": "Queen Victoria chooses Ottawa, then a small logging town, as the capital of the Province of Canada.",
+      "body": "Victoria was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Queen_Victoria_by_Bassano.jpg/330px-Queen_Victoria_by_Bassano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Queen_Victoria"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "The Owl in the Attic and Other Perplexities is a book by James Thurber first published in 1931 by Harper and Brothers.",
+      "body": "It collects a number of short humorous pieces, most of which had appeared in The New Yorker, and an introduction by E. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/9/99/TheOwlInTheAttic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Owl_in_the_Attic_and_Other_Perplexities"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1961 —",
+      "hook": "RTÉ, Ireland's state broadcaster, launches its first national television service.",
+      "body": "Raidió Teilifís Éireann is an Irish public service broadcaster headquartered in the Donnybrook district of Dublin, with additional news offices and studios across Ireland. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/RT%C3%89_logo_%282014%29.svg/330px-RT%C3%89_logo_%282014%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/RT%C3%89"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1946 —",
+      "hook": "President Harry S. Truman officially proclaims the end of hostilities in World War II.",
+      "body": "Harry S. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg/330px-TRUMAN_58-766-06_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Harry_S._Truman"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+      "body": "<p>There’s plenty to enjoy in this bold and bawdy novel about a missing teenager in Austin, Texas, but it’s baggy and prone to over-explaining</p><p>Everybody’s an actor in Lucas Schaefer’s entertaining hot mess of a debut novel. They’re we",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "File under 'wait, really?' —",
+      "hook": "Demetrios Alexatos Scout name \"Rann\", meaning \"Brahminy kite\" from The Jungle Book, served as the National Commissioner of the Scouts of Greece for 17 years, from 1948 to 1965, on the personal recommendation of king Paul of Greece, Camp Chief of the 11th World Scout Jamboree held 1–11 August 1963 in Marathon, as well as an elected member of the World Scout Committee from 1957 to 1963.",
+      "body": "One of those things you can't un-know.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/2/2f/Demetrios_Alexatos.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Demetrios_Alexatos"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Okay, this one's fun —",
+      "hook": "The British Racing Motors V16 is a supercharged 1.5-litre V-16 cylinder racing engine built by British Racing Motors (BRM) for competing in Formula One motor racing in the immediate aftermath of World War II.",
+      "body": "Designed in 1947 and raced until 1954–55, it produced 600 bhp (450 kW) at 12,000 rpm, although test figures from Rolls-Royce suggested that the engine would be able to be run at up to 14,000rpm. Bring it up somewhere. Watch the reaction.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_Racing_Motors_V16"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "Here's one for the group chat —",
+      "hook": "The Antifascist Worker and Peasant Militias were a militia group founded in the Second Spanish Republic in 1934.",
+      "body": "Their purpose was to protect leaders of the Communist Party of Spain (PCE) and Unified Socialist Youth (JSU) from the attacks of Fascist militia groups such as the Falange Blueshirts. The world is stranger than it lets on.",
+      "img": null,
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antifascist_Worker_and_Peasant_Militias"
     }
   ]
 }
