@@ -1,34 +1,26 @@
 {
-  "generated": "2026-12-31T21:36:27.423Z",
-  "count": 18,
+  "generated": "2027-01-01T02:15:46.509Z",
+  "count": 19,
   "items": [
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Film —",
-      "hook": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-      "body": "<p>Godzilla and Kong duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot. Our pick of the best films coming to UK cinemas over the next six months<br><strong>• </strong><a href=\"https://www.theguardian.com",
-      "src": "The Guardian · Film",
-      "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027"
-    },
-    {
-      "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "Books to look out for in 2027 – fiction",
-      "body": "<p>New novels by Kazuo Ishiguro, Ottessa Moshfegh and Percival Everett are among the highlights of the year ahead</p><p>The year begins with the long-awaited return of a cult American writer. Donald Antrim’s <strong><a href=\"https://www.gua",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction"
-    },
-    {
-      "type": "card",
       "cat": "history",
-      "opener": "On this day in 1229 —",
-      "hook": "James I the Conqueror, King of Aragon, enters Medina Mayurqa (now known as Palma de Mallorca, Spain), thus consummating the Christian reconquest of the island of Mallorca.",
-      "body": "James I the Conqueror was the 11th King of Aragon, 38th Count of Barcelona, and Lord of Montpellier from 1213 to 1276; King of Majorca from 1231 to 1276; and King of Valencia from 1238 to 1276. One of those things you can't un-know.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/60/Jaime_I_de_Arag%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/James_I_of_Aragon"
+      "opener": "Bet you didn't know —",
+      "hook": "The Union of Cypriots campaigns for a unitary Cypriot state, the restoration of the constitutional order that was destroyed in Cyprus after the crisis of 1963–64, and the ending of the Turkish occupation of Cyprus.",
+      "body": "The Union of Cypriots is a progressive and Cypriot nationalist political organization in Cyprus. Bring it up somewhere. Watch the reaction.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/d/dc/Union_of_Cypriots_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Union_of_Cypriots"
+    },
+    {
+      "type": "card",
+      "cat": "books",
+      "opener": "Bet you didn't know —",
+      "hook": "Protodeboronation, or protodeborylation is a chemical reaction involving the protonolysis of a boronic acid in which a carbon-boron bond is broken and replaced with a carbon-hydrogen bond.",
+      "body": "Protodeboronation is a well-known undesired side reaction, and frequently associated with metal-catalysed coupling reactions that utilise boronic acids. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Simple_protodeboronation_scheme.png/330px-Simple_protodeboronation_scheme.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protodeboronation"
     },
     {
       "type": "card",
@@ -41,33 +33,41 @@
     },
     {
       "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1956 —",
-      "hook": "The Romanian Television network begins its first broadcast in Bucharest.",
-      "body": "Televiziunea Română, more commonly referred to as TVR, is the short name for Societatea Română de Televiziune, the Romanian public television. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/TVR_logo_2022.svg/330px-TVR_logo_2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/TVR_(TV_network)"
+      "cat": "news",
+      "opener": "Screen Daily —",
+      "hook": "Mike Leigh on ‘Tender Loving Care’ and bowing out of directing: “It’s not the end of the world”",
+      "body": "The filmmaker talks to Screen about more than five decades pursuing his own, highly distinctive creative path.",
+      "src": "Screen Daily",
+      "url": "https://www.screendaily.com/features/mike-leigh-on-tender-loving-care-and-bowing-out-of-directing-its-not-the-end-of-the-world/5223371.article"
     },
     {
       "type": "card",
-      "cat": "books",
-      "opener": "Okay, this one's fun —",
-      "hook": "Wing or Wings, in comics, may refer to:Wing, also known as Wing How, is a DC Comics superhero and valet of the Crimson Avenger Wing (Elfquest), a character from Elfquest Colleen Wing, a Marvel Comics character Captain Wings, a Marvel Comics character Wings Comics, a Golden Age comic book title published by Fiction House Wing, a student of the Xavier Institute in Marvel Comics \"Supergirl: Wings\", an Elseworlds one-shot",
-      "body": "Bring it up somewhere. Watch the reaction.",
-      "img": null,
-      "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Wing_(comics)"
+      "cat": "history",
+      "opener": "On this day in 1932 —",
+      "hook": "The United States Post Office Department issues a set of 12 stamps commemorating the 200th anniversary of George Washington's birth.",
+      "body": "The United States Post Office Department was the predecessor of the United States Postal Service. Worth a quiet trip down the rabbit hole.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Seal_of_the_United_States_Post_Office_Department_%281837%E2%80%931970%29.svg/330px-Seal_of_the_United_States_Post_Office_Department_%281837%E2%80%931970%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/United_States_Post_Office_Department"
     },
     {
       "type": "card",
       "cat": "books",
       "opener": "Here's one for the group chat —",
-      "hook": "Henrietta Mary Shore was a Canadian-born artist who was a pioneer of modernism.",
-      "body": "She lived a large part of her life in the United States, most notably California. The world is stranger than it lets on.",
-      "img": null,
+      "hook": "Fludroxycortide, also known as flurandrenolide (USAN) and flurandrenolone, is a synthetic topical corticosteroid and is used as an anti-inflammatory treatment for use on skin irritations.",
+      "body": "Trade names include Haelan and Cordran. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fludroxycortide.svg/330px-Fludroxycortide.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Henrietta_Shore"
+      "url": "https://en.wikipedia.org/wiki/Fludroxycortide"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Film —",
+      "hook": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+      "body": "<p>Godzilla and Kong duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot. Our pick of the best films coming to UK cinemas over the next six months<br><strong>• </strong><a href=\"https://www.theguardian.com",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027"
     },
     {
       "type": "card",
@@ -81,61 +81,70 @@
     {
       "type": "card",
       "cat": "books",
-      "opener": "Small thing, surprisingly big deal —",
-      "hook": "The Buffalo Bulls men's basketball statistical leaders are individual statistical leaders of the Buffalo Bulls men's basketball program in various categories, including points, rebounds, assists, steals, and blocks.",
-      "body": "Within those areas, the lists identify single-game, single-season, and career leaders. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Buffalo_Bulls_logo.svg/330px-Buffalo_Bulls_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "Okay, this one's fun —",
+      "hook": "Hang in there, Baby is a popular catchphrase and motivational poster.",
+      "body": "There were several versions of the \"Hang in There, Baby\" poster, featuring a picture of a cat or kitten, hanging onto a stick, tree branch, pole or rope. The world is stranger than it lets on.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/9/9d/Hang_In_There_Victor_Baldwin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Buffalo_Bulls_men's_basketball_statistical_leaders"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 2001 —",
-      "hook": "Rwanda adopts a new national flag and anthem.",
-      "body": "The national flag of Rwanda is a horizontal tricolour consisting of a light blue top half, two equal bands of yellow and green in the bottom half, and a golden sun in the upper fly-side corner. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/330px-Flag_of_Rwanda.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Flag_of_Rwanda"
-    },
-    {
-      "type": "card",
-      "cat": "history",
-      "opener": "On this day in 1983 —",
-      "hook": "The AT&T Bell System is broken up by the United States Government.",
-      "body": "AT&T Corporation, an abbreviation of its former name, the American Telephone and Telegraph Company, was an American telecommunications company that provided voice, video, data, and Internet telecommunications and professional services to businesses, consumers, and government agencies. Bring it up somewhere. Watch the reaction.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sony_Gebaeude.JPG/330px-Sony_Gebaeude.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/AT%26T_Corporation"
+      "url": "https://en.wikipedia.org/wiki/Hang_in_there%2C_Baby"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "File under 'wait, really?' —",
-      "hook": "\"The Absent-Minded Beggar\" is an 1899 poem by Rudyard Kipling, set to music by Sir Arthur Sullivan and often accompanied by an illustration of a wounded but defiant British soldier, \"A Gentleman in Kharki\", by Richard Caton Woodville Jr.",
-      "body": "The song was written as part of an appeal by the Daily Mail to raise money for soldiers fighting in the Second Boer War and their families. Worth a quiet trip down the rabbit hole.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rudyard_Kipling_in_his_study_at_Naulakha_Dummerston_VT_circa_1895.jpg/330px-Rudyard_Kipling_in_his_study_at_Naulakha_Dummerston_VT_circa_1895.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "Okay, this one's fun —",
+      "hook": "The Villa de Santa Cruz de Mompox was founded by Don Juan Quintero de Heredia, Adelantado of the Gobernation of Cartagena and brother of the founder of that city, Pedro de Heredia, on May 3, 1537, after fighting battles against the Kimbay tribe and defeating the Chieftain Mompoj.",
+      "body": "The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Santa_B%C3%A1rbara_-_Momp%C3%B3s.jpg/330px-Santa_B%C3%A1rbara_-_Momp%C3%B3s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Absent-Minded_Beggar"
+      "url": "https://en.wikipedia.org/wiki/History_of_Santa_Cruz_de_Mompox"
     },
     {
       "type": "card",
       "cat": "news",
-      "opener": "Screen Daily —",
-      "hook": "Mike Leigh on ‘Tender Loving Care’ and bowing out of directing: “It’s not the end of the world”",
-      "body": "The filmmaker talks to Screen about more than five decades pursuing his own, highly distinctive creative path.",
-      "src": "Screen Daily",
-      "url": "https://www.screendaily.com/features/mike-leigh-on-tender-loving-care-and-bowing-out-of-directing-its-not-the-end-of-the-world/5223371.article"
+      "opener": "The Guardian · Film —",
+      "hook": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+      "body": "<p>Exclusive: Private notes reveal how Gustav Hasford, a Vietnam veteran whose novel inspired the film, clashed with Kubrick over his screenwriting credit</p><p>During the filming of his 1987 Vietnam war masterpiece Full Metal Jacket, Stanl",
+      "src": "The Guardian · Film",
+      "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters"
     },
     {
       "type": "card",
       "cat": "books",
-      "opener": "Bet you didn't know —",
-      "hook": "Paul Alexander Bartlett was an American writer, artist, and poet.",
-      "body": "He made a large-scale study of more than 350 Mexican haciendas, published novels, short stories, and poetry, and worked as a fine artist in a variety of media. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Paul_Alexander_Bartlett%2C_1960.jpg/330px-Paul_Alexander_Bartlett%2C_1960.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "Okay, this one's fun —",
+      "hook": "The Roman Gradual is an official liturgical book of the Roman Rite of the Catholic Church containing chants, including the proper and many more, for use in Mass.",
+      "body": "Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gradual_of_King_John_Albert.jpg/330px-Gradual_of_King_John_Albert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Paul_Alexander_Bartlett"
+      "url": "https://en.wikipedia.org/wiki/Roman_Gradual"
+    },
+    {
+      "type": "card",
+      "cat": "news",
+      "opener": "The Guardian · Books —",
+      "hook": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+      "body": "<p>Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress</p><p>Every hobby community seems to have that one app that everyone is on: for runners, it’s ",
+      "src": "The Guardian · Books",
+      "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 2015 —",
+      "hook": "The Eurasian Economic Union comes into effect, creating a political and economic union between Russia, Belarus, Armenia, Kazakhstan and Kyrgyzstan.",
+      "body": "The Eurasian Economic Union is an economic union of five post-Soviet states located in Eurasia. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Flag_of_the_Eurasian_Economic_Union.svg/330px-Flag_of_the_Eurasian_Economic_Union.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union"
+    },
+    {
+      "type": "card",
+      "cat": "history",
+      "opener": "On this day in 1995 —",
+      "hook": "The World Trade Organization comes into being.",
+      "body": "The World Trade Organization (WTO) is an intergovernmental organization that regulates and facilitates international trade. Bring it up somewhere. Watch the reaction.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/WTO_members_and_observers.svg/330px-WTO_members_and_observers.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization"
     },
     {
       "type": "card",
@@ -149,31 +158,32 @@
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 1986 —",
-      "hook": "Three disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others, making it the second-deadliest hotel fire in American history.",
-      "body": "On New Year's Eve, December 31, 1986, three disgruntled employees of the Dupont Plaza Hotel in San Juan, Puerto Rico, intentionally set a fire. The world is stranger than it lets on.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dupont_Plaza_Fire_USCG.jpg/330px-Dupont_Plaza_Fire_USCG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1978 —",
+      "hook": "Air India Flight 855, a Boeing 747, crashes into the Arabian Sea off the coast of Bombay, India, due to instrument failure, spatial disorientation, and pilot error, killing all 213 people on board.",
+      "body": "Air India Flight 855 was a scheduled passenger flight from Bombay, India, to Dubai, United Arab Emirates. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/VT-EBD_Heathrow_27-2-1977.jpg/330px-VT-EBD_Heathrow_27-2-1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_arson"
+      "url": "https://en.wikipedia.org/wiki/Air_India_Flight_855"
     },
     {
       "type": "card",
       "cat": "history",
-      "opener": "On this day in 2019 —",
-      "hook": "The World Health Organization is informed of cases of pneumonia with an unknown cause, detected in Wuhan. This later turned out to be COVID-19, the cause of the COVID-19 pandemic.",
-      "body": "The World Health Organization (WHO) is a specialized agency of the United Nations (UN) which coordinates responses to international public health issues and emergencies. One of those things you can't un-know.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/330px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "opener": "On this day in 1259 —",
+      "hook": "Michael VIII Palaiologos is proclaimed co-emperor of the Empire of Nicaea with his ward John IV Laskaris.",
+      "body": "Michael VIII Palaiologos or Palaeologus reigned as Byzantine emperor from 1261 until his death in 1282, and previously as the co-emperor of the Empire of Nicaea from 1259 to 1261. One of those things you can't un-know.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Miniature_of_Michael_VIII.png/330px-Miniature_of_Michael_VIII.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "src": "Wikipedia · On this day",
-      "url": "https://en.wikipedia.org/wiki/World_Health_Organization"
+      "url": "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos"
     },
     {
       "type": "card",
-      "cat": "news",
-      "opener": "The Guardian · Books —",
-      "hook": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-      "body": "<p>Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress</p><p>Every hobby community seems to have that one app that everyone is on: for runners, it’s ",
-      "src": "The Guardian · Books",
-      "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable"
+      "cat": "history",
+      "opener": "On this day in 1958 —",
+      "hook": "The European Economic Community is established.",
+      "body": "The European Economic Community (EEC) was a regional organisation created by the Treaty of Rome of 1957, aiming to foster economic integration among its member states. The world is stranger than it lets on.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/330px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "Wikipedia · On this day",
+      "url": "https://en.wikipedia.org/wiki/European_Economic_Community"
     }
   ]
 }
